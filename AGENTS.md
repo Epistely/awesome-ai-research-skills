@@ -2,6 +2,12 @@
 
 This repository is a bilingual, manually editable catalogue. Markdown files are the source of truth. There is no build step. Reply to the maintainer in the language of the request.
 
+## Resume in a new conversation
+
+Read [project status](PROJECT_STATUS.md), [roadmap](ROADMAP.md) and [decision log](DECISIONS.md) in that order. Verify the default branch tip and open PRs against the dated snapshot. If offline, say which facts remain unverified. Check for overlapping work before opening a PR. For a PR review, inspect its latest head and the diff against its base.
+
+Follow the maintainer’s current request. Roadmap proposals do not authorise implementation, merging or publication. In the same PR, refresh any affected status facts, milestones and decisions. Keep pending work distinct from merged work and cite a stable source. Never require access to an earlier chat.
+
 ## Start a maintenance task
 
 1. Inspect the current branch, remote, open changes, CONTRIBUTING.md and CRITERIA.md. Work from the current remote default branch when available. Preserve unrelated edits and existing history.
