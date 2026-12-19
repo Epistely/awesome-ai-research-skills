@@ -2,6 +2,34 @@
 
 [English home](README.md) · [中文主页](README.zh-CN.md)
 
+## v1.5.0 · 2026-12-20
+
+- Added [10 worked workflows](WORKFLOWS.md) and [10 条双语实操教程](WORKFLOWS.zh-CN.md) with synthetic cases, answer keys and a review log.
+- All 85 entries remain. Access notes retain their original review date. No third-party execution claims. / 保留 85 项技能及原使用条件核查日期，未实测第三方技能。
+
+## v1.4.0 · 2026-12-19
+
+- Added [access notes](ACCESS.md) and [中文专项核查表](ACCESS.zh-CN.md) for all 85 existing entries. Added no skills.
+- Flagged the deprecated source for k021. Separated skill-level licence evidence from repository terms. / 标注 k021 旧来源，区分技能与仓库许可依据。
+- This release records documentation only. / 本轮限文档核查，未运行上游代码。
+
+## v1.3.0 · 2026-12-19
+
+- Added 30 entries from 16 additional repositories, bringing the total to 85 skills from 43 repositories. / 新增 30 项，来源增加 16 个仓库，合计 85 项、43 个仓库。
+- Added [field and method navigation](INDEX.md), [中文索引](INDEX.zh-CN.md) and a [search log / 专项检索记录](DISCOVERY.md).
+- Rechecked all earlier instruction links. No runtime tests. / 复查原有说明链接，未实测技能。
+
+## v1.2.0 · 2026-12-19
+
+- Added 25 skills from 23 further repositories. The directory now includes 55 entries from 27 repositories. / 新增 23 个仓库的 25 项技能，合计 27 个仓库、55 项技能。
+- Added [search records](SEARCH.md) and bilingual checks for each new task. / 增补检索记录和双语核查案例。
+- Both literature-review entries are intentional. K-Dense covers search planning. The eresuntomatito entry limits evidence to supplied documents. / 两项同名技能分别用于检索规划和限定材料综述。
+
+## v1.1.0 · 2026-12-19
+
+- Added the Epistely banner and bilingual task navigation. / 新增知弦横幅与双语任务导航。
+- Reviewed 30 upstream documents and proposed 30 checks. No execution claims. / 复核 30 份技能说明，设计 30 项待执行检查。
+
 ## v1.0.0 · 2026-12-19
 
 **Editorial snapshot / 内容快照** · Dates refer to preparation of the files. GitHub records publication separately. / 此处记录文件整理日期，实际发布日期以 GitHub 为准。

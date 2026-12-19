@@ -35,3 +35,27 @@ For a correction, quote the smallest necessary fragment and cite its location. N
 
 更正时请标明具体位置，只引用必要片段。切勿上传私人稿件、可识别数据、访问令牌或保密评审材料。
 
+
+## Review notes · 审核记录
+
+When changing an entry, update both [English](REVIEW.md) and [Chinese](REVIEW.zh-CN.md) notes in the same order. Link the source, label the workflow and specify an observable outcome. Record actual runs separately with revisions and dates.
+
+变更条目时同步维护两份审核记录，保留相同顺序，链接原文，标记使用路径，写出可观察的预期结果。实测记录应另附版本和日期。
+
+## Maintain the index · 维护索引
+
+Choose an unused ID, starting with k086 for the next entry. Copy the anchor into both README and both REVIEW rows. Never reuse retired IDs. Add links to both INDEX files in at least one field and one method group. Update counts and test links in Preview. A second skill with the same name needs an owner qualifier in the index.
+
+下一个编号从 k086 起。用同一编号标记两份主页和两份审核表，旧编号不回收。两份索引中各补至少一个学科和方法标签，修改组内数量并检查跳转。同名技能须在索引中注明来源。
+
+```markdown
+<a id="k086"></a>
+[skill-name](README.md#k086)
+[skill-name](README.zh-CN.md#k086)
+```
+
+## Access review · 使用条件审核
+
+Update [English](ACCESS.md) and [中文](ACCESS.zh-CN.md) together. Use the same ID and check the linked skill folder, repository, component terms and any provider pricing. Flag ambiguity rather than inferring permission from public access. Recheck after a host change, a new data destination or a licence update. Never paste credentials or restricted inputs in issues.
+
+同步更新两份使用条件表。按相同编号检查技能目录、来源仓库、组件条款与服务费用。宿主、数据去向或许可变更时重新核对，保留未知项。不得在公开反馈中粘贴凭据或受限材料。
