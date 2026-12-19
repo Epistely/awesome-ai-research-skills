@@ -9,12 +9,6 @@ Find an AI agent skill for a research task and see how to check its output. Each
 > **v1.0.0 · 30 skills · 4 repositories**  
 > Upstream descriptions checked on 19 December 2026. No listed skill was executed for this edition. The checks are suggestions from Epistely. Links follow upstream changes.
 
-## Try one small check
-
-A study recruited 240 pupils. Only 198 completed the post-test. Three extraction runs give 240 for the post-test sample. All three agree. All three are wrong.
-
-Use [PDF](#s03) to locate the source table. In your coding sheet, keep recruitment and post-test counts in separate fields. Record the page and row for each value. Before analysis, [check the model sample](#s04) separately.
-
 ## Browse by task
 
 [01 Questions and proposals](#s01) · [02 Literature and citations](#s02) · [03 Data and reproducibility](#s03) · [04 Statistics and modelling](#s04) · [05 Figures and visualisation](#s05) · [06 Appraisal and peer review](#s06) · [07 Writing and submission](#s07) · [08 Talks and posters](#s08)
