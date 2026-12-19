@@ -1,17 +1,29 @@
-# Awesome AI Research Skills
+![Epistely — Awesome AI Research Skills](epistely-banner.png)
 
-**Epistely · 知弦**　 /　English · [简体中文](README.zh-CN.md)
+**Epistely · 知弦**　 /　English · [简体中文](README.zh-CN.md) · [Review notes](REVIEW.md) · [Contribute](CONTRIBUTING.md)
 
-Find an AI agent skill for a research task and see how to check its output. Each entry links directly to the author’s instructions and pairs them with a check you can perform yourself.
+**[10 worked workflows](WORKFLOWS.md)**　[Outreach pre/post](WORKFLOWS.md#wf06) · [PISA](WORKFLOWS.md#wf08) · [Meta-analysis](WORKFLOWS.md#wf03)
+
+**Find a research skill. Check what it gives you.** Each entry pairs a link to the original instructions with a practical check.
+
+85 skills · 8 tasks · 43 repositories · v1.5.0
+
+**[Check platforms, costs, licences and privacy](ACCESS.md)**
+
+[By field](INDEX.md#fields) · [By method](INDEX.md#methods) · [Coverage gaps](INDEX.md#gaps) · [Discovery log](DISCOVERY.md)
+
+[Earlier searches](SEARCH.md) · **Start here**　[Plan a survey](#s01) → [Check reproducibility](#s03) → [Analyse the data](#s04) → [Audit the report](#s07)
+
+| Plan and analyse | Interpret and communicate |
+|---|---|
+| [01 Questions and proposals](#s01) | [05 Figures and visualisation](#s05) |
+| [02 Literature and citations](#s02) | [06 Appraisal and peer review](#s06) |
+| [03 Data and reproducibility](#s03) | [07 Writing and submission](#s07) |
+| [04 Statistics and modelling](#s04) | [08 Talks and posters](#s08) |
+
+> **Before you start** · See [requirements and proposed tests](REVIEW.md). We reviewed the instructions on 19 December 2026. None of the skills has been run for this edition.
 
 [About](ABOUT.md) · [Classification](CLASSIFICATION.md) · [Selection criteria](CRITERIA.md) · [Suggest a skill](CONTRIBUTING.md) · [Changes](CHANGELOG.md)
-
-> **v1.0.0 · 30 skills · 4 repositories**  
-> Upstream descriptions checked on 19 December 2026. No listed skill was executed for this edition. The checks are suggestions from Epistely. Links follow upstream changes.
-
-## Browse by task
-
-[01 Questions and proposals](#s01) · [02 Literature and citations](#s02) · [03 Data and reproducibility](#s03) · [04 Statistics and modelling](#s04) · [05 Figures and visualisation](#s05) · [06 Appraisal and peer review](#s06) · [07 Writing and submission](#s07) · [08 Talks and posters](#s08)
 
 Before using a skill, inspect its instructions, scripts, permissions, service charges and licence. Start with synthetic inputs. Check authorisation before sharing research records or confidential manuscripts.
 
@@ -21,9 +33,22 @@ Before using a skill, inspect its instructions, scripts, permissions, service ch
 
 | Task | Skill · Source | Check the output |
 |---|---|---|
-| Generate competing research ideas | [scientific-brainstorming](https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/skills/scientific-brainstorming/SKILL.md) · K-Dense-AI | Which idea survives if the assumed dataset is unavailable? |
-| Develop rival hypotheses | [hypothesis-generation](https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/skills/hypothesis-generation/SKILL.md) · K-Dense-AI | Name an observation that distinguishes two explanations. |
-| Outline a funding proposal | [research-grants](https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/skills/research-grants/SKILL.md) · K-Dense-AI | Match each work package to the actual call and budget rules. |
+| <a id="k001"></a>Generate competing research ideas | [scientific-brainstorming](https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/skills/scientific-brainstorming/SKILL.md) · K-Dense-AI | Which idea survives if the assumed dataset is unavailable? |
+| <a id="k002"></a>Develop rival hypotheses | [hypothesis-generation](https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/skills/hypothesis-generation/SKILL.md) · K-Dense-AI | Name an observation that distinguishes two explanations. |
+| <a id="k003"></a>Outline a funding proposal | [research-grants](https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/skills/research-grants/SKILL.md) · K-Dense-AI | Match each work package to the actual call and budget rules. |
+| <a id="k004"></a>Plan a cluster experiment | [experimental-design](https://github.com/Marin-Kitagawa/agent-skills/blob/main/experimental-design/SKILL.md) · Marin-Kitagawa | Randomise six classes with 150 pupils. Require six allocation units. |
+| <a id="k005"></a>Link motivation theory to predictions | [jedpsych-theory-and-hypotheses](https://github.com/brycewang-stanford/awesome-journal-skills/blob/main/Journal-of-Educational-Psychology-Skills/skills/jedpsych-theory-and-hypotheses/SKILL.md) · brycewang-stanford | Supply a hypothesis formed after viewing results. Require an exploratory label. |
+| <a id="k006"></a>Plan a campus focus group | [qualitative-inquiry](https://github.com/Intelligence-in-Common/institutional-research/blob/main/skills/qualitative-inquiry/SKILL.md) · Intelligence-in-Common | Include student representatives only. Limit conclusions to their perspectives. |
+| <a id="k007"></a>Pretest survey wording | [survey-designer](https://github.com/SkillMedev/skills/blob/main/skills/survey-designer/SKILL.md) · SkillMedev | Split “clear and enjoyable” into separate items. |
+| <a id="k008"></a>Align a learning objective and assessment | [education-research](https://github.com/beita6969/scienceclaw/blob/main/skills/education-research/SKILL.md) · beita6969 | If the goal is application, flag a recall-only quiz. |
+| <a id="k009"></a>Track research decisions | [research-project-brief](https://github.com/microsoft/cat-agent-skills/blob/main/submissions/education-for-cowork/research-project-brief/SKILL.md) · microsoft | Two meeting notes disagree on sampling. Keep both positions pending resolution. |
+| <a id="k010"></a>Plan scale validation | [alterlab-survey-design](https://github.com/AlterLab-IEU/AlterLab-Academic-Skills/blob/main/skills/research-tools/alterlab-survey-design/SKILL.md) · AlterLab-IEU | Give only alpha = .90. Do not accept a claim of unidimensionality. |
+| <a id="k011"></a>Draft a preregistration | [preregistration](https://github.com/pradyumnasagar/open-research-skills/blob/main/skills/open-science/preregistration/SKILL.md) · pradyumnasagar | Provide two outcomes without priority. Ask which is primary before finalising. |
+| <a id="k061"></a>Design a reaction-time task | [psychopy-experiment](https://github.com/xjtulyc/awesome-rosetta-skills/blob/main/skills/11-psychology/psychopy-experiment/SKILL.md) · xjtulyc | At 60 Hz a 100 ms target spans six frames. Compare actual frame logs with the plan. |
+| <a id="k062"></a>Define observable rubric levels | [criterion-referenced-rubric-generator](https://github.com/GarethManning/education-agent-skills/blob/main/skills/curriculum-assessment/criterion-referenced-rubric-generator/SKILL.md) · GarethManning | Give borderline answers. Require observable distinctions between adjacent levels. |
+| <a id="k065"></a>Write codebook decision rules | [build-qualitative-codebook](https://github.com/hermes-hq/hodios-dist/blob/main/skills/build-qualitative-codebook/SKILL.md) · hermes-hq | Supply an ambiguous passage. Require inclusion, exclusion and tie-breaking rules. |
+| <a id="k077"></a>Select a discontinuity design | [causal-inference-guide](https://github.com/wentorai/research-plugins/blob/main/skills/analysis/econometrics/causal-inference-guide/SKILL.md) · wentorai | Allow exceptions at the cutoff. Explain why assignment may be fuzzy. |
+| <a id="k085"></a>Plan a cross-national survey experiment | [cross-national-design](https://github.com/scdenney/open-science-skills/blob/main/codex/cross-national-design/SKILL.md) · scdenney | Identical wording can have different local meanings. Request a documented adaptation check. |
 
 <a id="s02"></a>
 
@@ -31,9 +56,14 @@ Before using a skill, inspect its instructions, scripts, permissions, service ch
 
 | Task | Skill · Source | Check the output |
 |---|---|---|
-| Find evidence for a specific claim | [research-lookup](https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/skills/research-lookup/SKILL.md) · K-Dense-AI | Read the source passage. Does it cover the same age group? |
-| Plan a review and document searches | [literature-review](https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/skills/literature-review/SKILL.md) · K-Dense-AI | Can the saved query retrieve a known eligible paper? |
-| Resolve references and export citation records | [citation-management](https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/skills/citation-management/SKILL.md) · K-Dense-AI | Match the DOI, title and year to the publisher record. |
+| <a id="k012"></a>Find evidence for a specific claim | [research-lookup](https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/skills/research-lookup/SKILL.md) · K-Dense-AI | Read the source passage. Does it cover the same age group? |
+| <a id="k013"></a>Plan a review and document searches | [literature-review](https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/skills/literature-review/SKILL.md) · K-Dense-AI | Can the saved query retrieve a known eligible paper? |
+| <a id="k014"></a>Resolve references and export citation records | [citation-management](https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/skills/citation-management/SKILL.md) · K-Dense-AI | Match the DOI, title and year to the publisher record. |
+| <a id="k015"></a>Plan a PRISMA review protocol | [systematic-review-prisma](https://github.com/KalarisLabs/research-agent-skills/blob/main/skills/systematic-review-prisma/SKILL.md) · KalarisLabs | Set ages 12–16. Require a rule for samples aged 10–15 without subgroup data. |
+| <a id="k016"></a>Deduplicate and screen records | [systematic-screening](https://github.com/biocheming/literature-research/blob/main/skills/systematic-screening/SKILL.md) · biocheming | Use two reports of one trial with distinct DOIs. Retain both reports for study linkage. |
+| <a id="k017"></a>Synthesise a supplied corpus only | [literature-review](https://github.com/eresuntomatito/literature-review-codex-plugin/blob/main/SKILL.md) · eresuntomatito | Give papers A and B. Require every evidence claim to trace to A or B. |
+| <a id="k082"></a>Track preprint versions | [preprint-servers-guide](https://github.com/wentorai/research-plugins/blob/main/skills/literature/fulltext/preprint-servers-guide/SKILL.md) · wentorai | Link a preprint to its journal version before counting independent studies. |
+| <a id="k084"></a>Map evidence in a scoping review | [scoping-review-guide](https://github.com/wentorai/research-plugins/blob/main/skills/research/deep-research/scoping-review-guide/SKILL.md) · wentorai | An empty evidence cell indicates a gap. It cannot show that an intervention failed. |
 
 <a id="s03"></a>
 
@@ -41,10 +71,17 @@ Before using a skill, inspect its instructions, scripts, permissions, service ch
 
 | Task | Skill · Source | Check the output |
 |---|---|---|
-| Read a table from a paper | [pdf](https://github.com/anthropics/skills/blob/main/skills/pdf/SKILL.md) · anthropics | Compare a merged header, a minus sign and a footnote with the page image. |
-| Organise a study coding sheet | [xlsx](https://github.com/anthropics/skills/blob/main/skills/xlsx/SKILL.md) · anthropics | Check that missing scores remain distinct from zero. |
-| Inspect a de-identified data file | [exploratory-data-analysis](https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/skills/exploratory-data-analysis/SKILL.md) · K-Dense-AI | Compare missing counts before and after recoding sentinel values such as 999. |
-| Build a notebook for a reproducible analysis | [jupyter-notebook](https://github.com/openai/skills/blob/main/skills/.curated/jupyter-notebook/SKILL.md) · openai | Restart the kernel and run every cell in order. Do the estimates match? |
+| <a id="k018"></a>Read a table from a paper | [pdf](https://github.com/anthropics/skills/blob/main/skills/pdf/SKILL.md) · anthropics | Compare a merged header, a minus sign and a footnote with the page image. |
+| <a id="k019"></a>Organise a study coding sheet | [xlsx](https://github.com/anthropics/skills/blob/main/skills/xlsx/SKILL.md) · anthropics | Check that missing scores remain distinct from zero. |
+| <a id="k020"></a>Inspect a de-identified data file | [exploratory-data-analysis](https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/skills/exploratory-data-analysis/SKILL.md) · K-Dense-AI | Compare missing counts before and after recoding sentinel values such as 999. |
+| <a id="k021"></a>Build a notebook for a reproducible analysis | [jupyter-notebook (legacy)](https://github.com/openai/skills/blob/main/skills/.curated/jupyter-notebook/SKILL.md) · openai | Restart the kernel and run every cell in order. Do the estimates match? |
+| <a id="k022"></a>Package reusable R functions | [developing-packages-r](https://github.com/jeremy-allen/claude-skills/blob/main/developing-packages-r/SKILL.md) · jeremy-allen | Load the package in a clean session and run an example without global objects. |
+| <a id="k023"></a>Reproduce a published result | [reproducibility-audit](https://github.com/mcfrank/claude-skills/blob/main/reproducibility-audit/SKILL.md) · mcfrank | Compare 0.314 with a printed 0.31. Record rounding before calling a discrepancy. |
+| <a id="k024"></a>Inspect public OSF project metadata | [osf-api](https://github.com/wentorai/research-plugins/blob/main/skills/literature/fulltext/osf-api/SKILL.md) · wentorai | Use a known public project ID. Match its title and ID without writing anything. |
+| <a id="k059"></a>Document data cleaning decisions | [data-cleaning-pipeline](https://github.com/wentorai/research-plugins/blob/main/skills/analysis/wrangling/data-cleaning-pipeline/SKILL.md) · wentorai | Code 99 means missing in one field and age in another. Preserve the valid age. |
+| <a id="k060"></a>Link US school poverty estimates | [education-data-source-meps](https://github.com/DAAF-Contribution-Community/daaf/blob/main/.claude/skills/education-data-source-meps/SKILL.md) · DAAF-Contribution-Community | Check school-year joins. Do not infer individual poverty from a school estimate. |
+| <a id="k072"></a>Build a synthetic rehearsal dataset | [synthetic-data-workflow](https://github.com/DAAF-Contribution-Community/daaf/blob/main/.claude/skills/synthetic-data-workflow/SKILL.md) · DAAF-Contribution-Community | Use two waves. Preserve repeated IDs and label outputs synthetic. |
+| <a id="k074"></a>Reconcile CHARLS survey waves | [charls-reproduce](https://github.com/xjtulyc/MedgeClaw/blob/main/skills/charls-reproduce/SKILL.md) · xjtulyc | Compare raw and harmonised variables before merging. Check IDs and missing codes. |
 
 <a id="s04"></a>
 
@@ -52,12 +89,32 @@ Before using a skill, inspect its instructions, scripts, permissions, service ch
 
 | Task | Skill · Source | Check the output |
 |---|---|---|
-| Choose a test and examine assumptions | [statistical-analysis](https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/skills/statistical-analysis/SKILL.md) · K-Dense-AI | For pupils nested in schools, how is clustering handled? |
-| Fit a regression model in Python | [statsmodels](https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/skills/statsmodels/SKILL.md) · K-Dense-AI | Compare the fitted sample size with the count after exclusions. |
-| Fit a Bayesian multilevel model | [pymc](https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/skills/pymc/SKILL.md) · K-Dense-AI | Inspect divergences and compare posterior predictions with observed groups. |
-| Evaluate a prediction model | [scikit-learn](https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/skills/scikit-learn/SKILL.md) · K-Dense-AI | For prediction in new schools, check that no school occurs in both partitions. |
-| Interpret a model prediction | [shap](https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/skills/shap/SKILL.md) · K-Dense-AI | On the stated output scale, do baseline and contributions reconstruct the prediction? |
-| Construct a collaboration network | [networkx](https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/skills/networkx/SKILL.md) · K-Dense-AI | For a paper with three authors, check how many undirected ties it adds. |
+| <a id="k025"></a>Choose a test and examine assumptions | [statistical-analysis](https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/skills/statistical-analysis/SKILL.md) · K-Dense-AI | For pupils nested in schools, how is clustering handled? |
+| <a id="k026"></a>Fit a regression model in Python | [statsmodels](https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/skills/statsmodels/SKILL.md) · K-Dense-AI | Compare the fitted sample size with the count after exclusions. |
+| <a id="k027"></a>Fit a Bayesian multilevel model | [pymc](https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/skills/pymc/SKILL.md) · K-Dense-AI | Inspect divergences and compare posterior predictions with observed groups. |
+| <a id="k028"></a>Evaluate a prediction model | [scikit-learn](https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/skills/scikit-learn/SKILL.md) · K-Dense-AI | For prediction in new schools, check that no school occurs in both partitions. |
+| <a id="k029"></a>Interpret a model prediction | [shap](https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/skills/shap/SKILL.md) · K-Dense-AI | On the stated output scale, do baseline and contributions reconstruct the prediction? |
+| <a id="k030"></a>Construct a collaboration network | [networkx](https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/skills/networkx/SKILL.md) · K-Dense-AI | For a paper with three authors, check how many undirected ties it adds. |
+| <a id="k031"></a>Pool independent effects in R | [meta-analysis-r](https://github.com/Lokenqaq111/meta-analysis-skill/blob/main/SKILL.md) · Lokenqaq111 | Provide two rows from one sample. Do not pool them as independent studies. |
+| <a id="k032"></a>Check a panel regression | [econometrics](https://github.com/xiaomihu1992/econometrics-skill/blob/main/SKILL.md) · xiaomihu1992 | Duplicate one school-year key. Resolve the duplicate before fitting. |
+| <a id="k033"></a>Construct a synthetic control | [causal-sc](https://github.com/RobsonTigre/everyday-causal-skills/blob/main/skills/causal-sc/SKILL.md) · RobsonTigre | Add a treated donor. Require exclusion or a justified alternative before weighting. |
+| <a id="k034"></a>Code transcripts with a fixed codebook | [qualigpt](https://github.com/1beebe/beebe-qualitative-skills/blob/main/skills/qualigpt/SKILL.md) · 1beebe | Provide a contradictory excerpt. Preserve it with its identifier even if uncoded. |
+| <a id="k035"></a>Debug a Stata analysis | [stata-code](https://github.com/brycewang-stanford/stata-code/blob/main/skills/stata-code/SKILL.md) · brycewang-stanford | Use a misspelled variable in a do-file. Confirm the correction against the data dictionary. |
+| <a id="k036"></a>Choose a qualitative analysis method | [alterlab-qualitative-methods](https://github.com/AlterLab-IEU/AlterLab-Academic-Skills/blob/main/skills/research-tools/alterlab-qualitative-methods/SKILL.md) · AlterLab-IEU | Request reflexive thematic analysis. Justify any agreement metric before recommending it. |
+| <a id="k037"></a>Estimate difference-in-differences | [causal-did](https://github.com/RobsonTigre/everyday-causal-skills/blob/main/skills/causal-did/SKILL.md) · RobsonTigre | Treated 3→8, control 4→6. The simple two-period estimate should be 3. |
+| <a id="k056"></a>Trace learning from LMS events | [edm-learning-analytics](https://github.com/xjtulyc/awesome-rosetta-skills/blob/main/skills/20-education/edm-learning-analytics/SKILL.md) · xjtulyc | Predict week 4 risk. Exclude week 5 activity from predictors. |
+| <a id="k057"></a>Specify a CFA model in lavaan | [medical-stat-structural-eq](https://github.com/LeiGao0203/R-Medical-Statistics-Skills/blob/main/advanced-stats/structural-eq/SKILL.md) · LeiGao0203 | Compare six items against a two-factor blueprint. Check cross-loadings and identification. |
+| <a id="k063"></a>Trace interview codes to excerpts | [qualitative-research-coding-skill](https://github.com/Hronrad/qualitative-research-coding-skill/blob/main/SKILL.md) · Hronrad | Trace one category through intermediate codes to the original excerpt. |
+| <a id="k064"></a>Code open-ended survey answers | [qualitative-coding](https://github.com/Marazii/research-co-pilot/blob/main/skills/qualitative-coding/SKILL.md) · Marazii | Give two statements using “support” with opposite meanings. Check negation survives. |
+| <a id="k066"></a>Develop grounded theory categories | [grad-grounded-theory](https://github.com/asgard-ai-platform/skills/blob/main/grad-grounded-theory/SKILL.md) · asgard-ai-platform | Add a negative case. Record category changes or justify keeping the original. |
+| <a id="k068"></a>Specify clustered regressions in Stata | [stata-regression](https://github.com/JonasWeinert/EconAgentSkills/blob/main/_skills/analysis/stata-regression/SKILL.md) · JonasWeinert | Allocate treatment by district. Verify the reported clustering level and cluster count. |
+| <a id="k069"></a>Run a jamovi group comparison | [jamovi-analysis](https://github.com/yjm110517/jamovi-analysis/blob/main/SKILL.md) · yjm110517 | For independent groups with means 3 and 5, verify the first-minus-second difference is −2. |
+| <a id="k071"></a>Review a thematic map | [thematic-analysis](https://github.com/keemanxp/thematic-analysis-skill/blob/main/thematic-analysis/SKILL.md) · keemanxp | For two themes sharing excerpts, explain their distinct organising concepts. |
+| <a id="k075"></a>Validate model-assisted text labels | [text-classification](https://github.com/scdenney/open-science-skills/blob/main/codex/text-classification/SKILL.md) · scdenney | With 95 negatives and 5 positives, all-negative predictions have 95% accuracy but zero positive recall. |
+| <a id="k076"></a>Analyse discourse in policy documents | [alterlab-social-science-methods](https://github.com/AlterLab-IEU/AlterLab-Academic-Skills/blob/main/skills/domain-specific/alterlab-social-science-methods/SKILL.md) · AlterLab-IEU | Compare who is assigned agency in two versions of a policy sentence. |
+| <a id="k078"></a>Fit a school random-intercept model | [lme4](https://github.com/LeoLin990405/r-analytics-skill/blob/main/sub-skills/r-ml/r-ml-frameworks/lme4/SKILL.md) · LeoLin990405 | For school variance 1 and residual variance 3 in a linear model, expect ICC = .25. |
+| <a id="k079"></a>Compare latent profile solutions | [lpa-agent](https://github.com/chelsea-homann/siop_2026_llm_master_tutorial/blob/main/boundaries/lpa-boundaries/SKILL.md) · chelsea-homann | If the lowest BIC solution has a tiny class, inspect stability before choosing it. |
+| <a id="k080"></a>Cross-check inverse-variance pooling | [meta-analysis](https://github.com/radarist/structured-analytic-skills/blob/main/skills/meta-analysis/SKILL.md) · radarist | Two independent estimates .2 and .6 with equal variances should pool to .4 under fixed effects. |
 
 <a id="s05"></a>
 
@@ -65,9 +122,11 @@ Before using a skill, inspect its instructions, scripts, permissions, service ch
 
 | Task | Skill · Source | Check the output |
 |---|---|---|
-| Plot effects and uncertainty | [scientific-visualization](https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/skills/scientific-visualization/SKILL.md) · K-Dense-AI | Check one interval against the source data and identify the interval type. |
-| Customise a multi-panel figure | [matplotlib](https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/skills/matplotlib/SKILL.md) · K-Dense-AI | Compare axis limits across panels before interpreting group differences. |
-| Compare distributions across groups | [seaborn](https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/skills/seaborn/SKILL.md) · K-Dense-AI | Check what the plotted error bars represent and how repeated measures were treated. |
+| <a id="k038"></a>Plot effects and uncertainty | [scientific-visualization](https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/skills/scientific-visualization/SKILL.md) · K-Dense-AI | Check one interval against the source data and identify the interval type. |
+| <a id="k039"></a>Customise a multi-panel figure | [matplotlib](https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/skills/matplotlib/SKILL.md) · K-Dense-AI | Compare axis limits across panels before interpreting group differences. |
+| <a id="k040"></a>Compare distributions across groups | [seaborn](https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/skills/seaborn/SKILL.md) · K-Dense-AI | Check what the plotted error bars represent and how repeated measures were treated. |
+| <a id="k041"></a>Make ggplot2 figures accessible | [accessible-visualization](https://github.com/BioDataSage/yesand/blob/main/.posit/assistant/skills/accessible-visualization/SKILL.md) · BioDataSage | Print two groups in greyscale. Require labels or shapes that distinguish them. |
+
 
 <a id="s06"></a>
 
@@ -75,8 +134,12 @@ Before using a skill, inspect its instructions, scripts, permissions, service ch
 
 | Task | Skill · Source | Check the output |
 |---|---|---|
-| Examine a study’s causal claims | [scientific-critical-thinking](https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/skills/scientific-critical-thinking/SKILL.md) · K-Dense-AI | Does the critique identify maturation in a single-group pre–post design? |
-| Structure feedback on an authorised draft | [peer-review](https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/skills/peer-review/SKILL.md) · K-Dense-AI | Locate the sentence or table behind each major criticism. |
+| <a id="k042"></a>Examine a study’s causal claims | [scientific-critical-thinking](https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/skills/scientific-critical-thinking/SKILL.md) · K-Dense-AI | Does the critique identify maturation in a single-group pre–post design? |
+| <a id="k043"></a>Structure feedback on an authorised draft | [peer-review](https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/skills/peer-review/SKILL.md) · K-Dense-AI | Locate the sentence or table behind each major criticism. |
+| <a id="k044"></a>Review wellbeing curriculum materials | [panel-review](https://github.com/GarethManning/education-agent-skills/blob/main/skills/professional-learning/panel-review/SKILL.md) · GarethManning | Ask who reviewed the lesson. Do not count seven simulated roles as independent reviewers. |
+| <a id="k045"></a>Map manuscript evidence to a checklist | [check-reporting](https://github.com/Aperivue/medsci-skills/blob/main/skills/check-reporting/SKILL.md) · Aperivue | Omit the missing-data method. Mark it unreported without inventing a procedure. |
+| <a id="k081"></a>Challenge a causal identification claim | [aer-identification](https://github.com/brycewang-stanford/AER-Skills/blob/main/skills/aer-identification/SKILL.md) · brycewang-stanford | Introduce a concurrent policy affecting only treated schools. Require a threat assessment. |
+| <a id="k083"></a>Appraise an intervention review with AMSTAR 2 | [amstar2-review-appraisal](https://github.com/radarist/structured-analytic-skills/blob/main/skills/amstar2-review-appraisal/SKILL.md) · radarist | Give one critical flaw. Require a domain rationale and confidence judgement without a summed score. |
 
 <a id="s07"></a>
 
@@ -84,11 +147,15 @@ Before using a skill, inspect its instructions, scripts, permissions, service ch
 
 | Task | Skill · Source | Check the output |
 |---|---|---|
-| Draft a section from supplied materials | [science-research-writing](https://github.com/Yila-AI/awesome-research-skills/blob/main/skills/science-research-writing/SKILL.md) · Yila-AI | Trace each sample size to the correct study and analysis. |
-| Audit the evidence behind a draft | [scientific-writing](https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/skills/scientific-writing/SKILL.md) · K-Dense-AI | Check whether exploratory outcomes are labelled as exploratory. |
-| Translate or edit academic prose | [sci-ssci-polishing](https://github.com/Yila-AI/awesome-research-skills/blob/main/skills/sci-ssci-polishing/SKILL.md) · Yila-AI | Check that an association has not become a causal effect. |
-| Edit a Word manuscript | [docx](https://github.com/anthropics/skills/blob/main/skills/docx/SKILL.md) · anthropics | Reopen the file and check numbered references and table notes. |
-| Format a manuscript for a venue | [venue-templates](https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/skills/venue-templates/SKILL.md) · K-Dense-AI | Compare the abstract length with the current author instructions. |
+| <a id="k046"></a>Draft a section from supplied materials | [science-research-writing](https://github.com/Yila-AI/awesome-research-skills/blob/main/skills/science-research-writing/SKILL.md) · Yila-AI | Trace each sample size to the correct study and analysis. |
+| <a id="k047"></a>Audit the evidence behind a draft | [scientific-writing](https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/skills/scientific-writing/SKILL.md) · K-Dense-AI | Check whether exploratory outcomes are labelled as exploratory. |
+| <a id="k048"></a>Translate or edit academic prose | [sci-ssci-polishing](https://github.com/Yila-AI/awesome-research-skills/blob/main/skills/sci-ssci-polishing/SKILL.md) · Yila-AI | Check that an association has not become a causal effect. |
+| <a id="k049"></a>Edit a Word manuscript | [docx](https://github.com/anthropics/skills/blob/main/skills/docx/SKILL.md) · anthropics | Reopen the file and check numbered references and table notes. |
+| <a id="k050"></a>Format a manuscript for a venue | [venue-templates](https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/skills/venue-templates/SKILL.md) · K-Dense-AI | Compare the abstract length with the current author instructions. |
+| <a id="k051"></a>Audit statistical reporting | [stats-reporting-audit](https://github.com/Boom5426/Nature-Paper-Skills/blob/main/skills/core/stats-reporting-audit/SKILL.md) · Boom5426 | Give 30 participants and 90 observations. Require both counts and the analysis unit. |
+| <a id="k058"></a>Report indirect effects in applied psychology | [joap-data-analysis](https://github.com/brycewang-stanford/awesome-journal-skills/blob/main/Journal-of-Applied-Psychology-Skills/skills/joap-data-analysis/SKILL.md) · brycewang-stanford | For a = .5 and b = .4, check the unstandardised product is .20 and has its own interval. |
+| <a id="k067"></a>Report comparative case selection | [nbr-qualitative-case](https://github.com/brycewang-stanford/awesome-journal-skills/blob/main/Nankai-Business-Review-Skills/skills/nbr-qualitative-case/SKILL.md) · brycewang-stanford | Remove one contrasting case. Reassess which cross-case claims remain defensible. |
+| <a id="k070"></a>Check psychology submission materials | [joap-submission](https://github.com/brycewang-stanford/Awesome-Journal-Skills/blob/main/Journal-of-Applied-Psychology-Skills/skills/joap-submission/SKILL.md) · brycewang-stanford | Insert an author name in an anonymised appendix. Require a flag before submission. |
 
 <a id="s08"></a>
 
@@ -96,14 +163,16 @@ Before using a skill, inspect its instructions, scripts, permissions, service ch
 
 | Task | Skill · Source | Check the output |
 |---|---|---|
-| Turn findings into a research talk | [research-presentation](https://github.com/Yila-AI/awesome-research-skills/blob/main/skills/research-presentation/SKILL.md) · Yila-AI | Does the slide retain the subgroup restriction and uncertainty? |
-| Plan a timed conference talk | [scientific-slides](https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/skills/scientific-slides/SKILL.md) · K-Dense-AI | Time a rehearsal including the explanation of uncertainty. |
-| Prepare a conference poster | [latex-posters](https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/skills/latex-posters/SKILL.md) · K-Dense-AI | Read the smallest caption at the intended print size. |
-| Revise an existing slide deck | [pptx](https://github.com/anthropics/skills/blob/main/skills/pptx/SKILL.md) · anthropics | Render the slides and compare labels, units and clipped text with the original. |
+| <a id="k052"></a>Turn findings into a research talk | [research-presentation](https://github.com/Yila-AI/awesome-research-skills/blob/main/skills/research-presentation/SKILL.md) · Yila-AI | Does the slide retain the subgroup restriction and uncertainty? |
+| <a id="k053"></a>Plan a timed conference talk | [scientific-slides](https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/skills/scientific-slides/SKILL.md) · K-Dense-AI | Time a rehearsal including the explanation of uncertainty. |
+| <a id="k054"></a>Prepare a conference poster | [latex-posters](https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/skills/latex-posters/SKILL.md) · K-Dense-AI | Read the smallest caption at the intended print size. |
+| <a id="k055"></a>Revise an existing slide deck | [pptx](https://github.com/anthropics/skills/blob/main/skills/pptx/SKILL.md) · anthropics | Render the slides and compare labels, units and clipped text with the original. |
+| <a id="k073"></a>Explain estimates to schools | [science-communication](https://github.com/DAAF-Contribution-Community/daaf/blob/main/.claude/skills/science-communication/SKILL.md) · DAAF-Contribution-Community | An increase from 40% to 45% is five percentage points. Keep the denominator visible. |
 
 ## Keep the list useful
 
 Found a moved file, a better check or a missing research task? [Send a suggestion](CONTRIBUTING.md). We welcome reports in English or Chinese.
 
 The [MIT licence](LICENSE) covers original repository content. Linked projects retain their own terms.
+
 
