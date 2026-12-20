@@ -4,7 +4,7 @@
 
 **Awesome AI Research Skills** helps researchers, students and research support teams choose a reusable AI agent skill for a defined task and check the result against evidence. Examples emphasise education, psychology and evidence synthesis. Submissions from other fields are welcome.
 
-**知弦 Epistely** 面向研究者、学生及科研支持人员，围绕具体任务精选可复用的智能体技能，帮助使用者回到原始证据核对输出。示例侧重教育学、心理学与证据综合，欢迎其他学科贡献。
+**Epistely** 面向研究者、学生及科研支持人员，围绕具体任务精选可复用的智能体技能，帮助使用者回到原始证据核对输出。示例侧重教育学、心理学与证据综合，欢迎其他学科贡献。
 
 ## What the directory offers · 目录提供什么
 

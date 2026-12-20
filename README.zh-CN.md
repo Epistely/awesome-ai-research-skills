@@ -4,7 +4,7 @@
 
 [English](README.md) · [按学科查找](INDEX.zh-CN.md#fields) · [按方法查找](INDEX.zh-CN.md#methods) · [推荐技能](CONTRIBUTING.md)
 
-知弦收录了 **87 项技能**，涉及 44 个来源仓库，按 8 类研究任务编排。点击技能名称可查阅原作者的说明，表格最后一栏给出了核对结果的方法。
+Epistely 收录了 **87 项技能**，涉及 44 个来源仓库，按 8 类研究任务编排。点击技能名称可查阅原作者的说明，表格最后一栏给出了核对结果的方法。
 
 第一次接触智能体技能，可以先试试 [10 个实操案例](WORKFLOWS.zh-CN.md)。例如，[复核元分析结果](WORKFLOWS.zh-CN.md#wf03)、[评估学校科学外展活动](WORKFLOWS.zh-CN.md#wf06)或[检查 PISA 数据](WORKFLOWS.zh-CN.md#wf08)。这些练习都无需安装技能。
 
@@ -169,7 +169,7 @@
 
 ## 目录如何维护
 
-[关于知弦](ABOUT.md) · [收录标准](CRITERIA.md) · [分类规则](CLASSIFICATION.md) · [早期检索记录](SEARCH.md) · [学科专项检索](DISCOVERY.md) · [后续计划](ROADMAP.md)
+[关于 Epistely](ABOUT.md) · [收录标准](CRITERIA.md) · [分类规则](CLASSIFICATION.md) · [早期检索记录](SEARCH.md) · [学科专项检索](DISCOVERY.md) · [后续计划](ROADMAP.md)
 
 欢迎用中文或英文[反馈失效链接或改进核查方法](CONTRIBUTING.md)。反馈失效链接时，提供技能名称和原网址即可。
 

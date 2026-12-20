@@ -20,4 +20,4 @@ Start with [WF06](WORKFLOWS.md#wf06). Compare an independent calculation with th
 
 For new Epistely skills, decide where the instructions, tests and licence will live before adding a link. Disclose affiliations and apply the [same criteria](CRITERIA.md) as for other submissions.
 
-收录知弦原创技能前，先明确说明、测试和许可证的存放位置，披露关联关系，并按[统一标准](CRITERIA.md)审核。
+收录 Epistely 原创技能前，先明确说明、测试和许可证的存放位置，披露关联关系，并按[统一标准](CRITERIA.md)审核。
