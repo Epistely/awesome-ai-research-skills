@@ -1,0 +1,47 @@
+name: "Suggest a skill / 推荐技能"
+description: "One skill per suggestion when possible. English or Chinese welcome. / 尽量一项一单，中英文均可。"
+title: "[Skill] "
+body:
+  - type: markdown
+    attributes:
+      value: "Public issue. Use synthetic examples only. Omit personal data, credentials and unpublished material. / 内容公开。仅用合成案例，勿附个人数据、凭据或未发表材料。"
+  - type: textarea
+    id: source
+    attributes:
+      label: "Name, upstream SKILL.md link and review date / 名称、说明直链和查阅日期"
+      description: "Include a commit link if available. / 可附固定版本链接。"
+    validations:
+      required: true
+  - type: textarea
+    id: affiliation
+    attributes:
+      label: "Owner and your relationship / 维护方及你的关联"
+      description: "Disclose sponsorship or say none. / 披露赞助或注明无关联。"
+    validations:
+      required: true
+  - type: textarea
+    id: fit
+    attributes:
+      label: "Research task, category and distinct value / 科研任务、主类及独特价值"
+      description: "Who would use it and how does it differ from existing entries? / 谁会使用，与目录已有条目有何差异？"
+    validations:
+      required: true
+  - type: textarea
+    id: example
+    attributes:
+      label: "Synthetic input, expected output and check / 合成输入、预期产出及核查方法"
+      description: "Describe a likely error and how to detect it. Separate expected and observed results. / 举出易错点与发现方法，区分预期和实测。"
+    validations:
+      required: true
+  - type: textarea
+    id: access
+    attributes:
+      label: "Access, costs, data flow and licence / 使用条件、费用、数据流及许可"
+      description: "List host, dependencies, authentication, data sent and recipient, fees and licence links. Mark unknowns. / 列出平台、依赖、认证、发送字段及接收方、费用和许可链接，注明未知项。"
+    validations:
+      required: true
+  - type: textarea
+    id: runs
+    attributes:
+      label: "Optional public test report / 可选公开测试报告"
+      description: "Include date, revision, environment, model and failures. / 附日期、版本、环境、模型及失败记录。"
