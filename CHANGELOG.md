@@ -2,7 +2,7 @@
 
 [English home](README.md) · [中文主页](README.zh-CN.md)
 
-## v1.6.1 · Unreleased / 待发布
+## v1.6.1 · 2026-12-20
 
 - Reorganised the English and Chinese guides around research tasks. Separated contribution guidance from internal planning. All 87 listings, review decisions and access notes are unchanged.
 - 中英文主页改为按研究任务导航，贡献指南与内部维护计划分开管理。87 项技能及其审核结论、使用条件均未变更。
