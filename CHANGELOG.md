@@ -2,6 +2,11 @@
 
 [English home](README.md) · [中文主页](README.zh-CN.md)
 
+## Unreleased · 待发布
+
+- 2026-12-20 · [Rechecked ten sources](SOURCE-REVIEW.md). Pinned k021 for historical use, clarified the DAAF declaration for k060, k072 and k073, and confirmed repository-level noncommercial terms for k075 and k085. Redistribution remains unverified for k022, k063, k069 and k079.
+- [复核十项来源及许可](SOURCE-REVIEW.md)。固定 k021 历史版本，澄清三项 DAAF 仓库许可，保留两项非商业限制和四项待核标记。双语使用条件汇总已按 87 行重算，未增删技能。
+
 ## v1.6.1 · 2026-12-20
 
 - Reorganised the English and Chinese guides around research tasks. Separated contribution guidance from internal planning. All 87 listings, review decisions and access notes are unchanged.
