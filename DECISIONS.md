@@ -26,6 +26,12 @@ Use synthetic cases. Keep identifying data, unpublished manuscripts, credentials
 
 Propose changes through a branch and PR by default. Publishing a release or scheduling work requires separate authorisation. / 默认通过独立分支和 PR 提交变更。版本发布和定时任务另行授权。
 
+## D006 · Organisation name / 组织名称
+
+20 December 2026 · Use **Epistely** in both languages to match the [organisation profile](https://github.com/Epistely/.github/pull/2). Keep the original names of third-party skills and projects.
+
+2026 年 12 月 20 日 · 为与[组织主页](https://github.com/Epistely/.github/pull/2)保持一致，中英文文档统一使用 **Epistely**。第三方技能和项目保留原名。
+
 ## Revisions · 决策变更
 
 Record the date, rationale, consequences and source for each new decision. Keep superseded decisions and cross-reference their replacements. / 新决策按序编号，注明日期、理由、影响和依据。保留已替代的决定，并与新决定双向关联。

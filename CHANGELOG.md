@@ -44,7 +44,7 @@
 
 ## v1.1.0 · 2026-12-19
 
-- Added the Epistely banner and bilingual task navigation. / 新增知弦横幅与双语任务导航。
+- Added the Epistely banner and bilingual task navigation. / 新增 Epistely 横幅与双语任务导航。
 - Reviewed 30 upstream documents and proposed 30 checks. No execution claims. / 复核 30 份技能说明，设计 30 项待执行检查。
 
 ## v1.0.0 · 2026-12-19
