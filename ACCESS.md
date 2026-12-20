@@ -1,8 +1,10 @@
-# Before using a skill · v1.4.0
+# Before using a skill · v1.6.0
 
-[Directory](README.md) · [中文](ACCESS.zh-CN.md) · [Test cases](REVIEW.md) · [01–20](#a001) · [21–40](#a021) · [41–60](#a041) · [61–85](#a061)
+[Directory](README.md) · [中文](ACCESS.zh-CN.md) · [Test cases](REVIEW.md) · [01–20](#a001) · [21–40](#a021) · [41–60](#a041) · [61–87](#a061)
 
-**19 December 2026 · 85 documentation checks.** Choose the example in the directory, then check dependencies, data destination and permission. The skill name opens its instructions. Host and licence links lead to upstream evidence. No skill was installed or executed. No traffic, account permissions, retention settings or invoices were observed. Branch links can change.
+**19 Dec 2026 (k001–k085) · 20 Dec 2026 (k086–k087) · 87 documentation checks.** Choose the example in the directory, then check dependencies, data destination and permission. The skill name opens its instructions. Host and licence links lead to upstream evidence. No skill was installed or executed. No traffic, account permissions, retention settings or invoices were observed. Branch links can change.
+
+**Health Vietnam** · Both entries require remote MCP access. Use synthetic inputs only. The provider documents rate limits and no authentication. The contributor reports free access. Pricing and retention remain unverified. Licence evidence covers directory material at repository level. See the [review](ISSUE-2-REVIEW.md).
 
 ## Fast decisions
 
@@ -110,7 +112,7 @@
 
 <a id="a061"></a>
 
-## 61–85
+## 61–87
 
 | Skill | Host examples | Route and requirements | Cost / data | Licence |
 |---|---|---|---|---|
@@ -139,3 +141,5 @@
 | [k083](REVIEW.md#k083) [amstar2-review-appraisal](https://github.com/radarist/structured-analytic-skills/blob/main/skills/amstar2-review-appraisal/SKILL.md) | [Codex / Claude Code](https://github.com/radarist/structured-analytic-skills) | **G** · Published reviews and AMSTAR 2 items · optional Python | H / F | [S · MIT + CC BY 4.0](https://github.com/radarist/structured-analytic-skills/blob/main/skills/amstar2-review-appraisal/SKILL.md) |
 | [k084](REVIEW.md#k084) [scoping-review-guide](https://github.com/wentorai/research-plugins/blob/main/skills/research/deep-research/scoping-review-guide/SKILL.md) | [CU + OpenClaw](https://github.com/wentorai/research-plugins) | **G** · Scoping protocol only · live databases are a separate step | H / Q | [R · MIT](https://github.com/wentorai/research-plugins/blob/main/LICENSE) |
 | [k085](REVIEW.md#k085) [cross-national-design](https://github.com/scdenney/open-science-skills/blob/main/codex/cross-national-design/SKILL.md) | [Codex / Claude Code](https://github.com/scdenney/open-science-skills) | **G** · Translation plan · omit respondent records | H / D | [R · CC BY-NC 4.0](https://github.com/scdenney/open-science-skills/blob/main/LICENSE) |
+| [k086](REVIEW.md#k086) [medical-qa-research](https://github.com/healthvietnam/healthvietnam.com/blob/main/skills/medical-qa-research/SKILL.md) | [MCP](https://github.com/healthvietnam/healthvietnam.com/blob/main/mcp/README.md) | **W** · Query, language and topic sent to healthvietnam.com | Q / Q | [R · CC BY 4.0](https://github.com/healthvietnam/healthvietnam.com/blob/main/LICENSE) |
+| [k087](REVIEW.md#k087) [lab-result-interpreter](https://github.com/healthvietnam/healthvietnam.com/blob/main/skills/lab-result-interpreter/SKILL.md) | [MCP](https://github.com/healthvietnam/healthvietnam.com/blob/main/mcp/README.md) | **W** · Synthetic age, sex, lab values and queries sent to healthvietnam.com | Q / D | [R · CC BY 4.0](https://github.com/healthvietnam/healthvietnam.com/blob/main/LICENSE) |

@@ -36,6 +36,10 @@ Each link goes to a task and a check. Tags mark possible applications, not speci
 [scientific-brainstorming](README.md#k001) · [research-grants](README.md#k003) · [research-project-brief](README.md#k009) · [jupyter-notebook](README.md#k021) · [developing-packages-r](README.md#k022) · [reproducibility-audit](README.md#k023) · [osf-api](README.md#k024) · [shap](README.md#k029) · [scientific-visualization](README.md#k038) · [matplotlib](README.md#k039) · [seaborn](README.md#k040) · [peer-review](README.md#k043) · [science-research-writing](README.md#k046) · [scientific-writing](README.md#k047) · [sci-ssci-polishing](README.md#k048) · [docx](README.md#k049) · [venue-templates](README.md#k050) · [stats-reporting-audit](README.md#k051) · [research-presentation](README.md#k052) · [scientific-slides](README.md#k053) · [latex-posters](README.md#k054) · [pptx](README.md#k055) · [data-cleaning-pipeline](README.md#k059) · [synthetic-data-workflow](README.md#k072)
 
 
+### Health research methods · 2
+
+[medical-qa-research](README.md#k086) · [lab-result-interpreter](README.md#k087)
+
 <a id="methods"></a>
 
 ## By method
@@ -52,17 +56,17 @@ Each link goes to a task and a check. Tags mark possible applications, not speci
 
 [survey-designer](README.md#k007) · [alterlab-survey-design](README.md#k010) · [edm-learning-analytics](README.md#k056) · [medical-stat-structural-eq](README.md#k057) · [criterion-referenced-rubric-generator](README.md#k062) · [lpa-agent](README.md#k079) · [cross-national-design](README.md#k085)
 
-### Search and screening · 8
+### Search and screening · 9
 
-[research-lookup](README.md#k012) · [literature-review (K-Dense)](README.md#k013) · [citation-management](README.md#k014) · [systematic-review-prisma](README.md#k015) · [systematic-screening](README.md#k016) · [literature-review (eresuntomatito)](README.md#k017) · [preprint-servers-guide](README.md#k082) · [scoping-review-guide](README.md#k084)
+[research-lookup](README.md#k012) · [literature-review (K-Dense)](README.md#k013) · [citation-management](README.md#k014) · [systematic-review-prisma](README.md#k015) · [systematic-screening](README.md#k016) · [literature-review (eresuntomatito)](README.md#k017) · [preprint-servers-guide](README.md#k082) · [scoping-review-guide](README.md#k084) · [medical-qa-research](README.md#k086)
 
 ### Data preparation and linkage · 8
 
 [pdf](README.md#k018) · [xlsx](README.md#k019) · [exploratory-data-analysis](README.md#k020) · [developing-packages-r](README.md#k022) · [data-cleaning-pipeline](README.md#k059) · [education-data-source-meps](README.md#k060) · [synthetic-data-workflow](README.md#k072) · [charls-reproduce](README.md#k074)
 
-### Reproducibility and open research · 8
+### Reproducibility and open research · 9
 
-[preregistration](README.md#k011) · [jupyter-notebook](README.md#k021) · [developing-packages-r](README.md#k022) · [reproducibility-audit](README.md#k023) · [osf-api](README.md#k024) · [synthetic-data-workflow](README.md#k072) · [charls-reproduce](README.md#k074) · [preprint-servers-guide](README.md#k082)
+[preregistration](README.md#k011) · [jupyter-notebook](README.md#k021) · [developing-packages-r](README.md#k022) · [reproducibility-audit](README.md#k023) · [osf-api](README.md#k024) · [synthetic-data-workflow](README.md#k072) · [charls-reproduce](README.md#k074) · [preprint-servers-guide](README.md#k082) · [lab-result-interpreter](README.md#k087)
 
 ### Regression and multilevel models · 9
 

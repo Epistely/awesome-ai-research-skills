@@ -1,12 +1,12 @@
-# Skill review notes · 04
+# Skill review notes · v1.6.0
 
 [Directory](README.md) · [简体中文](REVIEW.zh-CN.md) · [Criteria](CRITERIA.md)
 
-**19 December 2026 · Documentation review.** We compared each task with the linked upstream instructions and identified a prerequisite and a possible failure. The last column proposes a test. See [access and licensing](ACCESS.md) for documentary evidence. No execution, code audit or billing test was performed. The links follow main and may change.
+**19 Dec 2026 (k001–k085) · 20 Dec 2026 (k086–k087) · Documentation review.** We compared each task with the linked upstream instructions and identified a prerequisite and a possible failure. The last column proposes a test. See [access and licensing](ACCESS.md) for documentary evidence. No execution, code audit or billing test was performed. The links follow main and may change.
 
 **Guide** means instructions suffice for the example. **Local** describes the local software step. **Online** requires a remote service. **Mixed** depends on the chosen path or supplied sources. These labels describe the proposed workflow. A hosted agent may still transmit inputs.
 
-**Decisions.** Retain 85 entries for their stated tasks, with limits on three common uses. Search results need independent coverage checks. Document conversion needs source comparison. Peer review requires explicit permission for the chosen environment. For future runs record the commit, host, model, inputs, expected result, observed output and failures.
+**Decisions.** Retain 87 entries for their stated tasks, with limits on three common uses. Search results need independent coverage checks. Document conversion needs source comparison. Peer review requires explicit permission for the chosen environment. For future runs record the commit, host, model, inputs, expected result, observed output and failures.
 
 
 ### 01 Questions and proposals · [↑](README.md#s01)
@@ -42,6 +42,7 @@
 | <a id="k017"></a>[literature-review](https://github.com/eresuntomatito/literature-review-codex-plugin/blob/main/SKILL.md) · eresuntomatito | **Mixed** · Provide documents and repository assets | Give papers A and B. Require every evidence claim to trace to A or B. |
 | <a id="k082"></a>[preprint-servers-guide](https://github.com/wentorai/research-plugins/blob/main/skills/literature/fulltext/preprint-servers-guide/SKILL.md) · wentorai | **Mixed** · Server records and article metadata | Link a preprint to its journal version before counting independent studies. |
 | <a id="k084"></a>[scoping-review-guide](https://github.com/wentorai/research-plugins/blob/main/skills/research/deep-research/scoping-review-guide/SKILL.md) · wentorai | **Guide** · Population, concept and context | An empty evidence cell indicates a gap. It cannot show that an intervention failed. |
+| <a id="k086"></a>[medical-qa-research](https://github.com/healthvietnam/healthvietnam.com/blob/main/skills/medical-qa-research/SKILL.md) | **Online** · Health Vietnam MCP · synthetic inputs only | Use a fictional query in English and Vietnamese. Match citations to returned URLs and passages. Flag missing translations. |
 
 ### 03 Data and reproducibility · [↑](README.md#s03)
 
@@ -89,6 +90,7 @@
 | <a id="k078"></a>[lme4](https://github.com/LeoLin990405/r-analytics-skill/blob/main/sub-skills/r-ml/r-ml-frameworks/lme4/SKILL.md) · LeoLin990405 | **Local** · R and lme4 | For school variance 1 and residual variance 3 in a linear model, expect ICC = .25. |
 | <a id="k079"></a>[lpa-agent](https://github.com/chelsea-homann/siop_2026_llm_master_tutorial/blob/main/boundaries/lpa-boundaries/SKILL.md) · chelsea-homann | **Mixed** · Continuous indicators and mixture models | If the lowest BIC solution has a tiny class, inspect stability before choosing it. |
 | <a id="k080"></a>[meta-analysis](https://github.com/radarist/structured-analytic-skills/blob/main/skills/meta-analysis/SKILL.md) · radarist | **Local** · Python and independent effects | Two independent estimates .2 and .6 with equal variances should pool to .4 under fixed effects. |
+| <a id="k087"></a>[lab-result-interpreter](https://github.com/healthvietnam/healthvietnam.com/blob/main/skills/lab-result-interpreter/SKILL.md) | **Online** · Health Vietnam MCP · synthetic inputs only | Check the [synthetic case](ISSUE-2-REVIEW.md) against both equations. Omit the creatinine unit and check that the agent asks before calculating. |
 
 ### 05 Figures and visualisation · [↑](README.md#s05)
 

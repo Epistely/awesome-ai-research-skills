@@ -1,8 +1,10 @@
-# 使用前核查表 · v1.4.0
+# 使用前核查表 · v1.6.0
 
-[目录](README.zh-CN.md) · [English](ACCESS.md) · [测试用例](REVIEW.zh-CN.md) · [01–20](#a001) · [21–40](#a021) · [41–60](#a041) · [61–85](#a061)
+[目录](README.zh-CN.md) · [English](ACCESS.md) · [测试用例](REVIEW.zh-CN.md) · [01–20](#a001) · [21–40](#a021) · [41–60](#a041) · [61–87](#a061)
 
-**2026 年 12 月 19 日 · 85 项文档核查。** 先按主页任务定位技能，再查条件、数据去向与使用权限。点击技能名、宿主、许可可分别查看上游依据。未安装或执行技能，未观测实际网络流量、账户权限、数据留存或账单。上游分支内容会变化。
+**2026 年 12 月 19 日（k001–k085）及 20 日（k086–k087） · 87 项文档核查。** 先按主页任务定位技能，再查条件、数据去向与使用权限。点击技能名、宿主、许可可分别查看上游依据。未安装或执行技能，未观测实际网络流量、账户权限、数据留存或账单。上游分支内容会变化。
+
+**Health Vietnam** · 两项都需远程 MCP，仅使用合成输入。服务方说明免认证、有限流，投稿者称免费。价格及数据留存未独立核实。许可依据限于仓库层面的目录材料。见[审核记录](ISSUE-2-REVIEW.md)。
 
 ## 四个优先判断
 
@@ -110,7 +112,7 @@
 
 <a id="a061"></a>
 
-## 61–85
+## 61–87
 
 | 技能 | 宿主线索 | 路径与条件 | 额外费用 / 数据 | 许可 |
 |---|---|---|---|---|
@@ -139,3 +141,5 @@
 | [k083](REVIEW.zh-CN.md#k083) [amstar2-review-appraisal](https://github.com/radarist/structured-analytic-skills/blob/main/skills/amstar2-review-appraisal/SKILL.md) | [Codex / Claude Code](https://github.com/radarist/structured-analytic-skills) | **指引** · 已发表综述及 AMSTAR 2 条目，可选 Python | 未见额外门槛 / 受许可材料 | [S · MIT + CC BY 4.0](https://github.com/radarist/structured-analytic-skills/blob/main/skills/amstar2-review-appraisal/SKILL.md) |
 | [k084](REVIEW.zh-CN.md#k084) [scoping-review-guide](https://github.com/wentorai/research-plugins/blob/main/skills/research/deep-research/scoping-review-guide/SKILL.md) | [CU + OpenClaw](https://github.com/wentorai/research-plugins) | **指引** · 只起草范围综述方案，实际检索另查数据库权限 | 未见额外门槛 / 检索与标识符 | [R · MIT](https://github.com/wentorai/research-plugins/blob/main/LICENSE) |
 | [k085](REVIEW.zh-CN.md#k085) [cross-national-design](https://github.com/scdenney/open-science-skills/blob/main/codex/cross-national-design/SKILL.md) | [Codex / Claude Code](https://github.com/scdenney/open-science-skills) | **指引** · 翻译与适配方案，不含受访者记录 | 未见额外门槛 / 个体数据 | [R · CC BY-NC 4.0](https://github.com/scdenney/open-science-skills/blob/main/LICENSE) |
+| [k086](REVIEW.zh-CN.md#k086) [medical-qa-research](https://github.com/healthvietnam/healthvietnam.com/blob/main/skills/medical-qa-research/SKILL.md) | [MCP](https://github.com/healthvietnam/healthvietnam.com/blob/main/mcp/README.md) | **W** · 向 healthvietnam.com 发送检索词、语言和主题 | Q / Q | [R · CC BY 4.0](https://github.com/healthvietnam/healthvietnam.com/blob/main/LICENSE) |
+| [k087](REVIEW.zh-CN.md#k087) [lab-result-interpreter](https://github.com/healthvietnam/healthvietnam.com/blob/main/skills/lab-result-interpreter/SKILL.md) | [MCP](https://github.com/healthvietnam/healthvietnam.com/blob/main/mcp/README.md) | **W** · 向 healthvietnam.com 发送合成年龄、性别、检验值及查询 | Q / D | [R · CC BY 4.0](https://github.com/healthvietnam/healthvietnam.com/blob/main/LICENSE) |

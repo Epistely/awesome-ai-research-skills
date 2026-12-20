@@ -14,10 +14,8 @@ Our goal is to help researchers choose a skill, understand its constraints and c
 | EP-OSS-01.4 · v1.3.0 | [Education, psychology and social sciences](DISCOVERY.md), 85 skills and [multiple indexes](INDEX.md) / 学科专项检索，扩充至 85 项并建立多维索引 |
 | EP-OSS-01.5 · v1.4.0 | [Access review](ACCESS.md) for all 85 entries / 全目录使用条件核查 |
 | EP-OSS-01.6 · v1.5.0 | [Ten worked examples](WORKFLOWS.md) / 10 条实操教程 |
-
-## In review · 审核中
-
-EP-OSS-01.7 · [Community process](COMMUNITY_REVIEW.md) and [two candidate reviews](ISSUE-2-REVIEW.md) for [#2](https://github.com/Epistely/awesome-ai-research-skills/issues/2). The process and individual admission decisions are reviewed separately. / 社区流程与两项技能的收录决定分别审核。
+| EP-OSS-01.7 | [Community review process](COMMUNITY_REVIEW.md) and [first assessments](ISSUE-2-REVIEW.md) / 社区审核流程及首批评估 |
+| EP-OSS-01.8 · v1.6.0 | First community entries, 87 skills from 44 repositories / 首批社区收录，共 87 项技能、44 个仓库 |
 
 ## Proposed work · 后续建议
 

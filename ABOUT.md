@@ -60,6 +60,7 @@ Selection reflects editorial judgement. Stars, sponsor relationships and reposit
 - [hermes-hq/hodios-dist](https://github.com/hermes-hq/hodios-dist)
 - [keemanxp/thematic-analysis-skill](https://github.com/keemanxp/thematic-analysis-skill)
 - [radarist/structured-analytic-skills](https://github.com/radarist/structured-analytic-skills)
+- [healthvietnam/healthvietnam.com](https://github.com/healthvietnam/healthvietnam.com)
 - [scdenney/open-science-skills](https://github.com/scdenney/open-science-skills)
 - [xjtulyc/MedgeClaw](https://github.com/xjtulyc/MedgeClaw)
 - [xjtulyc/awesome-rosetta-skills](https://github.com/xjtulyc/awesome-rosetta-skills)

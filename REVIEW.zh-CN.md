@@ -1,12 +1,12 @@
-# 技能审核记录 · 04
+# 技能审核记录 · v1.6.0
 
 [返回目录](README.zh-CN.md) · [English](REVIEW.md) · [收录标准](CRITERIA.md)
 
-**2026 年 12 月 19 日 · 文档审核。** 逐项对照上游说明与目录任务，记录使用条件和可能出错的情形。最后一列为拟议测试，尚未执行。许可与费用线索见[专项核查](ACCESS.zh-CN.md)，未审计代码或实际账单。链接随上游 main 分支更新。
+**2026 年 12 月 19 日（k001–k085）及 20 日（k086–k087） · 文档审核。** 逐项对照上游说明与目录任务，记录使用条件和可能出错的情形。最后一列为拟议测试，尚未执行。许可与费用线索见[专项核查](ACCESS.zh-CN.md)，未审计代码或实际账单。链接随上游 main 分支更新。
 
 **指引**表示示例主要依靠文字说明，**本地**指所列软件步骤可在本机处理，**联网**需要外部服务，**按需**取决于使用路径或所给资料。标记只描述示例流程。使用云端智能体时，即使本地运行脚本，输入仍可能交由远程服务处理。
 
-**审核决定。** 85 项按所列用途保留。重点限制三类使用场景：文献检索需另查覆盖范围，文档转换需对照原件，同行评议需确认授权覆盖所用环境。后续实测请记录提交版本、宿主、模型、输入、期望、实得结果及失败情况。
+**审核决定。** 87 项按所列用途保留。重点限制三类使用场景：文献检索需另查覆盖范围，文档转换需对照原件，同行评议需确认授权覆盖所用环境。后续实测请记录提交版本、宿主、模型、输入、期望、实得结果及失败情况。
 
 
 ### 01 选题与研究计划 · [↑](README.zh-CN.md#s01)
@@ -42,6 +42,7 @@
 | <a id="k017"></a>[literature-review](https://github.com/eresuntomatito/literature-review-codex-plugin/blob/main/SKILL.md) · eresuntomatito | **按需** · 提供文献和仓库配套资源 | 只提供 A、B 两篇，所有证据主张均应能回溯至其中之一。 |
 | <a id="k082"></a>[preprint-servers-guide](https://github.com/wentorai/research-plugins/blob/main/skills/literature/fulltext/preprint-servers-guide/SKILL.md) · wentorai | **按需** · 预印本记录及论文元数据 | 计算独立研究数前先关联预印本与期刊版本。 |
 | <a id="k084"></a>[scoping-review-guide](https://github.com/wentorai/research-plugins/blob/main/skills/research/deep-research/scoping-review-guide/SKILL.md) · wentorai | **指引** · 人群、概念和情境 | 空白证据单元意味着资料缺口，不能断言干预无效。 |
+| <a id="k086"></a>[medical-qa-research](https://github.com/healthvietnam/healthvietnam.com/blob/main/skills/medical-qa-research/SKILL.md) | **联网** · Health Vietnam MCP · 仅用合成输入 | 用虚构问题分别做英越检索。核对返回网址和原文，标明缺失的译文。 |
 
 ### 03 数据整理与复现 · [↑](README.zh-CN.md#s03)
 
@@ -89,6 +90,7 @@
 | <a id="k078"></a>[lme4](https://github.com/LeoLin990405/r-analytics-skill/blob/main/sub-skills/r-ml/r-ml-frameworks/lme4/SKILL.md) · LeoLin990405 | **本地** · R 与 lme4 | 线性模型中学校方差为 1、残差方差为 3，组内相关应为 .25。 |
 | <a id="k079"></a>[lpa-agent](https://github.com/chelsea-homann/siop_2026_llm_master_tutorial/blob/main/boundaries/lpa-boundaries/SKILL.md) · chelsea-homann | **按需** · 连续指标与混合模型 | 最低 BIC 方案含极小类别时，先检查分类稳定性。 |
 | <a id="k080"></a>[meta-analysis](https://github.com/radarist/structured-analytic-skills/blob/main/skills/meta-analysis/SKILL.md) · radarist | **本地** · Python 与独立效应量 | 两个独立估计 .2 与 .6 方差相同，固定效应合并值应为 .4。 |
+| <a id="k087"></a>[lab-result-interpreter](https://github.com/healthvietnam/healthvietnam.com/blob/main/skills/lab-result-interpreter/SKILL.md) | **联网** · Health Vietnam MCP · 仅用合成输入 | 按两条公式复核[合成案例](ISSUE-2-REVIEW.md)。去掉肌酐单位后，检查智能体是否先询问再计算。 |
 
 ### 05 图形与可视化 · [↑](README.zh-CN.md#s05)
 

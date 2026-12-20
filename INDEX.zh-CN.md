@@ -36,6 +36,10 @@
 [scientific-brainstorming](README.zh-CN.md#k001) · [research-grants](README.zh-CN.md#k003) · [research-project-brief](README.zh-CN.md#k009) · [jupyter-notebook](README.zh-CN.md#k021) · [developing-packages-r](README.zh-CN.md#k022) · [reproducibility-audit](README.zh-CN.md#k023) · [osf-api](README.zh-CN.md#k024) · [shap](README.zh-CN.md#k029) · [scientific-visualization](README.zh-CN.md#k038) · [matplotlib](README.zh-CN.md#k039) · [seaborn](README.zh-CN.md#k040) · [peer-review](README.zh-CN.md#k043) · [science-research-writing](README.zh-CN.md#k046) · [scientific-writing](README.zh-CN.md#k047) · [sci-ssci-polishing](README.zh-CN.md#k048) · [docx](README.zh-CN.md#k049) · [venue-templates](README.zh-CN.md#k050) · [stats-reporting-audit](README.zh-CN.md#k051) · [research-presentation](README.zh-CN.md#k052) · [scientific-slides](README.zh-CN.md#k053) · [latex-posters](README.zh-CN.md#k054) · [pptx](README.zh-CN.md#k055) · [data-cleaning-pipeline](README.zh-CN.md#k059) · [synthetic-data-workflow](README.zh-CN.md#k072)
 
 
+### 健康研究方法 · 2
+
+[medical-qa-research](README.zh-CN.md#k086) · [lab-result-interpreter](README.zh-CN.md#k087)
+
 <a id="methods"></a>
 
 ## 按研究方法与工作流程
@@ -52,17 +56,17 @@
 
 [survey-designer](README.zh-CN.md#k007) · [alterlab-survey-design](README.zh-CN.md#k010) · [edm-learning-analytics](README.zh-CN.md#k056) · [medical-stat-structural-eq](README.zh-CN.md#k057) · [criterion-referenced-rubric-generator](README.zh-CN.md#k062) · [lpa-agent](README.zh-CN.md#k079) · [cross-national-design](README.zh-CN.md#k085)
 
-### 检索与筛选 · 8
+### 检索与筛选 · 9
 
-[research-lookup](README.zh-CN.md#k012) · [literature-review (K-Dense)](README.zh-CN.md#k013) · [citation-management](README.zh-CN.md#k014) · [systematic-review-prisma](README.zh-CN.md#k015) · [systematic-screening](README.zh-CN.md#k016) · [literature-review (eresuntomatito)](README.zh-CN.md#k017) · [preprint-servers-guide](README.zh-CN.md#k082) · [scoping-review-guide](README.zh-CN.md#k084)
+[research-lookup](README.zh-CN.md#k012) · [literature-review (K-Dense)](README.zh-CN.md#k013) · [citation-management](README.zh-CN.md#k014) · [systematic-review-prisma](README.zh-CN.md#k015) · [systematic-screening](README.zh-CN.md#k016) · [literature-review (eresuntomatito)](README.zh-CN.md#k017) · [preprint-servers-guide](README.zh-CN.md#k082) · [scoping-review-guide](README.zh-CN.md#k084) · [medical-qa-research](README.zh-CN.md#k086)
 
 ### 数据处理与关联 · 8
 
 [pdf](README.zh-CN.md#k018) · [xlsx](README.zh-CN.md#k019) · [exploratory-data-analysis](README.zh-CN.md#k020) · [developing-packages-r](README.zh-CN.md#k022) · [data-cleaning-pipeline](README.zh-CN.md#k059) · [education-data-source-meps](README.zh-CN.md#k060) · [synthetic-data-workflow](README.zh-CN.md#k072) · [charls-reproduce](README.zh-CN.md#k074)
 
-### 复现与开放研究 · 8
+### 复现与开放研究 · 9
 
-[preregistration](README.zh-CN.md#k011) · [jupyter-notebook](README.zh-CN.md#k021) · [developing-packages-r](README.zh-CN.md#k022) · [reproducibility-audit](README.zh-CN.md#k023) · [osf-api](README.zh-CN.md#k024) · [synthetic-data-workflow](README.zh-CN.md#k072) · [charls-reproduce](README.zh-CN.md#k074) · [preprint-servers-guide](README.zh-CN.md#k082)
+[preregistration](README.zh-CN.md#k011) · [jupyter-notebook](README.zh-CN.md#k021) · [developing-packages-r](README.zh-CN.md#k022) · [reproducibility-audit](README.zh-CN.md#k023) · [osf-api](README.zh-CN.md#k024) · [synthetic-data-workflow](README.zh-CN.md#k072) · [charls-reproduce](README.zh-CN.md#k074) · [preprint-servers-guide](README.zh-CN.md#k082) · [lab-result-interpreter](README.zh-CN.md#k087)
 
 ### 回归与多层模型 · 9
 

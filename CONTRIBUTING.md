@@ -46,14 +46,14 @@ When changing an entry, update both [English](REVIEW.md) and [Chinese](REVIEW.zh
 
 ## Maintain the index · 维护索引
 
-Choose an unused ID, starting with k086 for the next entry. Copy the anchor into both README and both REVIEW rows. Never reuse retired IDs. Add links to both INDEX files in at least one field and one method group. Update counts and test links in Preview. A second skill with the same name needs an owner qualifier in the index.
+Choose an unused ID, starting with k088 for the next entry. Copy the anchor into both README and both REVIEW rows. Never reuse retired IDs. Add links to both INDEX files in at least one field and one method group. Update counts and test links in Preview. A second skill with the same name needs an owner qualifier in the index.
 
-下一个编号从 k086 起。用同一编号标记两份主页和两份审核表，旧编号不回收。两份索引中各补至少一个学科和方法标签，修改组内数量并检查跳转。同名技能须在索引中注明来源。
+下一个编号从 k088 起。用同一编号标记两份主页和两份审核表，旧编号不回收。两份索引中各补至少一个学科和方法标签，修改组内数量并检查跳转。同名技能须在索引中注明来源。
 
 ```markdown
-<a id="k086"></a>
-[skill-name](README.md#k086)
-[skill-name](README.zh-CN.md#k086)
+<a id="k088"></a>
+[skill-name](README.md#k088)
+[skill-name](README.zh-CN.md#k088)
 ```
 
 ## Access review · 使用条件审核
