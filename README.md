@@ -1,18 +1,14 @@
 ![Epistely — Awesome AI Research Skills](epistely-banner.png)
 
-**Epistely · 知弦**　 /　English · [简体中文](README.zh-CN.md) · [Review notes](REVIEW.md) · [Contribute](CONTRIBUTING.md)
+# Awesome AI Research Skills
 
-**[10 worked workflows](WORKFLOWS.md)**　[Outreach pre/post](WORKFLOWS.md#wf06) · [PISA](WORKFLOWS.md#wf08) · [Meta-analysis](WORKFLOWS.md#wf03)
+[简体中文](README.zh-CN.md) · [Browse by field](INDEX.md#fields) · [Browse by method](INDEX.md#methods) · [Suggest a skill](CONTRIBUTING.md)
 
-**Find a research skill. Check what it gives you.** Each entry pairs a link to the original instructions with a practical check.
+Epistely’s catalogue brings together **87 skills from 44 repositories** across eight research tasks. Each entry links to the original instructions and gives you a way to check the result.
 
-87 skills · 8 tasks · 44 repositories · v1.6.0
+If you’re new to agent skills, try one of the [10 worked examples](WORKFLOWS.md). You can [check a meta-analysis](WORKFLOWS.md#wf03), [evaluate a school outreach activity](WORKFLOWS.md#wf06) or [prepare a PISA analysis](WORKFLOWS.md#wf08) without installing a skill.
 
-**[Check platforms, costs, licences and privacy](ACCESS.md)**
-
-[By field](INDEX.md#fields) · [By method](INDEX.md#methods) · [Coverage gaps](INDEX.md#gaps) · [Discovery log](DISCOVERY.md)
-
-[Earlier searches](SEARCH.md) · **Start here**　[Plan a survey](#s01) → [Check reproducibility](#s03) → [Analyse the data](#s04) → [Audit the report](#s07)
+## Browse by task
 
 | Plan and analyse | Interpret and communicate |
 |---|---|
@@ -21,11 +17,9 @@
 | [03 Data and reproducibility](#s03) | [07 Writing and submission](#s07) |
 | [04 Statistics and modelling](#s04) | [08 Talks and posters](#s08) |
 
-> **Before you start** · See [requirements and proposed tests](REVIEW.md). Instructions reviewed · 19 Dec 2026 (k001–k085) · 20 Dec 2026 (k086–k087). None of the skills has been run for this edition.
+We reviewed the instructions for k001–k085 on 19 December 2026 and k086–k087 on 20 December. We haven’t run these skills. See the [proposed checks](REVIEW.md) and [coverage gaps](INDEX.md#gaps).
 
-[About](ABOUT.md) · [Classification](CLASSIFICATION.md) · [Selection criteria](CRITERIA.md) · [Suggest a skill](CONTRIBUTING.md) · [Changes](CHANGELOG.md)
-
-Before using a skill, inspect its instructions, scripts, permissions, service charges and licence. Start with synthetic inputs. Check authorisation before sharing research records or confidential manuscripts.
+Before you run a skill, check its scripts, permissions, [costs, licence and data handling](ACCESS.md). Start with synthetic data. Confirm you have permission before sharing research records or confidential manuscripts.
 
 <a id="s01"></a>
 
@@ -171,10 +165,10 @@ Before using a skill, inspect its instructions, scripts, permissions, service ch
 | <a id="k055"></a>Revise an existing slide deck | [pptx](https://github.com/anthropics/skills/blob/main/skills/pptx/SKILL.md) · anthropics | Render the slides and compare labels, units and clipped text with the original. |
 | <a id="k073"></a>Explain estimates to schools | [science-communication](https://github.com/DAAF-Contribution-Community/daaf/blob/main/.claude/skills/science-communication/SKILL.md) · DAAF-Contribution-Community | An increase from 40% to 45% is five percentage points. Keep the denominator visible. |
 
-## Keep the list useful
+## Sources and contributions
 
-Found a moved file, a better check or a missing research task? [Send a suggestion](CONTRIBUTING.md). We welcome reports in English or Chinese.
+[About Epistely](ABOUT.md) · [Selection criteria](CRITERIA.md) · [Classification](CLASSIFICATION.md) · [Search history](SEARCH.md) · [Subject searches](DISCOVERY.md) · [Roadmap](ROADMAP.md)
 
-The [MIT licence](LICENSE) covers original repository content. Linked projects retain their own terms.
+[Report a broken link or suggest a better check](CONTRIBUTING.md) in English or Chinese. For a broken link, the skill name and old URL are enough.
 
-
+[v1.6.1 changes](CHANGELOG.md) · The [MIT licence](LICENSE) covers original material in this repository. Linked projects have their own terms.

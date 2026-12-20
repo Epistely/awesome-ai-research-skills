@@ -1,31 +1,23 @@
-# Roadmap · 项目路线图
+# Editorial priorities · 后续计划
 
-[Status / 交接](PROJECT_STATUS.md) · [Decisions / 决策](DECISIONS.md) · [Changelog / 更新记录](CHANGELOG.md)
+[Current coverage / 目录现状](PROJECT_STATUS.md) · [Past changes / 更新记录](CHANGELOG.md) · [Contribute / 参与贡献](CONTRIBUTING.md)
 
-Our goal is to help researchers choose a skill, understand its constraints and check its output. / 目标是帮助研究者选择技能、理解使用限制并核查产出。
+These proposals are open for discussion. / 以下是供讨论的方向，尚未排期。
 
-## Delivered · 已完成
+## Verify sources and permissions · 复核来源与许可
 
-| Stage / 阶段 | Outcome / 交付 |
-|---|---|
-| EP-OSS-01.1 · v1.0.0 | Bilingual catalogue and [selection criteria](CRITERIA.md) / 双语目录与收录标准 |
-| EP-OSS-01.2 · v1.1.0 | Homepage, branding and [review notes](REVIEW.md) / 主页、视觉设计与首批审核 |
-| EP-OSS-01.3 · v1.2.0 | [Systematic search](SEARCH.md) to 55 skills / 系统检索，扩充至 55 项 |
-| EP-OSS-01.4 · v1.3.0 | [Education, psychology and social sciences](DISCOVERY.md), 85 skills and [multiple indexes](INDEX.md) / 学科专项检索，扩充至 85 项并建立多维索引 |
-| EP-OSS-01.5 · v1.4.0 | [Access review](ACCESS.md) for all 85 entries / 全目录使用条件核查 |
-| EP-OSS-01.6 · v1.5.0 | [Ten worked examples](WORKFLOWS.md) / 10 条实操教程 |
-| EP-OSS-01.7 | [Community review process](COMMUNITY_REVIEW.md) and [first assessments](ISSUE-2-REVIEW.md) / 社区审核流程及首批评估 |
-| EP-OSS-01.8 · v1.6.0 | First community entries, 87 skills from 44 repositories / 首批社区收录，共 87 项技能、44 个仓库 |
+Help locate a documented successor for k021 or clarify the redistribution terms for k022, k063, k069 and k079. A link to the relevant upstream file and its date will help us update both editions.
 
-## Proposed work · 后续建议
+欢迎提供 k021 的后续维护地址，或帮助核实 k022、k063、k069、k079 的再分发条款。请附上游文件链接和日期，以便同步更新双语说明。
 
-These are options for the maintainer. Timing and version numbers remain open. / 以下供维护者选择，尚未排期或指定版本。
+## Try a worked example · 复核实操案例
 
-| Priority / 顺序 | Work / 工作 | Completion evidence / 验收依据 |
-|---|---|---|
-| 1 | Recheck flagged sources / 复核存疑来源 | For each ID in the [open questions](PROJECT_STATUS.md), record a dated upstream reference or an explicit unknown in both access tables. / 逐项在双语使用条件表中记录日期和上游依据，无法确认时标为未知。 |
-| 2 | Pilot a workflow check / 试点工作流核验 | Start with [WF06](WORKFLOWS.md#wf06). Record synthetic input, independent calculation, expected and observed results, and deviations. Label unrun steps. / 从 [WF06](WORKFLOWS.zh-CN.md#wf06) 开始，记录合成输入、独立手算、预期与实际结果、偏差及未运行步骤。 |
+Start with [WF06](WORKFLOWS.md#wf06). Compare an independent calculation with the worked answer. If you run a skill, report the version, synthetic inputs, expected and observed results, discrepancies and any steps you skipped.
 
-For future original skills, decide where code, tests and licences will live before linking them here. Apply the same selection criteria and disclose affiliation. / 开发原创技能时，先明确代码、测试与许可证的存放位置，再按相同标准审核并披露关联关系。
+从 [WF06 学校外展活动](WORKFLOWS.zh-CN.md#wf06) 入手，先独立核算，再与答案比较。若实际运行技能，请附版本、合成输入、预期值、实得值和差异，注明跳过的步骤。
 
-Mark work in progress with a linked issue or PR. Move it to delivered after merge and cite the evidence. / 开始后附上 Issue 或 PR 链接，合并后凭依据移入已完成区。
+## Original skills · 原创技能
+
+For new Epistely skills, decide where the instructions, tests and licence will live before adding a link. Disclose affiliations and apply the [same criteria](CRITERIA.md) as for other submissions.
+
+收录知弦原创技能前，先明确说明、测试和许可证的存放位置，披露关联关系，并按[统一标准](CRITERIA.md)审核。

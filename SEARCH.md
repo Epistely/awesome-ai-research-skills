@@ -2,7 +2,7 @@
 
 [English](README.md) · [中文](README.zh-CN.md) · [Selection criteria / 收录标准](CRITERIA.md)
 
-**EP-OSS-01.3 · 2026-12-19** · Targeted web searches restricted to GitHub. The 20 searches below yielded 81 distinct URL strings ending in SKILL.md. Removing one non-file path and one case variant left 79 candidate paths. We prioritised tasks underrepresented in v1.1.0 and attempted to retrieve instructions for 31 shortlisted candidates. One page could not be retrieved and five overlapping tasks were set aside. We added 25 entries. The 30 earlier links were checked separately.
+**2026-12-19** · Targeted web searches restricted to GitHub. The 20 searches below yielded 81 distinct URL strings ending in SKILL.md. Removing one non-file path and one case variant left 79 candidate paths. We prioritised tasks underrepresented in v1.1.0 and attempted to retrieve instructions for 31 shortlisted candidates. One page could not be retrieved and five overlapping tasks were set aside. We added 25 entries. The 30 earlier links were checked separately.
 
 本轮用网页检索限定 GitHub 域名，提取返回文本中的技能文件地址。81 个不同字符串中去掉 1 个非文件路径和 1 个大小写变体，剩 79 个候选地址。优先选择旧版覆盖不足的任务，选出 31 项尝试查阅原文，30 项可读取，其中 5 项与已选任务重叠。新增 25 项，另行复查旧版 30 个链接。
 

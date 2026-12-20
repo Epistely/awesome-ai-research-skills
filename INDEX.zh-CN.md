@@ -4,7 +4,7 @@
 
 **[10 条科研工作流](WORKFLOWS.zh-CN.md)**　[外展活动前后测](WORKFLOWS.zh-CN.md#wf06) · [PISA](WORKFLOWS.zh-CN.md#wf08) · [元分析](WORKFLOWS.zh-CN.md#wf03)
 
-点击技能名可直达任务和核查方法。标签表示可考虑的应用场景，不代表已完成学科验证。同一技能可出现在多组。
+同一项技能可以出现在多个学科或方法下。点击名称查看具体任务和核查方法。分类仅供查找，技能在相应领域的表现仍需验证。
 
 - **学校干预**　[experimental-design](README.zh-CN.md#k004) → [criterion-referenced-rubric-generator](README.zh-CN.md#k062) → [lme4](README.zh-CN.md#k078) → [science-communication](README.zh-CN.md#k073)
 - **量表开发**　[alterlab-survey-design](README.zh-CN.md#k010) → [medical-stat-structural-eq](README.zh-CN.md#k057) → [joap-data-analysis](README.zh-CN.md#k058)

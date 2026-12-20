@@ -2,13 +2,17 @@
 
 [English home](README.md) · [中文主页](README.zh-CN.md)
 
+## v1.6.1 · Unreleased / 待发布
+
+- Reorganised the English and Chinese guides around research tasks. Separated contribution guidance from internal planning. All 87 listings, review decisions and access notes are unchanged.
+- 中英文主页改为按研究任务导航，贡献指南与内部维护计划分开管理。87 项技能及其审核结论、使用条件均未变更。
+
 ## v1.6.0 · 2026-12-20
 
-- EP-OSS-01.8 · Thanks to [@pluginmd](https://github.com/pluginmd) for [#2](https://github.com/Epistely/awesome-ai-research-skills/issues/2) on behalf of Health Vietnam. Added [k086](README.md#k086) for single-provider multilingual lookup and [k087](README.md#k087) for synthetic formula checks. 87 skills, 44 repositories, 8 tasks.
+- Thanks to [@pluginmd](https://github.com/pluginmd) for [#2](https://github.com/Epistely/awesome-ai-research-skills/issues/2) on behalf of Health Vietnam. Added [k086](README.md#k086) for single-provider multilingual lookup and [k087](README.md#k087) for synthetic formula checks. 87 skills, 44 repositories, 8 tasks.
 - 感谢 @pluginmd 代表 Health Vietnam 推荐首批社区条目。[k086](README.zh-CN.md#k086) 限站内多语言检索，[k087](README.zh-CN.md#k087) 限合成数据公式复核。共 87 项技能、44 个仓库、8 类任务。
 - [Documentation review only / 仅文档审核](ISSUE-2-REVIEW.md) · Remote MCP, synthetic inputs only. No runtime or clinical validation. / 远程 MCP，仅用合成输入，未实测技能或验证临床表现。
-
-- 2026-12-20 · EP-OSS-01.7 · Added issue templates, [review guidance](COMMUNITY_REVIEW.md) and [two assessments](ISSUE-2-REVIEW.md). No catalogue additions. / 新增提案与更正模板、审核流程及两项初审记录，未新增目录条目。
+- Added issue templates, [review guidance](COMMUNITY_REVIEW.md) and [two assessments](ISSUE-2-REVIEW.md). No catalogue additions. / 新增提案与更正模板、审核流程及两项初审记录，未新增目录条目。
 
 ## v1.5.0 · 2026-12-20
 
@@ -47,4 +51,3 @@
 - Paired English and Chinese entries with practical output checks. / 中英文条目均配有实际核查方法。
 - Added selection rules, evidence labels and a browser editing checklist. / 增加收录标准、证据层级与网页维护清单。
 - Separated the experimental extraction audit from this directory. The initial draft retains the example code. / 实验性提取核查技能单独保留在初稿中，本目录只收录外部链接与编辑说明。
-

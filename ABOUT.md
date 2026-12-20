@@ -1,4 +1,4 @@
-# About Epistely’s directory · 项目定位
+# About the catalogue · 关于目录
 
 [English home](README.md) · [中文主页](README.zh-CN.md)
 
@@ -68,7 +68,6 @@ Selection reflects editorial judgement. Stars, sponsor relationships and reposit
 
 [Discovery / 专项检索](DISCOVERY.md) · [Earlier search / 上轮检索](SEARCH.md)
 
-Editors maintain the two homepages directly. No installation, build or account with a model provider is required to browse this directory. External skills may have separate requirements.
+You can browse both editions on GitHub without installing anything or opening a model provider account. Individual skills have their own requirements.
 
-维护者直接编辑两份主页。浏览目录无需安装软件、构建项目或开通模型服务。运行外部技能可能另有要求。
-
+在 GitHub 上浏览中英文目录无需安装软件或开通模型服务。各项技能的运行条件请查阅对应说明。
