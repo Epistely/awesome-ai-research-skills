@@ -6,7 +6,7 @@
 
 **按研究任务选技能，按原始证据核对结果。** 每一项都附有上游技能说明和一条核查建议。
 
-85 项技能 · 8 类任务 · 43 个来源仓库 · v1.5.0
+87 项技能 · 8 类任务 · 44 个来源仓库 · v1.6.0
 
 **[查看平台、费用、许可与隐私](ACCESS.zh-CN.md)**
 
@@ -21,7 +21,7 @@
 | [03 数据整理与复现](#s03) | [07 写作与投稿](#s07) |
 | [04 统计分析与建模](#s04) | [08 学术报告与海报](#s08) |
 
-> **使用前** · 先看[运行条件及建议测试](REVIEW.zh-CN.md)。本版于 2026 年 12 月 19 日核对说明，尚未运行这些技能。
+> **使用前** · 先看[运行条件及建议测试](REVIEW.zh-CN.md)。核对说明日期为 2026 年 12 月 19 日（k001–k085）及 20 日（k086–k087），尚未运行这些技能。
 
 [项目定位](ABOUT.md) · [分类规则](CLASSIFICATION.md) · [收录标准](CRITERIA.md) · [推荐技能](CONTRIBUTING.md) · [更新记录](CHANGELOG.md)
 
@@ -64,6 +64,7 @@
 | <a id="k017"></a>仅综合指定文献集 | [literature-review](https://github.com/eresuntomatito/literature-review-codex-plugin/blob/main/SKILL.md) · eresuntomatito | 只提供 A、B 两篇，所有证据主张均应能回溯至其中之一。 |
 | <a id="k082"></a>追踪预印本版本 | [preprint-servers-guide](https://github.com/wentorai/research-plugins/blob/main/skills/literature/fulltext/preprint-servers-guide/SKILL.md) · wentorai | 计算独立研究数前先关联预印本与期刊版本。 |
 | <a id="k084"></a>绘制范围综述证据分布 | [scoping-review-guide](https://github.com/wentorai/research-plugins/blob/main/skills/research/deep-research/scoping-review-guide/SKILL.md) · wentorai | 空白证据单元意味着资料缺口，不能断言干预无效。 |
+| <a id="k086"></a>仅在 Health Vietnam 站内对照多语言资料 | [medical-qa-research](https://github.com/healthvietnam/healthvietnam.com/blob/main/skills/medical-qa-research/SKILL.md) · Health Vietnam | 返回链接的语言和原文是否支持该说法？文献覆盖范围须另查。 |
 
 <a id="s03"></a>
 
@@ -115,6 +116,7 @@
 | <a id="k078"></a>拟合学校随机截距模型 | [lme4](https://github.com/LeoLin990405/r-analytics-skill/blob/main/sub-skills/r-ml/r-ml-frameworks/lme4/SKILL.md) · LeoLin990405 | 线性模型中学校方差为 1、残差方差为 3，组内相关应为 .25。 |
 | <a id="k079"></a>比较潜在剖面方案 | [lpa-agent](https://github.com/chelsea-homann/siop_2026_llm_master_tutorial/blob/main/boundaries/lpa-boundaries/SKILL.md) · chelsea-homann | 最低 BIC 方案含极小类别时，先检查分类稳定性。 |
 | <a id="k080"></a>复核逆方差加权合并 | [meta-analysis](https://github.com/radarist/structured-analytic-skills/blob/main/skills/meta-analysis/SKILL.md) · radarist | 两个独立估计 .2 与 .6 方差相同，固定效应合并值应为 .4。 |
+| <a id="k087"></a>仅用合成检验值复核衍生变量公式 | [lab-result-interpreter](https://github.com/healthvietnam/healthvietnam.com/blob/main/skills/lab-result-interpreter/SKILL.md) · Health Vietnam | 单位和舍入结果是否与[独立复算](ISSUE-2-REVIEW.md)一致？不用于临床解读。 |
 
 <a id="s05"></a>
 

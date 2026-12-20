@@ -2,7 +2,7 @@
 
 [Maintenance instructions / 维护入口](AGENTS.md) · [Roadmap / 路线图](ROADMAP.md) · [Decisions / 决策](DECISIONS.md) · [History / 历史](CHANGELOG.md)
 
-**2026-12-20 · v1.5.0** · [Reviewed baseline / 核查基线 aaa0d88](https://github.com/Epistely/awesome-ai-research-skills/commit/aaa0d88996413356b4a39690c1c7077f0de52a32) · [Merged PR / 已合并 #1](https://github.com/Epistely/awesome-ai-research-skills/pull/1)
+**2026-12-20 · v1.6.0** · [Catalogue changes / 目录更新](CHANGELOG.md) · [Review baseline / 初审基线](https://github.com/Epistely/awesome-ai-research-skills/commit/78a2f547f53857fd895eac7cea9741ae5a855e10)
 
 Epistely curates reusable AI research skills with bilingual examples and checks. The version above identifies catalogue content. Check GitHub separately for tags and releases.
 
@@ -18,17 +18,17 @@ Epistely curates reusable AI research skills with bilingual examples and checks.
 
 | Area / 范围 | Evidence / 依据 |
 |---|---|
-| [Directory](README.md) · [目录](README.zh-CN.md) | 85 skills from 43 repositories across 8 tasks. / 85 项技能，43 个来源仓库，8 类任务。 |
+| [Directory](README.md) · [目录](README.zh-CN.md) | 87 skills from 44 repositories across 8 tasks. / 87 项技能，44 个来源仓库，8 类任务。 |
 | [Index](INDEX.md) · [索引](INDEX.zh-CN.md) | Multiple field and method tags may point to one ID. / 同一编号可出现在多个领域和方法中，统计时去重。 |
 | [Review](REVIEW.md) · [审核](REVIEW.zh-CN.md) | Each entry has an output check. / 每项均有产出核查方法。 |
-| [Access](ACCESS.md) · [使用条件](ACCESS.zh-CN.md) | Documentation reviewed on 2026-12-19. / 平台、费用、许可和数据流以当日文档为据。 |
+| [Access](ACCESS.md) · [使用条件](ACCESS.zh-CN.md) | Documentation reviewed on 2026-12-19 (k001–k085) and 2026-12-20 (k086–k087). / 平台、费用、许可和数据流以当日文档为据。 |
 | [Workflows](WORKFLOWS.md) · [教程](WORKFLOWS.zh-CN.md) | WF01–WF10 use synthetic cases. Third-party skills and chains remain untested. / 10 条合成案例，第三方技能及串联效果尚未实测。 |
 
 The offline check passed at this baseline. External availability, current pricing and licence scope require separate verification. / 基线离线检查通过。外链可用性、实时费用与许可范围需另行核实。
 
 ## Community review · 社区审核
 
-[Issue #2 assessment / 首批审核](ISSUE-2-REVIEW.md) · 2026-12-20. Receipt acknowledged. Two scoped recommendations await maintainer decisions. Check the latest thread before following up. / 已确认收到，两项限定用途的收录建议待维护者决定。跟进前核对最新讨论。
+[Issue #2 assessment / 首批审核](ISSUE-2-REVIEW.md) · 2026-12-20. Approved k086 and k087 for the documented tasks only. Use synthetic data. / 已批准两项限定用途，限合成数据。
 
 ## Open questions · 待核查
 

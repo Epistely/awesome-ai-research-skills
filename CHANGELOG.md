@@ -2,7 +2,11 @@
 
 [English home](README.md) · [中文主页](README.zh-CN.md)
 
-## Unreleased · 待发布
+## v1.6.0 · 2026-12-20
+
+- EP-OSS-01.8 · Thanks to [@pluginmd](https://github.com/pluginmd) for [#2](https://github.com/Epistely/awesome-ai-research-skills/issues/2) on behalf of Health Vietnam. Added [k086](README.md#k086) for single-provider multilingual lookup and [k087](README.md#k087) for synthetic formula checks. 87 skills, 44 repositories, 8 tasks.
+- 感谢 @pluginmd 代表 Health Vietnam 推荐首批社区条目。[k086](README.zh-CN.md#k086) 限站内多语言检索，[k087](README.zh-CN.md#k087) 限合成数据公式复核。共 87 项技能、44 个仓库、8 类任务。
+- [Documentation review only / 仅文档审核](ISSUE-2-REVIEW.md) · Remote MCP, synthetic inputs only. No runtime or clinical validation. / 远程 MCP，仅用合成输入，未实测技能或验证临床表现。
 
 - 2026-12-20 · EP-OSS-01.7 · Added issue templates, [review guidance](COMMUNITY_REVIEW.md) and [two assessments](ISSUE-2-REVIEW.md). No catalogue additions. / 新增提案与更正模板、审核流程及两项初审记录，未新增目录条目。
 

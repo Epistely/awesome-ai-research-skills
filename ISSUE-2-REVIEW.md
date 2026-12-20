@@ -2,7 +2,7 @@
 
 [Issue #2](https://github.com/Epistely/awesome-ai-research-skills/issues/2) · [Acknowledgement / 已回复](https://github.com/Epistely/awesome-ai-research-skills/issues/2#issuecomment-7878531720) · [Process / 流程](COMMUNITY_REVIEW.md)
 
-**2026-12-20 · Documentation reviewed / 已阅说明**. @pluginmd disclosed submission on behalf of Health Vietnam. Both recommendations await maintainer decision. Neither has a catalogue ID. / 投稿者自述代表 Health Vietnam。两项均待维护者决定，尚未分配编号。
+**2026-12-20 · Documentation reviewed / 已阅说明**. @pluginmd disclosed submission on behalf of Health Vietnam. The initial recommendations below are preserved. / 投稿者自述代表 Health Vietnam。下文保留初审建议。
 
 Compared both homepages at [7ad08c0](https://github.com/Epistely/awesome-ai-research-skills/tree/7ad08c01363689c1a4ba3981722553f36632dda8). Checked names, owner and tasks. No duplicate identified. Upstream links below pin the reviewed revision. / 双语主页按名称、维护方及任务查重，未发现重复。以下上游链接固定至核查版本。
 
@@ -44,4 +44,11 @@ Compare at the reported precision using unrounded inputs. If the creatinine unit
 - [Root licence](https://github.com/healthvietnam/healthvietnam.com/blob/cb384e8cb3a7a889f04489cb3bb5f943768b107b/LICENSE) states CC BY 4.0 for directory material. The submitter applies that label to both skills. This review does not establish separate terms for each file, service or output. Link only. / 根许可标明目录材料采用 CC BY 4.0。投稿者称两项均适用，本次未独立确认单个文件、服务或输出条款，仅建议链接。
 - No external skills or endpoints were run. No claims of clinical accuracy, peer review or validation. / 未运行上游技能或调用其接口，未验证临床准确性或同行评审声明。
 
-**Next / 下一步** — Record separate maintainer decisions in #2 when authorised. If accepted, prepare a bilingual catalogue PR with the scope and limitations above. / 获授权后在原提案逐项记录决定。获批者另行提交双语收录 PR，保留上述范围与局限。
+## Maintainer decision · 维护者决定
+
+2026-12-20 · v1.6.0 · Approved for the following uses only, with synthetic inputs. / 仅批准以下用途，限合成输入。
+
+- [k086](README.md#k086) · Single-provider multilingual lookup / [单一平台多语言资料检索](README.zh-CN.md#k086)
+- [k087](README.md#k087) · Independent formula checks on synthetic data / [合成数据公式复核](README.zh-CN.md#k087)
+
+See [access conditions](ACCESS.md#a061) / [使用条件](ACCESS.zh-CN.md#a061). The decision does not extend to clinical use or comprehensive evidence searches. / 不涵盖临床应用或全面文献检索。

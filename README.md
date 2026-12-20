@@ -6,7 +6,7 @@
 
 **Find a research skill. Check what it gives you.** Each entry pairs a link to the original instructions with a practical check.
 
-85 skills · 8 tasks · 43 repositories · v1.5.0
+87 skills · 8 tasks · 44 repositories · v1.6.0
 
 **[Check platforms, costs, licences and privacy](ACCESS.md)**
 
@@ -21,7 +21,7 @@
 | [03 Data and reproducibility](#s03) | [07 Writing and submission](#s07) |
 | [04 Statistics and modelling](#s04) | [08 Talks and posters](#s08) |
 
-> **Before you start** · See [requirements and proposed tests](REVIEW.md). We reviewed the instructions on 19 December 2026. None of the skills has been run for this edition.
+> **Before you start** · See [requirements and proposed tests](REVIEW.md). Instructions reviewed · 19 Dec 2026 (k001–k085) · 20 Dec 2026 (k086–k087). None of the skills has been run for this edition.
 
 [About](ABOUT.md) · [Classification](CLASSIFICATION.md) · [Selection criteria](CRITERIA.md) · [Suggest a skill](CONTRIBUTING.md) · [Changes](CHANGELOG.md)
 
@@ -64,6 +64,7 @@ Before using a skill, inspect its instructions, scripts, permissions, service ch
 | <a id="k017"></a>Synthesise a supplied corpus only | [literature-review](https://github.com/eresuntomatito/literature-review-codex-plugin/blob/main/SKILL.md) · eresuntomatito | Give papers A and B. Require every evidence claim to trace to A or B. |
 | <a id="k082"></a>Track preprint versions | [preprint-servers-guide](https://github.com/wentorai/research-plugins/blob/main/skills/literature/fulltext/preprint-servers-guide/SKILL.md) · wentorai | Link a preprint to its journal version before counting independent studies. |
 | <a id="k084"></a>Map evidence in a scoping review | [scoping-review-guide](https://github.com/wentorai/research-plugins/blob/main/skills/research/deep-research/scoping-review-guide/SKILL.md) · wentorai | An empty evidence cell indicates a gap. It cannot show that an intervention failed. |
+| <a id="k086"></a>Compare multilingual guides within Health Vietnam only | [medical-qa-research](https://github.com/healthvietnam/healthvietnam.com/blob/main/skills/medical-qa-research/SKILL.md) · Health Vietnam | Does each returned URL match the language and support the claim? Check wider coverage separately. |
 
 <a id="s03"></a>
 
@@ -115,6 +116,7 @@ Before using a skill, inspect its instructions, scripts, permissions, service ch
 | <a id="k078"></a>Fit a school random-intercept model | [lme4](https://github.com/LeoLin990405/r-analytics-skill/blob/main/sub-skills/r-ml/r-ml-frameworks/lme4/SKILL.md) · LeoLin990405 | For school variance 1 and residual variance 3 in a linear model, expect ICC = .25. |
 | <a id="k079"></a>Compare latent profile solutions | [lpa-agent](https://github.com/chelsea-homann/siop_2026_llm_master_tutorial/blob/main/boundaries/lpa-boundaries/SKILL.md) · chelsea-homann | If the lowest BIC solution has a tiny class, inspect stability before choosing it. |
 | <a id="k080"></a>Cross-check inverse-variance pooling | [meta-analysis](https://github.com/radarist/structured-analytic-skills/blob/main/skills/meta-analysis/SKILL.md) · radarist | Two independent estimates .2 and .6 with equal variances should pool to .4 under fixed effects. |
+| <a id="k087"></a>Recheck derived variables using synthetic lab values only | [lab-result-interpreter](https://github.com/healthvietnam/healthvietnam.com/blob/main/skills/lab-result-interpreter/SKILL.md) · Health Vietnam | Do units and rounded values match the [reference calculations](ISSUE-2-REVIEW.md)? Exclude clinical interpretation. |
 
 <a id="s05"></a>
 
