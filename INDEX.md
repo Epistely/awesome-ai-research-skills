@@ -33,7 +33,7 @@ A skill may appear under several headings. Follow its name to see the task and a
 
 ### Cross-disciplinary tools · 24
 
-[scientific-brainstorming](README.md#k001) · [research-grants](README.md#k003) · [research-project-brief](README.md#k009) · [jupyter-notebook](README.md#k021) · [developing-packages-r](README.md#k022) · [reproducibility-audit](README.md#k023) · [osf-api](README.md#k024) · [shap](README.md#k029) · [scientific-visualization](README.md#k038) · [matplotlib](README.md#k039) · [seaborn](README.md#k040) · [peer-review](README.md#k043) · [science-research-writing](README.md#k046) · [scientific-writing](README.md#k047) · [sci-ssci-polishing](README.md#k048) · [docx](README.md#k049) · [venue-templates](README.md#k050) · [stats-reporting-audit](README.md#k051) · [research-presentation](README.md#k052) · [scientific-slides](README.md#k053) · [latex-posters](README.md#k054) · [pptx](README.md#k055) · [data-cleaning-pipeline](README.md#k059) · [synthetic-data-workflow](README.md#k072)
+[scientific-brainstorming](README.md#k001) · [research-grants](README.md#k003) · [research-project-brief](README.md#k009) · [jupyter-notebook (historical)](README.md#k021) · [developing-packages-r](README.md#k022) · [reproducibility-audit](README.md#k023) · [osf-api](README.md#k024) · [shap](README.md#k029) · [scientific-visualization](README.md#k038) · [matplotlib](README.md#k039) · [seaborn](README.md#k040) · [peer-review](README.md#k043) · [science-research-writing](README.md#k046) · [scientific-writing](README.md#k047) · [sci-ssci-polishing](README.md#k048) · [docx](README.md#k049) · [venue-templates](README.md#k050) · [stats-reporting-audit](README.md#k051) · [research-presentation](README.md#k052) · [scientific-slides](README.md#k053) · [latex-posters](README.md#k054) · [pptx](README.md#k055) · [data-cleaning-pipeline](README.md#k059) · [synthetic-data-workflow](README.md#k072)
 
 
 ### Health research methods · 2
@@ -66,7 +66,7 @@ A skill may appear under several headings. Follow its name to see the task and a
 
 ### Reproducibility and open research · 9
 
-[preregistration](README.md#k011) · [jupyter-notebook](README.md#k021) · [developing-packages-r](README.md#k022) · [reproducibility-audit](README.md#k023) · [osf-api](README.md#k024) · [synthetic-data-workflow](README.md#k072) · [charls-reproduce](README.md#k074) · [preprint-servers-guide](README.md#k082) · [lab-result-interpreter](README.md#k087)
+[preregistration](README.md#k011) · [jupyter-notebook (historical)](README.md#k021) · [developing-packages-r](README.md#k022) · [reproducibility-audit](README.md#k023) · [osf-api](README.md#k024) · [synthetic-data-workflow](README.md#k072) · [charls-reproduce](README.md#k074) · [preprint-servers-guide](README.md#k082) · [lab-result-interpreter](README.md#k087)
 
 ### Regression and multilevel models · 9
 

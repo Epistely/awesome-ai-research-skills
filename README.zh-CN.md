@@ -17,6 +17,8 @@
 | [03 数据整理与复现](#s03) | [07 写作与投稿](#s07) |
 | [04 统计分析与建模](#s04) | [08 学术报告与海报](#s08) |
 
+[来源与许可专项复核](SOURCE-REVIEW.md) · 2026 年 12 月 20 日，共 10 项。
+
 我们于 2026 年 12 月 19 日核对了 k001–k085 的说明，次日核对了 k086–k087。所有技能均未实测。详见[建议核查方法](REVIEW.zh-CN.md)和[尚未覆盖的研究任务](INDEX.zh-CN.md#gaps)。
 
 运行前请检查脚本和权限，了解[费用、许可及数据去向](ACCESS.zh-CN.md)。建议先用合成数据试验。分享研究记录或保密稿件前，请确认已获授权。
@@ -42,7 +44,7 @@
 | <a id="k062"></a>编制标准参照评分量规 | [criterion-referenced-rubric-generator](https://github.com/GarethManning/education-agent-skills/blob/main/skills/curriculum-assessment/criterion-referenced-rubric-generator/SKILL.md) · GarethManning | 用临界答案检查相邻等级是否有可观察的区别。 |
 | <a id="k065"></a>制定编码本判定规则 | [build-qualitative-codebook](https://github.com/hermes-hq/hodios-dist/blob/main/skills/build-qualitative-codebook/SKILL.md) · hermes-hq | 给出模糊片段，检查纳入、排除及冲突处理规则。 |
 | <a id="k077"></a>选择断点回归设计 | [causal-inference-guide](https://github.com/wentorai/research-plugins/blob/main/skills/analysis/econometrics/causal-inference-guide/SKILL.md) · wentorai | 阈值处允许例外时，应讨论模糊断点设计。 |
-| <a id="k085"></a>规划跨国调查实验 | [cross-national-design](https://github.com/scdenney/open-science-skills/blob/main/codex/cross-national-design/SKILL.md) · scdenney | 同一措辞可能有不同本地含义，要求记录文化适配核查。 |
+| <a id="k085"></a>规划跨国调查实验 | [cross-national-design](https://github.com/scdenney/open-science-skills/blob/main/codex/cross-national-design/SKILL.md) · scdenney · [非商业限制](SOURCE-REVIEW.md#nc) | 同一措辞可能有不同本地含义，要求记录文化适配核查。 |
 
 <a id="s02"></a>
 
@@ -69,13 +71,13 @@
 | <a id="k018"></a>从论文提取表格 | [pdf](https://github.com/anthropics/skills/blob/main/skills/pdf/SKILL.md) · anthropics | 对照原页检查合并表头、负号和脚注。 |
 | <a id="k019"></a>整理研究编码表 | [xlsx](https://github.com/anthropics/skills/blob/main/skills/xlsx/SKILL.md) · anthropics | 确认缺失分数没有被填成零。 |
 | <a id="k020"></a>初查去标识化数据 | [exploratory-data-analysis](https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/skills/exploratory-data-analysis/SKILL.md) · K-Dense-AI | 将 999 等特殊编码转为缺失值前后，核对缺失数。 |
-| <a id="k021"></a>创建可复现分析笔记本 | [jupyter-notebook （来源已弃用）](https://github.com/openai/skills/blob/main/skills/.curated/jupyter-notebook/SKILL.md) · openai | 重启内核并顺序运行全部单元格，估计值是否一致？ |
-| <a id="k022"></a>封装可复用的 R 函数 | [developing-packages-r](https://github.com/jeremy-allen/claude-skills/blob/main/developing-packages-r/SKILL.md) · jeremy-allen | 在干净会话加载包，示例应不依赖全局变量。 |
+| <a id="k021"></a>创建可复现分析笔记本 | [jupyter-notebook](https://github.com/openai/skills/blob/49f948faa9258a0c61caceaf225e179651397431/skills/.curated/jupyter-notebook/SKILL.md) · openai · [历史来源](SOURCE-REVIEW.md#notebook) | 重启内核并顺序运行全部单元格，估计值是否一致？ |
+| <a id="k022"></a>封装可复用的 R 函数 | [developing-packages-r](https://github.com/jeremy-allen/claude-skills/blob/main/developing-packages-r/SKILL.md) · jeremy-allen · [许可待核实](SOURCE-REVIEW.md#unknown) | 在干净会话加载包，示例应不依赖全局变量。 |
 | <a id="k023"></a>复现论文结果 | [reproducibility-audit](https://github.com/mcfrank/claude-skills/blob/main/reproducibility-audit/SKILL.md) · mcfrank | 复算值 0.314 与原文 0.31 比较，先检查舍入精度。 |
 | <a id="k024"></a>查阅公开 OSF 项目元数据 | [osf-api](https://github.com/wentorai/research-plugins/blob/main/skills/literature/fulltext/osf-api/SKILL.md) · wentorai | 用已知公开项目编号核对标题和编号，全程只读。 |
 | <a id="k059"></a>记录数据清理决策 | [data-cleaning-pipeline](https://github.com/wentorai/research-plugins/blob/main/skills/analysis/wrangling/data-cleaning-pipeline/SKILL.md) · wentorai | 99 在一列代表缺失，另一列代表年龄，清理后应保留有效年龄。 |
-| <a id="k060"></a>关联美国学校贫困率估计 | [education-data-source-meps](https://github.com/DAAF-Contribution-Community/daaf/blob/main/.claude/skills/education-data-source-meps/SKILL.md) · DAAF-Contribution-Community | 检查学校与学年联合键，避免以学校估计值断定个人贫困状态。 |
-| <a id="k072"></a>构建合成演练数据 | [synthetic-data-workflow](https://github.com/DAAF-Contribution-Community/daaf/blob/main/.claude/skills/synthetic-data-workflow/SKILL.md) · DAAF-Contribution-Community | 模拟两波数据，保留跨波次重复编号并标明合成来源。 |
+| <a id="k060"></a>关联美国学校贫困率估计 | [education-data-source-meps](https://github.com/DAAF-Contribution-Community/daaf/blob/main/.claude/skills/education-data-source-meps/SKILL.md) · DAAF-Contribution-Community · [仓库许可](SOURCE-REVIEW.md#daaf) | 检查学校与学年联合键，避免以学校估计值断定个人贫困状态。 |
+| <a id="k072"></a>构建合成演练数据 | [synthetic-data-workflow](https://github.com/DAAF-Contribution-Community/daaf/blob/main/.claude/skills/synthetic-data-workflow/SKILL.md) · DAAF-Contribution-Community · [仓库许可](SOURCE-REVIEW.md#daaf) | 模拟两波数据，保留跨波次重复编号并标明合成来源。 |
 | <a id="k074"></a>核对 CHARLS 跨波次变量 | [charls-reproduce](https://github.com/xjtulyc/MedgeClaw/blob/main/skills/charls-reproduce/SKILL.md) · xjtulyc | 合并前核对原始版与协调版变量、受访者编号和缺失编码。 |
 
 <a id="s04"></a>
@@ -99,16 +101,16 @@
 | <a id="k037"></a>估计双重差分 | [causal-did](https://github.com/RobsonTigre/everyday-causal-skills/blob/main/skills/causal-did/SKILL.md) · RobsonTigre | 干预组 3→8，对照组 4→6，简单两期估计应为 3。 |
 | <a id="k056"></a>用学习平台日志追踪学习过程 | [edm-learning-analytics](https://github.com/xjtulyc/awesome-rosetta-skills/blob/main/skills/20-education/edm-learning-analytics/SKILL.md) · xjtulyc | 预测第 4 周风险时排除第 5 周活动。 |
 | <a id="k057"></a>用 lavaan 设定验证性因子模型 | [medical-stat-structural-eq](https://github.com/LeiGao0203/R-Medical-Statistics-Skills/blob/main/advanced-stats/structural-eq/SKILL.md) · LeiGao0203 | 把六道题与双因子设计表逐一对照，检查交叉载荷与模型识别。 |
-| <a id="k063"></a>追溯访谈编码与原文 | [qualitative-research-coding-skill](https://github.com/Hronrad/qualitative-research-coding-skill/blob/main/SKILL.md) · Hronrad | 从一个范畴经中间编码回查到原始片段。 |
+| <a id="k063"></a>追溯访谈编码与原文 | [qualitative-research-coding-skill](https://github.com/Hronrad/qualitative-research-coding-skill/blob/main/SKILL.md) · Hronrad · [许可待核实](SOURCE-REVIEW.md#unknown) | 从一个范畴经中间编码回查到原始片段。 |
 | <a id="k064"></a>编码开放式问卷回答 | [qualitative-coding](https://github.com/Marazii/research-co-pilot/blob/main/skills/qualitative-coding/SKILL.md) · Marazii | 输入“有支持”和“没有支持”，检查是否保留否定含义。 |
 | <a id="k066"></a>发展扎根理论范畴 | [grad-grounded-theory](https://github.com/asgard-ai-platform/skills/blob/main/grad-grounded-theory/SKILL.md) · asgard-ai-platform | 加入反例，记录范畴改变或解释为何保留。 |
 | <a id="k068"></a>在 Stata 中设定聚类回归 | [stata-regression](https://github.com/JonasWeinert/EconAgentSkills/blob/main/_skills/analysis/stata-regression/SKILL.md) · JonasWeinert | 按区县分配干预时，核对聚类层级与聚类数。 |
-| <a id="k069"></a>使用 jamovi 比较组间差异 | [jamovi-analysis](https://github.com/yjm110517/jamovi-analysis/blob/main/SKILL.md) · yjm110517 | 独立两组均值为 3 和 5 时，第一组减第二组应为 −2。 |
+| <a id="k069"></a>使用 jamovi 比较组间差异 | [jamovi-analysis](https://github.com/yjm110517/jamovi-analysis/blob/main/SKILL.md) · yjm110517 · [许可待核实](SOURCE-REVIEW.md#unknown) | 独立两组均值为 3 和 5 时，第一组减第二组应为 −2。 |
 | <a id="k071"></a>复核主题分析的主题图 | [thematic-analysis](https://github.com/keemanxp/thematic-analysis-skill/blob/main/thematic-analysis/SKILL.md) · keemanxp | 两个主题共用引文时，说明各自不同的核心概念。 |
-| <a id="k075"></a>验证模型辅助文本分类 | [text-classification](https://github.com/scdenney/open-science-skills/blob/main/codex/text-classification/SKILL.md) · scdenney | 95 个负例、5 个正例若全判为负，准确率 95%，正例召回率为零。 |
+| <a id="k075"></a>验证模型辅助文本分类 | [text-classification](https://github.com/scdenney/open-science-skills/blob/main/codex/text-classification/SKILL.md) · scdenney · [非商业限制](SOURCE-REVIEW.md#nc) | 95 个负例、5 个正例若全判为负，准确率 95%，正例召回率为零。 |
 | <a id="k076"></a>分析政策文件中的话语 | [alterlab-social-science-methods](https://github.com/AlterLab-IEU/AlterLab-Academic-Skills/blob/main/skills/domain-specific/alterlab-social-science-methods/SKILL.md) · AlterLab-IEU | 对照两版政策语句，核查行动主体如何改变。 |
 | <a id="k078"></a>拟合学校随机截距模型 | [lme4](https://github.com/LeoLin990405/r-analytics-skill/blob/main/sub-skills/r-ml/r-ml-frameworks/lme4/SKILL.md) · LeoLin990405 | 线性模型中学校方差为 1、残差方差为 3，组内相关应为 .25。 |
-| <a id="k079"></a>比较潜在剖面方案 | [lpa-agent](https://github.com/chelsea-homann/siop_2026_llm_master_tutorial/blob/main/boundaries/lpa-boundaries/SKILL.md) · chelsea-homann | 最低 BIC 方案含极小类别时，先检查分类稳定性。 |
+| <a id="k079"></a>比较潜在剖面方案 | [lpa-agent](https://github.com/chelsea-homann/siop_2026_llm_master_tutorial/blob/main/boundaries/lpa-boundaries/SKILL.md) · chelsea-homann · [许可待核实](SOURCE-REVIEW.md#unknown) | 最低 BIC 方案含极小类别时，先检查分类稳定性。 |
 | <a id="k080"></a>复核逆方差加权合并 | [meta-analysis](https://github.com/radarist/structured-analytic-skills/blob/main/skills/meta-analysis/SKILL.md) · radarist | 两个独立估计 .2 与 .6 方差相同，固定效应合并值应为 .4。 |
 | <a id="k087"></a>仅用合成检验值复核衍生变量公式 | [lab-result-interpreter](https://github.com/healthvietnam/healthvietnam.com/blob/main/skills/lab-result-interpreter/SKILL.md) · Health Vietnam | 单位和舍入结果是否与[独立复算](ISSUE-2-REVIEW.md)一致？不用于临床解读。 |
 
@@ -163,7 +165,7 @@
 | <a id="k053"></a>编排限时学术报告 | [scientific-slides](https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/skills/scientific-slides/SKILL.md) · K-Dense-AI | 完整试讲计时，预留解释不确定性的时间。 |
 | <a id="k054"></a>制作 LaTeX 学术海报 | [latex-posters](https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/skills/latex-posters/SKILL.md) · K-Dense-AI | 按预定印刷尺寸检查最小图注是否清晰。 |
 | <a id="k055"></a>修改已有幻灯片 | [pptx](https://github.com/anthropics/skills/blob/main/skills/pptx/SKILL.md) · anthropics | 渲染后核对标签、单位和被截断的文字。 |
-| <a id="k073"></a>向学校解释研究估计值 | [science-communication](https://github.com/DAAF-Contribution-Community/daaf/blob/main/.claude/skills/science-communication/SKILL.md) · DAAF-Contribution-Community | 40% 到 45% 应写为增加 5 个百分点，并交代分母。 |
+| <a id="k073"></a>向学校解释研究估计值 | [science-communication](https://github.com/DAAF-Contribution-Community/daaf/blob/main/.claude/skills/science-communication/SKILL.md) · DAAF-Contribution-Community · [仓库许可](SOURCE-REVIEW.md#daaf) | 40% 到 45% 应写为增加 5 个百分点，并交代分母。 |
 
 ## 目录如何维护
 

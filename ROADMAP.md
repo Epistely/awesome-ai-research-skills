@@ -6,9 +6,9 @@ These proposals are open for discussion. / 以下是供讨论的方向，尚未�
 
 ## Verify sources and permissions · 复核来源与许可
 
-Help locate a documented successor for k021 or clarify the redistribution terms for k022, k063, k069 and k079. A link to the relevant upstream file and its date will help us update both editions.
+After the [source review](SOURCE-REVIEW.md), we still need dated redistribution terms for k022, k063, k069 and k079. For k021, please share any explicit upstream migration notice before proposing a replacement.
 
-欢迎提供 k021 的后续维护地址，或帮助核实 k022、k063、k069、k079 的再分发条款。请附上游文件链接和日期，以便同步更新双语说明。
+[专项复核](SOURCE-REVIEW.md)后，仍需核实 k022、k063、k069、k079 的再分发条款。请附上游文件链接和日期。如建议替换 k021，请提供上游明确的迁移说明。
 
 ## Try a worked example · 复核实操案例
 
