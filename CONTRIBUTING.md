@@ -20,6 +20,16 @@ Dependencies, costs, data transfer, licence / 依赖、费用、数据传输、�
 Documentation review date and optional test report / 查阅日期及可选测试报告
 ```
 
+## Writing for the catalogue · 写作约定
+
+Use a short verb phrase for the task and give readers one concrete check. Keep upstream names intact. Write each translation for its readers and preserve the same limits, numbers and sources.
+
+用简短动词说明研究任务，再给出一项可以实际核对的检查。保留上游名称。中英文可以各自采用自然表达，限制条件、数字和来源须一致。
+
+Use descriptive commit and PR titles such as `Clarify data access for survey skills`. In release notes, describe what changed for readers, credit contributors and state any evidence limits. Keep internal tracking numbers in your own notes.
+
+提交和 PR 标题直接说明改动，例如“补充问卷技能的数据访问条件”。发布说明写清对读者的影响、贡献者和证据边界。内部编号留在维护笔记中。
+
 ## Editorial checklist · 网页维护清单
 
 1. Read the source and apply the five criteria. Compare existing rows. / 阅读上游说明，逐项核对五条标准并排重。
@@ -46,9 +56,9 @@ When changing an entry, update both [English](REVIEW.md) and [Chinese](REVIEW.zh
 
 ## Maintain the index · 维护索引
 
-Choose an unused ID, starting with k088 for the next entry. Copy the anchor into both README and both REVIEW rows. Never reuse retired IDs. Add links to both INDEX files in at least one field and one method group. Update counts and test links in Preview. A second skill with the same name needs an owner qualifier in the index.
+Choose the next unused ID after checking open PRs and both editions. Copy the anchor into both README and both REVIEW rows. Never reuse retired IDs. Add links to both INDEX files in at least one field and one method group. Update counts and test links in Preview. A second skill with the same name needs an owner qualifier in the index.
 
-下一个编号从 k088 起。用同一编号标记两份主页和两份审核表，旧编号不回收。两份索引中各补至少一个学科和方法标签，修改组内数量并检查跳转。同名技能须在索引中注明来源。
+核对待合并 PR 和两份目录后，顺序选用下一个空闲编号。用同一编号标记两份主页和两份审核表，旧编号不回收。两份索引中各补至少一个学科和方法标签，修改组内数量并检查跳转。同名技能须在索引中注明来源。
 
 ```markdown
 <a id="k088"></a>

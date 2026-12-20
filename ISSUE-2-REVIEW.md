@@ -1,4 +1,4 @@
-# EP-OSS-01.7 · Health Vietnam
+# Health Vietnam · Review of two suggested skills / 两项推荐技能的审核记录
 
 [Issue #2](https://github.com/Epistely/awesome-ai-research-skills/issues/2) · [Acknowledgement / 已回复](https://github.com/Epistely/awesome-ai-research-skills/issues/2#issuecomment-7878531720) · [Process / 流程](COMMUNITY_REVIEW.md)
 

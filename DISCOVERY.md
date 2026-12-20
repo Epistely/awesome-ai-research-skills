@@ -1,4 +1,4 @@
-# EP-OSS-01.4 · 2026-12-19
+# Education, psychology and social sciences · 教育学、心理学与社会科学专项检索 · 2026-12-19
 
 [English](README.md) · [中文](README.zh-CN.md) · [Earlier log / 上轮](SEARCH.md)
 

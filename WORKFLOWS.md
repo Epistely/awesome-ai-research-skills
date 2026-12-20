@@ -1,8 +1,8 @@
 # Research workflows in practice
 
-**Epistely · v1.5.0**　[English](WORKFLOWS.md) · [简体中文](WORKFLOWS.zh-CN.md) · [Directory](README.md) · [Access](ACCESS.md)
+[English](WORKFLOWS.md) · [简体中文](WORKFLOWS.zh-CN.md) · [Directory](README.md) · [Access](ACCESS.md)
 
-**Start with WF06.** Use pen and paper or an approved assistant. Copy just the practice block. Work out the result independently before opening the answer. Then vary one condition and check whether the conclusion changes.
+Try [WF06 on school outreach](#wf06) first. Work through the numbers on paper before opening the answer. If you use an approved assistant, copy only the exercise. Then change one condition and see whether the conclusion still holds.
 
 Epistely wrote these fictional exercises. They need no installation, external registration or extra API calls. A host may still charge for use. The three skills per workflow are suggested steps. They have not been tested as a chain. Directory IDs are links, not executable commands.
 

@@ -4,7 +4,7 @@
 
 **[10 worked workflows](WORKFLOWS.md)**　[Outreach pre/post](WORKFLOWS.md#wf06) · [PISA](WORKFLOWS.md#wf08) · [Meta-analysis](WORKFLOWS.md#wf03)
 
-Each link goes to a task and a check. Tags mark possible applications, not specialist validation. Entries can appear in several groups.
+A skill may appear under several headings. Follow its name to see the task and a suggested check. A tag indicates a possible use. Performance in that field remains unverified.
 
 - **School intervention**　[experimental-design](README.md#k004) → [criterion-referenced-rubric-generator](README.md#k062) → [lme4](README.md#k078) → [science-communication](README.md#k073)
 - **Scale development**　[alterlab-survey-design](README.md#k010) → [medical-stat-structural-eq](README.md#k057) → [joap-data-analysis](README.md#k058)

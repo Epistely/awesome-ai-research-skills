@@ -1,18 +1,14 @@
 ![Epistely — Awesome AI Research Skills](epistely-banner.png)
 
-**Epistely · 知弦**　 /　[English](README.md) · 简体中文 · [逐项审核](REVIEW.zh-CN.md) · [参与贡献](CONTRIBUTING.md)
+# Awesome AI Research Skills · AI 科研技能目录
 
-**[10 条科研工作流](WORKFLOWS.zh-CN.md)**　[外展活动前后测](WORKFLOWS.zh-CN.md#wf06) · [PISA](WORKFLOWS.zh-CN.md#wf08) · [元分析](WORKFLOWS.zh-CN.md#wf03)
+[English](README.md) · [按学科查找](INDEX.zh-CN.md#fields) · [按方法查找](INDEX.zh-CN.md#methods) · [推荐技能](CONTRIBUTING.md)
 
-**按研究任务选技能，按原始证据核对结果。** 每一项都附有上游技能说明和一条核查建议。
+知弦收录了 **87 项技能**，涉及 44 个来源仓库，按 8 类研究任务编排。点击技能名称可查阅原作者的说明，表格最后一栏给出了核对结果的方法。
 
-87 项技能 · 8 类任务 · 44 个来源仓库 · v1.6.0
+第一次接触智能体技能，可以先试试 [10 个实操案例](WORKFLOWS.zh-CN.md)。例如，[复核元分析结果](WORKFLOWS.zh-CN.md#wf03)、[评估学校科学外展活动](WORKFLOWS.zh-CN.md#wf06)或[检查 PISA 数据](WORKFLOWS.zh-CN.md#wf08)。这些练习都无需安装技能。
 
-**[查看平台、费用、许可与隐私](ACCESS.zh-CN.md)**
-
-[按学科查找](INDEX.zh-CN.md#fields) · [按方法查找](INDEX.zh-CN.md#methods) · [覆盖缺口](INDEX.zh-CN.md#gaps) · [专项检索记录](DISCOVERY.md)
-
-[上轮检索](SEARCH.md) · **研究示例**　[设计问卷](#s01) → [整理复现材料](#s03) → [分析数据](#s04) → [核查结果报告](#s07)
+## 按研究任务查找
 
 | 研究准备与分析 | 解读与交流 |
 |---|---|
@@ -21,11 +17,9 @@
 | [03 数据整理与复现](#s03) | [07 写作与投稿](#s07) |
 | [04 统计分析与建模](#s04) | [08 学术报告与海报](#s08) |
 
-> **使用前** · 先看[运行条件及建议测试](REVIEW.zh-CN.md)。核对说明日期为 2026 年 12 月 19 日（k001–k085）及 20 日（k086–k087），尚未运行这些技能。
+我们于 2026 年 12 月 19 日核对了 k001–k085 的说明，次日核对了 k086–k087。所有技能均未实测。详见[建议核查方法](REVIEW.zh-CN.md)和[尚未覆盖的研究任务](INDEX.zh-CN.md#gaps)。
 
-[项目定位](ABOUT.md) · [分类规则](CLASSIFICATION.md) · [收录标准](CRITERIA.md) · [推荐技能](CONTRIBUTING.md) · [更新记录](CHANGELOG.md)
-
-使用前请查阅技能说明、脚本、权限、服务费用及许可。建议先用合成数据试验。分享研究记录或保密稿件前，先确认授权范围。
+运行前请检查脚本和权限，了解[费用、许可及数据去向](ACCESS.zh-CN.md)。建议先用合成数据试验。分享研究记录或保密稿件前，请确认已获授权。
 
 <a id="s01"></a>
 
@@ -171,10 +165,10 @@
 | <a id="k055"></a>修改已有幻灯片 | [pptx](https://github.com/anthropics/skills/blob/main/skills/pptx/SKILL.md) · anthropics | 渲染后核对标签、单位和被截断的文字。 |
 | <a id="k073"></a>向学校解释研究估计值 | [science-communication](https://github.com/DAAF-Contribution-Community/daaf/blob/main/.claude/skills/science-communication/SKILL.md) · DAAF-Contribution-Community | 40% 到 45% 应写为增加 5 个百分点，并交代分母。 |
 
-## 一起维护目录
+## 目录如何维护
 
-发现链接迁移、有更好的核查办法，或希望补充某项科研任务？请按[贡献指南](CONTRIBUTING.md)提交建议，中英文均可。
+[关于知弦](ABOUT.md) · [收录标准](CRITERIA.md) · [分类规则](CLASSIFICATION.md) · [早期检索记录](SEARCH.md) · [学科专项检索](DISCOVERY.md) · [后续计划](ROADMAP.md)
 
-[MIT 许可](LICENSE)适用于本仓库原创内容。外部项目各自保留其许可条款。
+欢迎用中文或英文[反馈失效链接或改进核查方法](CONTRIBUTING.md)。反馈失效链接时，提供技能名称和原网址即可。
 
-
+[v1.6.1 更新记录](CHANGELOG.md) · 仓库原创内容采用 [MIT 许可](LICENSE)，外部项目遵循各自的许可条款。
