@@ -4,6 +4,8 @@
 
 ## Recommend a skill · 推荐技能
 
+[Suggest a skill / 推荐技能](https://github.com/Epistely/awesome-ai-research-skills/issues/new?template=skill-suggestion.yml) · [Report a correction / 反馈更正](https://github.com/Epistely/awesome-ai-research-skills/issues/new?template=correction.md) · [Review process / 审核流程](COMMUNITY_REVIEW.md)
+
 Open an Issue if available, or propose a change through a pull request. English or Chinese is welcome. For a broken link, the entry name and old URL are enough. Use synthetic examples only.
 
 可通过 Issues（如已开启）或 Pull Request 提交建议。中英文均可。反馈失效链接只需条目名称和旧链接。示例仅使用合成数据。

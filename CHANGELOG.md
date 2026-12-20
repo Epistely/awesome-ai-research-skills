@@ -2,6 +2,10 @@
 
 [English home](README.md) · [中文主页](README.zh-CN.md)
 
+## Unreleased · 待发布
+
+- 2026-12-20 · EP-OSS-01.7 · Added issue templates, [review guidance](COMMUNITY_REVIEW.md) and [two assessments](ISSUE-2-REVIEW.md). No catalogue additions. / 新增提案与更正模板、审核流程及两项初审记录，未新增目录条目。
+
 ## v1.5.0 · 2026-12-20
 
 - Added [10 worked workflows](WORKFLOWS.md) and [10 条双语实操教程](WORKFLOWS.zh-CN.md) with synthetic cases, answer keys and a review log.

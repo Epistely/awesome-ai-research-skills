@@ -26,6 +26,10 @@ Epistely curates reusable AI research skills with bilingual examples and checks.
 
 The offline check passed at this baseline. External availability, current pricing and licence scope require separate verification. / 基线离线检查通过。外链可用性、实时费用与许可范围需另行核实。
 
+## Community review · 社区审核
+
+[Issue #2 assessment / 首批审核](ISSUE-2-REVIEW.md) · 2026-12-20. Receipt acknowledged. Two scoped recommendations await maintainer decisions. Check the latest thread before following up. / 已确认收到，两项限定用途的收录建议待维护者决定。跟进前核对最新讨论。
+
 ## Open questions · 待核查
 
 - **k021** — The source is deprecated. Verify a successor and its provenance before changing the link. / 原来源已弃用，替换前先核实继任项目及来源。
