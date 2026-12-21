@@ -27,6 +27,10 @@
 
 **许可**中 S 表示技能说明、同目录许可或明确覆盖该组件的声明，R 表示仅有仓库级依据，问号表示待核实。S 有时指依赖软件。k026–028、k030、k039、k040 要对照 K-Dense 仓库 MIT 与各工具条款。k051–052、k083 另查第三方声明。k060、k072、k073 见 [DAAF 仓库声明](SOURCE-REVIEW.md#daaf)，复用前须核对组件。技能许可不直接覆盖数据、论文或模型。[GitHub 许可说明](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/licensing-a-repository)。
 
+<a id="license-k078"></a>
+
+**k078 · 2026 年 12 月 21 日复核。** 上游 README 的徽章仍显示 MIT，但[仓库许可文件](https://github.com/LeoLin990405/r-analytics-skill/blob/e1ac19f9aefe02ea4fbfee1d65343f1be7fdfe06/LICENSE)已改为 MITNC-1.0。第 2 节列出排除对象，第 2(c) 节另述独立用户选择工具的条件。表中的 Claude Code 仅指上游列出的宿主。复用前请核对具体用途和再分发条件。此处记录的是技能仓库的许可，不涉及 R 包 lme4 的许可。
+
 ## 数量与适用范围
 
 42 项本地软件步骤、23 项文字指引、14 项可选联网、8 项需联网。62 项示例未发现额外付费门槛，16 项需核实权限或额度，7 项涉及潜在按量计费，2 项涉及 Stata 授权。许可依据分为 45 项技能或组件线索、38 项仅仓库线索和 4 项待确认。处理保密材料前还需核实宿主留存、区域、训练设置、连接器及删除选项。
@@ -135,7 +139,7 @@
 | [k075](REVIEW.zh-CN.md#k075) [text-classification](https://github.com/scdenney/open-science-skills/blob/main/codex/text-classification/SKILL.md) | [Codex / Claude Code](https://github.com/scdenney/open-science-skills) | **可选联网** · 本地或托管分类器，远程推理核实服务账户 | 可能按量收费 / 访谈与自由文本 | [R · CC BY-NC 4.0](https://github.com/scdenney/open-science-skills/blob/9048a976bf56a5a245a9eb846a697b71d5447475/LICENSE) |
 | [k076](REVIEW.zh-CN.md#k076) [alterlab-social-science-methods](https://github.com/AlterLab-IEU/AlterLab-Academic-Skills/blob/main/skills/domain-specific/alterlab-social-science-methods/SKILL.md) | [Codex / Claude Code / Cursor](https://github.com/AlterLab-IEU/AlterLab-Academic-Skills) | **指引** · 可选 uv/Python，替换引文中的身份线索 | 未见额外门槛 / 访谈与自由文本 | [S · MIT](https://github.com/AlterLab-IEU/AlterLab-Academic-Skills/blob/main/skills/domain-specific/alterlab-social-science-methods/SKILL.md) |
 | [k077](REVIEW.zh-CN.md#k077) [causal-inference-guide](https://github.com/wentorai/research-plugins/blob/main/skills/analysis/econometrics/causal-inference-guide/SKILL.md) | [CU + OpenClaw](https://github.com/wentorai/research-plugins) | **指引** · 仅审查设计，使用虚构分配规则 | 未见额外门槛 / 个体数据 | [R · MIT](https://github.com/wentorai/research-plugins/blob/main/LICENSE) |
-| [k078](REVIEW.zh-CN.md#k078) [lme4](https://github.com/LeoLin990405/r-analytics-skill/blob/main/sub-skills/r-ml/r-ml-frameworks/lme4/SKILL.md) | [Claude Code](https://github.com/LeoLin990405/r-analytics-skill) | **本地步骤** · R 与 lme4，检查小样本组 | 未见额外门槛 / 个体数据 | [R · MIT](https://github.com/LeoLin990405/r-analytics-skill/blob/main/LICENSE) |
+| [k078](REVIEW.zh-CN.md#k078) [lme4](https://github.com/LeoLin990405/r-analytics-skill/blob/main/sub-skills/r-ml/r-ml-frameworks/lme4/SKILL.md) | [Claude Code](https://github.com/LeoLin990405/r-analytics-skill) | **本地步骤** · R 与 lme4，检查小样本组 | 未见额外门槛 / 个体数据 | [R · MITNC-1.0](https://github.com/LeoLin990405/r-analytics-skill/blob/e1ac19f9aefe02ea4fbfee1d65343f1be7fdfe06/LICENSE) |
 | [k079](REVIEW.zh-CN.md#k079) [lpa-agent](https://github.com/chelsea-homann/siop_2026_llm_master_tutorial/blob/main/boundaries/lpa-boundaries/SKILL.md) | [?](https://github.com/chelsea-homann/siop_2026_llm_master_tutorial) | **本地步骤** · 混合模型流程，限制个体剖面概率导出 | 未见额外门槛 / 个体数据 | [? · 许可待核实](SOURCE-REVIEW.md#unknown) |
 | [k080](REVIEW.zh-CN.md#k080) [meta-analysis](https://github.com/radarist/structured-analytic-skills/blob/main/skills/meta-analysis/SKILL.md) | [Codex / Claude Code](https://github.com/radarist/structured-analytic-skills) | **本地步骤** · Python 3 与 metapool.py，使用汇总效应 | 未见额外门槛 / 受许可材料 | [S · MIT](https://github.com/radarist/structured-analytic-skills/blob/main/skills/meta-analysis/SKILL.md) |
 | [k081](REVIEW.zh-CN.md#k081) [aer-identification](https://github.com/brycewang-stanford/AER-Skills/blob/main/skills/aer-identification/SKILL.md) | [Codex / Claude Code](https://github.com/brycewang-stanford/AER-Skills) | **指引** · 仅核查因果识别方案，示例无需原始数据 | 未见额外门槛 / 研究计划与稿件 | [R · MIT](https://github.com/brycewang-stanford/AER-Skills/blob/main/LICENSE) |
