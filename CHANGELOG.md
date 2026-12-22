@@ -2,7 +2,7 @@
 
 [English home](README.md) · [中文主页](README.zh-CN.md)
 
-## v1.7.0 · Unreleased / 未发布
+## v1.7.0 · 2026-12-22
 
 - Add [k088](README.md#k088) for design-based weighted estimates and variance checks, and [k089](README.md#k089) for CFA fit reporting and omega under standardized single-factor, independent-error assumptions. Both use pinned upstream instructions. 89 skills, 44 repositories and eight tasks.
 - 新增 [k088](README.zh-CN.md#k088)，限复杂抽样加权估计与方差核查；新增 [k089](README.zh-CN.md#k089)，限 CFA 拟合报告及标准化单因子、残差独立条件下的 omega 核算。两个来源均固定版本。共 89 项技能、44 个来源仓库和 8 类任务。
