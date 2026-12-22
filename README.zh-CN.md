@@ -109,7 +109,7 @@ Epistely 收录了 **87 项技能**，涉及 44 个来源仓库，按 8 类研�
 | <a id="k071"></a>复核主题分析的主题图 | [thematic-analysis](https://github.com/keemanxp/thematic-analysis-skill/blob/main/thematic-analysis/SKILL.md) · keemanxp | 两个主题共用引文时，说明各自不同的核心概念。 |
 | <a id="k075"></a>验证模型辅助文本分类 | [text-classification](https://github.com/scdenney/open-science-skills/blob/main/codex/text-classification/SKILL.md) · scdenney · [非商业限制](SOURCE-REVIEW.md#nc) | 95 个负例、5 个正例若全判为负，准确率 95%，正例召回率为零。 |
 | <a id="k076"></a>分析政策文件中的话语 | [alterlab-social-science-methods](https://github.com/AlterLab-IEU/AlterLab-Academic-Skills/blob/main/skills/domain-specific/alterlab-social-science-methods/SKILL.md) · AlterLab-IEU | 对照两版政策语句，核查行动主体如何改变。 |
-| <a id="k078"></a>拟合学校随机截距模型 | [lme4](https://github.com/LeoLin990405/r-analytics-skill/blob/main/sub-skills/r-ml/r-ml-frameworks/lme4/SKILL.md) · LeoLin990405 | 线性模型中学校方差为 1、残差方差为 3，组内相关应为 .25。 |
+| <a id="k078"></a>拟合学校随机截距模型 | [lme4](https://github.com/LeoLin990405/r-analytics-skill/blob/main/sub-skills/r-ml/r-ml-frameworks/lme4/SKILL.md) · LeoLin990405 · [MITNC-1.0](ACCESS.zh-CN.md#license-k078) | 线性模型中学校方差为 1、残差方差为 3，组内相关应为 .25。 |
 | <a id="k079"></a>比较潜在剖面方案 | [lpa-agent](https://github.com/chelsea-homann/siop_2026_llm_master_tutorial/blob/main/boundaries/lpa-boundaries/SKILL.md) · chelsea-homann · [许可待核实](SOURCE-REVIEW.md#unknown) | 最低 BIC 方案含极小类别时，先检查分类稳定性。 |
 | <a id="k080"></a>复核逆方差加权合并 | [meta-analysis](https://github.com/radarist/structured-analytic-skills/blob/main/skills/meta-analysis/SKILL.md) · radarist | 两个独立估计 .2 与 .6 方差相同，固定效应合并值应为 .4。 |
 | <a id="k087"></a>仅用合成检验值复核衍生变量公式 | [lab-result-interpreter](https://github.com/healthvietnam/healthvietnam.com/blob/main/skills/lab-result-interpreter/SKILL.md) · Health Vietnam | 单位和舍入结果是否与[独立复算](ISSUE-2-REVIEW.md)一致？不用于临床解读。 |
@@ -173,4 +173,4 @@ Epistely 收录了 **87 项技能**，涉及 44 个来源仓库，按 8 类研�
 
 欢迎用中文或英文[反馈失效链接或改进核查方法](CONTRIBUTING.md)。反馈失效链接时，提供技能名称和原网址即可。
 
-[v1.6.1 更新记录](CHANGELOG.md) · 仓库原创内容采用 [MIT 许可](LICENSE)，外部项目遵循各自的许可条款。
+[v1.6.2 更新记录](CHANGELOG.md) · 仓库原创内容采用 [MIT 许可](LICENSE)，外部项目遵循各自的许可条款。

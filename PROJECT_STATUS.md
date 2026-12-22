@@ -2,9 +2,9 @@
 
 [Release history / 发布记录](CHANGELOG.md) · [Priorities / 后续计划](ROADMAP.md) · [Editorial decisions / 编辑决策](DECISIONS.md)
 
-The [v1.6.1 release](https://github.com/Epistely/awesome-ai-research-skills/releases/tag/v1.6.1) lists 87 skills from 44 repositories across eight tasks. The [ten exercises](WORKFLOWS.md) use synthetic examples. No third-party skill or combination has been tested for this catalogue.
+The [v1.6.2 catalogue](https://github.com/Epistely/awesome-ai-research-skills/tree/v1.6.2) lists 87 skills from 44 repositories across eight tasks. The [ten exercises](WORKFLOWS.md) use synthetic examples. No third-party skill or combination has been tested for this catalogue.
 
-[中文目录](README.zh-CN.md)涵盖 8 类研究任务，共 87 项技能，来自 44 个仓库。[10 条练习](WORKFLOWS.zh-CN.md)均采用合成案例，尚未实测第三方技能或技能组合。
+[中文目录](README.zh-CN.md) v1.6.2 涵盖 8 类研究任务，共 87 项技能，来自 44 个仓库。[10 条练习](WORKFLOWS.zh-CN.md)均采用合成案例，尚未实测第三方技能或技能组合。
 
 ## Evidence and limitations · 核查范围
 
@@ -12,6 +12,8 @@ The [v1.6.1 release](https://github.com/Epistely/awesome-ai-research-skills/rele
 - [Health Vietnam](ISSUE-2-REVIEW.md) entries cover single-provider lookup and formula checks with synthetic inputs only. / 两项仅用于单一平台检索及公式核对，限合成输入。
 
 ## Source review · 来源复核
+
+21 December 2026 · [k078](ACCESS.md#license-k078) now records MITNC-1.0 at repository level. / 2026 年 12 月 21 日复核，[k078](ACCESS.zh-CN.md#license-k078) 的仓库许可改记为 MITNC-1.0。
 
 [2026-12-20 review of ten entries / 十项复核记录](SOURCE-REVIEW.md) · k060, k072 and k073 follow the DAAF project declaration at repository level. / 三项 DAAF 技能记录项目声明 LGPL-3.0-or-later，未将其标为技能单独授权。
 
