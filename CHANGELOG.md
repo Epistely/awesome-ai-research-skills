@@ -2,10 +2,10 @@
 
 [English home](README.md) · [中文主页](README.zh-CN.md)
 
-## Unreleased · 未发布
+## v1.6.3 · 2026-12-22
 
-- 2026-12-21 · Corrected the [k078 repository licence](ACCESS.md#license-k078) from MIT to MITNC-1.0 and updated the catalogue links to v1.6.2.
-- 2026-12-21 · 将 [k078 的仓库许可](ACCESS.zh-CN.md#license-k078)从 MIT 更正为 MITNC-1.0，同步目录中的 v1.6.2 版本标注。
+- 2026-12-21 · Corrected the [k078 repository licence](ACCESS.md#license-k078) from MIT to MITNC-1.0 and synchronised the catalogue version references.
+- 2026-12-21 · 将 [k078 的仓库许可](ACCESS.zh-CN.md#license-k078)从 MIT 更正为 MITNC-1.0，同步目录版本标注。
 
 ## v1.6.2 · 2026-12-20
 

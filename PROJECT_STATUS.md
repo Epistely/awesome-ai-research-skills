@@ -2,9 +2,9 @@
 
 [Release history / 发布记录](CHANGELOG.md) · [Priorities / 后续计划](ROADMAP.md) · [Editorial decisions / 编辑决策](DECISIONS.md)
 
-The [v1.6.2 catalogue](https://github.com/Epistely/awesome-ai-research-skills/tree/v1.6.2) lists 87 skills from 44 repositories across eight tasks. The [ten exercises](WORKFLOWS.md) use synthetic examples. No third-party skill or combination has been tested for this catalogue.
+The [v1.6.3 catalogue](https://github.com/Epistely/awesome-ai-research-skills/tree/v1.6.3) lists 87 skills from 44 repositories across eight tasks. The [ten exercises](WORKFLOWS.md) use synthetic examples. No third-party skill or combination has been tested for this catalogue.
 
-[中文目录](README.zh-CN.md) v1.6.2 涵盖 8 类研究任务，共 87 项技能，来自 44 个仓库。[10 条练习](WORKFLOWS.zh-CN.md)均采用合成案例，尚未实测第三方技能或技能组合。
+[中文目录](README.zh-CN.md) v1.6.3 涵盖 8 类研究任务，共 87 项技能，来自 44 个仓库。[10 条练习](WORKFLOWS.zh-CN.md)均采用合成案例，尚未实测第三方技能或技能组合。
 
 ## Evidence and limitations · 核查范围
 
