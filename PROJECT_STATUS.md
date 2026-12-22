@@ -6,10 +6,14 @@ The [v1.6.3 catalogue](https://github.com/Epistely/awesome-ai-research-skills/tr
 
 [中文目录](README.zh-CN.md) v1.6.3 涵盖 8 类研究任务，共 87 项技能，来自 44 个仓库。[10 条练习](WORKFLOWS.zh-CN.md)均采用合成案例，尚未实测第三方技能或技能组合。
 
+[PR #9](https://github.com/Epistely/awesome-ai-research-skills/pull/9) merged on 22 December 2026. The corrections are on main and proposed for v1.6.3; no v1.6.3 tag was found during this review. / PR #9 已于 2026 年 12 月 22 日合并，修正已进入 main，建议纳入 v1.6.3；本次未发现 v1.6.3 标签。
+
+[Four candidates / 四项候选审核](CANDIDATE-REVIEW-2026-12-22.md) · Proposed v1.7.0, two scoped inclusion recommendations and two holds. Catalogue counts are unchanged. / 拟纳入 v1.7.0 规划，两项限定收录建议、两项暂缓，目录数量不变。
+
 ## Evidence and limitations · 核查范围
 
 - [Access notes](ACCESS.md) cover k001–k085 as of 19 December 2026 and k086–k087 as of 20 December. / [使用条件](ACCESS.zh-CN.md)按条目记录，前 85 项核查于 2026 年 12 月 19 日，后两项核查于次日。
-- [Health Vietnam](ISSUE-2-REVIEW.md) entries cover single-provider lookup and formula checks with synthetic inputs only. / 两项仅用于单一平台检索及公式核对，限合成输入。
+- [Health Vietnam](ISSUE-2-REVIEW.md) entries cover single-provider lookup and formula checks with synthetic inputs only. [Issue #2](https://github.com/Epistely/awesome-ai-research-skills/issues/2) closed as completed on 22 December 2026. / 两项仅用于单一平台检索及公式核对，限合成输入。Issue #2 已于 2026 年 12 月 22 日按完成状态关闭。
 
 ## Source review · 来源复核
 
