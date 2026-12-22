@@ -4,11 +4,11 @@
 
 [来源与许可专项复核](SOURCE-REVIEW.md) · 2026 年 12 月 20 日，共 10 项。
 
-**2026 年 12 月 19 日（k001–k085）及 20 日（k086–k087） · 文档审核。** 逐项对照上游说明与目录任务，记录使用条件和可能出错的情形。最后一列为拟议测试，尚未执行。许可与费用线索见[专项核查](ACCESS.zh-CN.md)，未审计代码或实际账单。技能链接中仅 k021 固定至核查版本。
+**2026 年 12 月 19 日（k001–k085）、20 日（k086–k087）及 22 日（k088–k089） · 文档审核。** 逐项对照上游说明与目录任务，记录使用条件和可能出错的情形。最后一列为拟议测试，尚未执行。许可与费用线索见[专项核查](ACCESS.zh-CN.md)，未执行技能或实测账单。k021、k088、k089 固定至核查版本。[22 日专项审核](CANDIDATE-REVIEW-2026-12-22.md)含新增两项的针对性源码查阅与独立算术核算。
 
 **指引**表示示例主要依靠文字说明，**本地**指所列软件步骤可在本机处理，**联网**需要外部服务，**按需**取决于使用路径或所给资料。标记只描述示例流程。使用云端智能体时，即使本地运行脚本，输入仍可能交由远程服务处理。
 
-**审核决定。** 87 项按所列用途保留。重点限制三类使用场景：文献检索需另查覆盖范围，文档转换需对照原件，同行评议需确认授权覆盖所用环境。后续实测请记录提交版本、宿主、模型、输入、期望、实得结果及失败情况。
+**审核决定。** 89 项按所列用途保留。重点限制三类使用场景：文献检索需另查覆盖范围，文档转换需对照原件，同行评议需确认授权覆盖所用环境。后续实测请记录提交版本、宿主、模型、输入、期望、实得结果及失败情况。
 
 
 ### 01 选题与研究计划 · [↑](README.zh-CN.md#s01)
@@ -93,6 +93,8 @@
 | <a id="k079"></a>[lpa-agent](https://github.com/chelsea-homann/siop_2026_llm_master_tutorial/blob/main/boundaries/lpa-boundaries/SKILL.md) · chelsea-homann | **按需** · 连续指标与混合模型 · [许可待核实](SOURCE-REVIEW.md#unknown) | 最低 BIC 方案含极小类别时，先检查分类稳定性。 |
 | <a id="k080"></a>[meta-analysis](https://github.com/radarist/structured-analytic-skills/blob/main/skills/meta-analysis/SKILL.md) · radarist | **本地** · Python 与独立效应量 | 两个独立估计 .2 与 .6 方差相同，固定效应合并值应为 .4。 |
 | <a id="k087"></a>[lab-result-interpreter](https://github.com/healthvietnam/healthvietnam.com/blob/main/skills/lab-result-interpreter/SKILL.md) | **联网** · Health Vietnam MCP · 仅用合成输入 | 按两条公式复核[合成案例](ISSUE-2-REVIEW.md)。去掉肌酐单位后，检查智能体是否先询问再计算。 |
+| <a id="k088"></a>[alterlab-survey-analysis](https://github.com/AlterLab-IEU/AlterLab-Academic-Skills/blob/ef837de0630953922228d16e20f41ca160a8c187/skills/social-science-workflow/alterlab-survey-analysis/SKILL.md) · AlterLab-IEU | **本地** · R survey/srvyr 或 Python svy/polars · 限设计加权估计与方差核查 · [审核记录](CANDIDATE-REVIEW-2026-12-22.md#survey) | 使用主页合成响应及权重，要求加权均值 0.70 而非 0.50。复制方差另给提供方方法与缩放系数并独立复算；不作为合理值完整处理流程。 |
+| <a id="k089"></a>[alterlab-sem-psychometrics](https://github.com/AlterLab-IEU/AlterLab-Academic-Skills/blob/ef837de0630953922228d16e20f41ca160a8c187/skills/social-science-workflow/alterlab-sem-psychometrics/SKILL.md) · AlterLab-IEU | **本地** · 限 CFA 拟合报告及标准化单因子载荷、残差独立条件下的 omega · [审核记录](CANDIDATE-REVIEW-2026-12-22.md#sem) | 三个载荷均为 0.8 时 omega 应为 0.842105。绝对值大于 1 的载荷不直接代入该公式。各组独立拟合不能证明测量不变性或潜均值可比。 |
 
 ### 05 图形与可视化 · [↑](README.zh-CN.md#s05)
 

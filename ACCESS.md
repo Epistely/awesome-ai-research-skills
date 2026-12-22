@@ -1,10 +1,10 @@
 # Before using a skill
 
-[Directory](README.md) · [中文](ACCESS.zh-CN.md) · [Test cases](REVIEW.md) · [01–20](#a001) · [21–40](#a021) · [41–60](#a041) · [61–87](#a061)
+[Directory](README.md) · [中文](ACCESS.zh-CN.md) · [Test cases](REVIEW.md) · [01–20](#a001) · [21–40](#a021) · [41–60](#a041) · [61–89](#a061)
 
 [Source and licence review](SOURCE-REVIEW.md) · 20 December 2026 · 10 entries.
 
-**19 Dec 2026 (k001–k085) · 20 Dec 2026 (k086–k087) · 87 documentation checks.** Choose the example in the directory, then check dependencies, data destination and permission. The skill name opens its instructions. Host and licence links lead to upstream evidence. No skill was installed or executed. No traffic, account permissions, retention settings or invoices were observed. Branch links can change.
+**19 Dec 2026 (k001–k085) · 20 Dec 2026 (k086–k087) · 22 Dec 2026 (k088–k089) · 89 documentation checks.** Choose the example in the directory, then check dependencies, data destination and permission. The skill name opens its instructions. Host and licence links lead to upstream evidence. No skill was installed or executed. No traffic, account permissions, retention settings or invoices were observed. Branch links can change.
 
 **Health Vietnam** · Both entries require remote MCP access. Use synthetic inputs only. The provider documents rate limits and no authentication. The contributor reports free access. Pricing and retention remain unverified. Licence evidence covers directory material at repository level. See the [review](ISSUE-2-REVIEW.md).
 
@@ -31,9 +31,11 @@
 
 **k078 · Rechecked 21 December 2026.** The upstream README badge still says MIT. The [repository licence](https://github.com/LeoLin990405/r-analytics-skill/blob/e1ac19f9aefe02ea4fbfee1d65343f1be7fdfe06/LICENSE) now says MITNC-1.0. Section 2 defines excluded parties and section 2(c) addresses independent users’ choice of tools. Claude Code is listed as a documented host only. Check the intended use and redistribution conditions before reuse. This entry describes the skill repository, not the lme4 R package.
 
+**k088–k089 · 22 December 2026.** Skill headers and [root licence](https://github.com/AlterLab-IEU/AlterLab-Academic-Skills/blob/ef837de0630953922228d16e20f41ca160a8c187/LICENSE) declare MIT. Check [third-party notices](https://github.com/AlterLab-IEU/AlterLab-Academic-Skills/blob/ef837de0630953922228d16e20f41ca160a8c187/THIRD_PARTY_NOTICES.md) before component reuse. These scoped tasks use local computation; host and package acquisition are separate. Cross-platform operation is untested. A hosted model may receive responses, design/group fields, loadings or fit data; destination and retention depend on the host. See [review](CANDIDATE-REVIEW-2026-12-22.md).
+
 ## Snapshot
 
-42 local steps, 23 guidance tasks, 14 conditional network paths and 8 web-dependent tasks. Cost flags cover 62 H, 16 Q, 7 A and 2 S. Licence evidence covers 45 skill-level signals, 38 repository-only signals and 4 unresolved entries. For confidential inputs, check the host’s retention, region, training controls, connected tools and deletion options with your institution.
+44 local steps, 23 guidance tasks, 14 conditional network paths and 8 web-dependent tasks. Cost flags cover 64 H, 16 Q, 7 A and 2 S. Licence evidence covers 47 skill-level signals, 38 repository-only signals and 4 unresolved entries. For confidential inputs, check the host’s retention, region, training controls, connected tools and deletion options with your institution.
 
 <a id="a001"></a>
 
@@ -118,7 +120,7 @@
 
 <a id="a061"></a>
 
-## 61–87
+## 61–89
 
 | Skill | Host examples | Route and requirements | Cost / data | Licence |
 |---|---|---|---|---|
@@ -149,3 +151,5 @@
 | [k085](REVIEW.md#k085) [cross-national-design](https://github.com/scdenney/open-science-skills/blob/main/codex/cross-national-design/SKILL.md) | [Codex / Claude Code](https://github.com/scdenney/open-science-skills) | **G** · Translation plan · omit respondent records | H / D | [R · CC BY-NC 4.0](https://github.com/scdenney/open-science-skills/blob/9048a976bf56a5a245a9eb846a697b71d5447475/LICENSE) |
 | [k086](REVIEW.md#k086) [medical-qa-research](https://github.com/healthvietnam/healthvietnam.com/blob/main/skills/medical-qa-research/SKILL.md) | [MCP](https://github.com/healthvietnam/healthvietnam.com/blob/main/mcp/README.md) | **W** · Query, language and topic sent to healthvietnam.com | Q / Q | [R · CC BY 4.0](https://github.com/healthvietnam/healthvietnam.com/blob/main/LICENSE) |
 | [k087](REVIEW.md#k087) [lab-result-interpreter](https://github.com/healthvietnam/healthvietnam.com/blob/main/skills/lab-result-interpreter/SKILL.md) | [MCP](https://github.com/healthvietnam/healthvietnam.com/blob/main/mcp/README.md) | **W** · Synthetic age, sex, lab values and queries sent to healthvietnam.com | Q / D | [R · CC BY 4.0](https://github.com/healthvietnam/healthvietnam.com/blob/main/LICENSE) |
+| [k088](REVIEW.md#k088) [alterlab-survey-analysis](https://github.com/AlterLab-IEU/AlterLab-Academic-Skills/blob/ef837de0630953922228d16e20f41ca160a8c187/skills/social-science-workflow/alterlab-survey-analysis/SKILL.md) | [Claude Code / Claude app / Agent Skills](https://github.com/AlterLab-IEU/AlterLab-Academic-Skills/blob/ef837de0630953922228d16e20f41ca160a8c187/README.md) | **L** · R survey/srvyr or Python svy (beta) with polars · design weights and variance, no full PV pipeline | H / D | [S · MIT](https://github.com/AlterLab-IEU/AlterLab-Academic-Skills/blob/ef837de0630953922228d16e20f41ca160a8c187/skills/social-science-workflow/alterlab-survey-analysis/SKILL.md) |
+| [k089](REVIEW.md#k089) [alterlab-sem-psychometrics](https://github.com/AlterLab-IEU/AlterLab-Academic-Skills/blob/ef837de0630953922228d16e20f41ca160a8c187/skills/social-science-workflow/alterlab-sem-psychometrics/SKILL.md) | [Claude Code / Claude app / Agent Skills](https://github.com/AlterLab-IEU/AlterLab-Academic-Skills/blob/ef837de0630953922228d16e20f41ca160a8c187/README.md) | **L** · semopy, factor_analyzer (check versions) and omega checks · no full constrained multi-group test | H / D | [S · MIT](https://github.com/AlterLab-IEU/AlterLab-Academic-Skills/blob/ef837de0630953922228d16e20f41ca160a8c187/skills/social-science-workflow/alterlab-sem-psychometrics/SKILL.md) |

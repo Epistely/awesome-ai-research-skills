@@ -2,17 +2,17 @@
 
 [Release history / 发布记录](CHANGELOG.md) · [Priorities / 后续计划](ROADMAP.md) · [Editorial decisions / 编辑决策](DECISIONS.md)
 
-The [v1.6.3 catalogue](https://github.com/Epistely/awesome-ai-research-skills/tree/v1.6.3) lists 87 skills from 44 repositories across eight tasks. The [ten exercises](WORKFLOWS.md) use synthetic examples. No third-party skill or combination has been tested for this catalogue.
+The [v1.6.3 release](https://github.com/Epistely/awesome-ai-research-skills/releases/tag/v1.6.3) lists 87 skills from 44 repositories. The proposed v1.7.0 catalogue has 89 skills from the same 44 repositories across eight tasks. The [ten exercises](WORKFLOWS.md) use synthetic examples. No third-party skill or combination has been tested for this catalogue.
 
-[中文目录](README.zh-CN.md) v1.6.3 涵盖 8 类研究任务，共 87 项技能，来自 44 个仓库。[10 条练习](WORKFLOWS.zh-CN.md)均采用合成案例，尚未实测第三方技能或技能组合。
+v1.6.3 已正式发布，共 87 项技能。[拟发布 v1.7.0 中文目录](README.zh-CN.md)涵盖 8 类研究任务，共 89 项技能，来源仍为 44 个仓库。[10 条练习](WORKFLOWS.zh-CN.md)均采用合成案例，尚未实测第三方技能或技能组合。
 
-[PR #9](https://github.com/Epistely/awesome-ai-research-skills/pull/9) merged on 22 December 2026. The corrections are on main and proposed for v1.6.3; no v1.6.3 tag was found during this review. / PR #9 已于 2026 年 12 月 22 日合并，修正已进入 main，建议纳入 v1.6.3；本次未发现 v1.6.3 标签。
+[PR #9](https://github.com/Epistely/awesome-ai-research-skills/pull/9) and [PR #11](https://github.com/Epistely/awesome-ai-research-skills/pull/11) are merged and v1.6.3 was released on 22 December 2026. / PR #9、#11 已合并，v1.6.3 已于 2026 年 12 月 22 日正式发布。
 
-[Four candidates / 四项候选审核](CANDIDATE-REVIEW-2026-12-22.md) · Proposed v1.7.0, two scoped inclusion recommendations and two holds. Catalogue counts are unchanged. / 拟纳入 v1.7.0 规划，两项限定收录建议、两项暂缓，目录数量不变。
+[Four candidate reviews / 四项候选审核](CANDIDATE-REVIEW-2026-12-22.md) · [PR #10](https://github.com/Epistely/awesome-ai-research-skills/pull/10) merged. The maintainer approved k088 and k089 for scoped inclusion in the proposed v1.7.0 PR on 22 December. IRT/DIF and GRADE/SoF remain on hold. / PR #10 已合并，维护者已批准在拟发布 v1.7.0 的 PR 中限定收录 k088、k089。IRT/DIF 与 GRADE/SoF 仍暂缓。
 
 ## Evidence and limitations · 核查范围
 
-- [Access notes](ACCESS.md) cover k001–k085 as of 19 December 2026 and k086–k087 as of 20 December. / [使用条件](ACCESS.zh-CN.md)按条目记录，前 85 项核查于 2026 年 12 月 19 日，后两项核查于次日。
+- [Access notes](ACCESS.md) cover k001–k085 as of 19 December 2026, k086–k087 as of 20 December and k088–k089 as of 22 December. / [使用条件](ACCESS.zh-CN.md)按条目记录，前 85 项核查于 2026 年 12 月 19 日，k086–k087 核查于 20 日，k088–k089 核查于 22 日。
 - [Health Vietnam](ISSUE-2-REVIEW.md) entries cover single-provider lookup and formula checks with synthetic inputs only. [Issue #2](https://github.com/Epistely/awesome-ai-research-skills/issues/2) closed as completed on 22 December 2026. / 两项仅用于单一平台检索及公式核对，限合成输入。Issue #2 已于 2026 年 12 月 22 日按完成状态关闭。
 
 ## Source review · 来源复核

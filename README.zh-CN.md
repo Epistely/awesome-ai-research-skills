@@ -4,7 +4,7 @@
 
 [English](README.md) · [按学科查找](INDEX.zh-CN.md#fields) · [按方法查找](INDEX.zh-CN.md#methods) · [推荐技能](CONTRIBUTING.md)
 
-Epistely 收录了 **87 项技能**，涉及 44 个来源仓库，按 8 类研究任务编排。点击技能名称可查阅原作者的说明，表格最后一栏给出了核对结果的方法。
+Epistely 收录了 **89 项技能**，涉及 44 个来源仓库，按 8 类研究任务编排。点击技能名称可查阅原作者的说明，表格最后一栏给出了核对结果的方法。
 
 第一次接触智能体技能，可以先试试 [10 个实操案例](WORKFLOWS.zh-CN.md)。例如，[复核元分析结果](WORKFLOWS.zh-CN.md#wf03)、[评估学校科学外展活动](WORKFLOWS.zh-CN.md#wf06)或[检查 PISA 数据](WORKFLOWS.zh-CN.md#wf08)。这些练习都无需安装技能。
 
@@ -19,7 +19,7 @@ Epistely 收录了 **87 项技能**，涉及 44 个来源仓库，按 8 类研�
 
 [来源与许可专项复核](SOURCE-REVIEW.md) · 2026 年 12 月 20 日，共 10 项。
 
-我们于 2026 年 12 月 19 日核对了 k001–k085 的说明，次日核对了 k086–k087。所有技能均未实测。详见[建议核查方法](REVIEW.zh-CN.md)和[尚未覆盖的研究任务](INDEX.zh-CN.md#gaps)。
+我们于 2026 年 12 月 19 日核对了 k001–k085 的说明，20 日核对了 k086–k087，22 日核对了 k088–k089。所有技能均未实测。详见[建议核查方法](REVIEW.zh-CN.md)和[尚未覆盖的研究任务](INDEX.zh-CN.md#gaps)。
 
 运行前请检查脚本和权限，了解[费用、许可及数据去向](ACCESS.zh-CN.md)。建议先用合成数据试验。分享研究记录或保密稿件前，请确认已获授权。
 
@@ -113,6 +113,8 @@ Epistely 收录了 **87 项技能**，涉及 44 个来源仓库，按 8 类研�
 | <a id="k079"></a>比较潜在剖面方案 | [lpa-agent](https://github.com/chelsea-homann/siop_2026_llm_master_tutorial/blob/main/boundaries/lpa-boundaries/SKILL.md) · chelsea-homann · [许可待核实](SOURCE-REVIEW.md#unknown) | 最低 BIC 方案含极小类别时，先检查分类稳定性。 |
 | <a id="k080"></a>复核逆方差加权合并 | [meta-analysis](https://github.com/radarist/structured-analytic-skills/blob/main/skills/meta-analysis/SKILL.md) · radarist | 两个独立估计 .2 与 .6 方差相同，固定效应合并值应为 .4。 |
 | <a id="k087"></a>仅用合成检验值复核衍生变量公式 | [lab-result-interpreter](https://github.com/healthvietnam/healthvietnam.com/blob/main/skills/lab-result-interpreter/SKILL.md) · Health Vietnam | 单位和舍入结果是否与[独立复算](ISSUE-2-REVIEW.md)一致？不用于临床解读。 |
+| <a id="k088"></a>核查复杂抽样的加权估计与方差方法 | [alterlab-survey-analysis](https://github.com/AlterLab-IEU/AlterLab-Academic-Skills/blob/ef837de0630953922228d16e20f41ca160a8c187/skills/social-science-workflow/alterlab-survey-analysis/SKILL.md) · AlterLab-IEU · [限定用途](CANDIDATE-REVIEW-2026-12-22.md#survey) | 响应 0、1、1、0，权重 1、3、4、2，加权均值应为 0.70。另查提供方复制权重方法。不涵盖完整 PISA 分析流程。 |
+| <a id="k089"></a>辅助 CFA 拟合报告与单因子 omega 核算 | [alterlab-sem-psychometrics](https://github.com/AlterLab-IEU/AlterLab-Academic-Skills/blob/ef837de0630953922228d16e20f41ca160a8c187/skills/social-science-workflow/alterlab-sem-psychometrics/SKILL.md) · AlterLab-IEU · [限定用途](CANDIDATE-REVIEW-2026-12-22.md#sem) | 标准化载荷均为 0.8 的三个题项，残差独立时 omega 约为 0.842105；分别拟合各组不能证明测量不变性。 |
 
 <a id="s05"></a>
 
@@ -173,4 +175,4 @@ Epistely 收录了 **87 项技能**，涉及 44 个来源仓库，按 8 类研�
 
 欢迎用中文或英文[反馈失效链接或改进核查方法](CONTRIBUTING.md)。反馈失效链接时，提供技能名称和原网址即可。
 
-[v1.6.3 更新记录](CHANGELOG.md) · 仓库原创内容采用 [MIT 许可](LICENSE)，外部项目遵循各自的许可条款。
+[拟发布 v1.7.0 更新记录](CHANGELOG.md) · 仓库原创内容采用 [MIT 许可](LICENSE)，外部项目遵循各自的许可条款。

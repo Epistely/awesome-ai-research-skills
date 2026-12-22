@@ -94,3 +94,9 @@
 For the proposed v1.7.0, seek approval for two scoped additions. Keep two held candidates in this record. The published catalogue remains at 87 skills in 44 repositories and ten worked examples until approved changes are merged. Do not assign IDs or change existing review dates in this review PR.
 
 v1.7.0 建议先审批两项限定用途候选，另外两项保留暂缓记录。获批并合并前，目录仍为 87 项技能、44 个来源仓库、10 条练习。此审核 PR 不分配编号，不改既有审核日期。
+
+## Maintainer decision · 维护者决定
+
+22 December 2026 · [PR #10](https://github.com/Epistely/awesome-ai-research-skills/pull/10) merged. The maintainer approved the two scoped additions for the v1.7.0 PR on 22 December 2026. Assign [k088](README.md#k088) to survey weighted-estimate and variance checks, and [k089](README.md#k089) to CFA fit reporting and omega checks with the specified assumptions. The original review date and evidence level remain unchanged. These additions await merge of the catalogue PR. The other two candidates remain on hold and have no IDs.
+
+2026 年 12 月 22 日 · PR #10 已合并，维护者批准两项限定用途进入 v1.7.0 PR。[k088](README.zh-CN.md#k088) 限加权估计与方差方法核查，[k089](README.zh-CN.md#k089) 限 CFA 拟合报告与指定假设下的 omega 核算。原审核日期和证据层级不变。目录 PR 合并前尚未发布；另外两项继续暂缓，不分配编号。
