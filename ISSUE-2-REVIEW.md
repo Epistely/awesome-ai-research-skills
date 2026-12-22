@@ -52,3 +52,5 @@ Compare at the reported precision using unrounded inputs. If the creatinine unit
 - [k087](README.md#k087) · Independent formula checks on synthetic data / [合成数据公式复核](README.zh-CN.md#k087)
 
 See [access conditions](ACCESS.md#a061) / [使用条件](ACCESS.zh-CN.md#a061). The decision does not extend to clinical use or comprehensive evidence searches. / 不涵盖临床应用或全面文献检索。
+
+2026-12-22 · [Issue #2](https://github.com/Epistely/awesome-ai-research-skills/issues/2) closed as completed. The existing inclusion decisions and limits remain unchanged. / 提案已按完成状态关闭，既有收录决定和使用限制不变。
