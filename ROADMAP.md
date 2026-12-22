@@ -7,7 +7,7 @@ These proposals are open for discussion. / 以下是供讨论的方向，尚未�
 ## Version planning · 版本规划
 
 - **v1.6.3 patch (released / 已发布)** — [Release](https://github.com/Epistely/awesome-ai-research-skills/releases/tag/v1.6.3) on 22 December 2026. Licence and version-reference corrections only. / 2026 年 12 月 22 日正式发布，仅含许可与版本标注更正。
-- **v1.7.0 (proposed / 拟发布)** — [Candidate reviews](CANDIDATE-REVIEW-2026-12-22.md). Two scoped additions approved and prepared for PR review. Hold IRT/DIF and GRADE/SoF pending the documented corrections. No release date has been assigned. / 两项限定用途已批准并准备 PR 审核，IRT/DIF 与 GRADE/SoF 暂缓，待记录中的问题解决后复核。尚未确定发布日期。
+- **v1.7.0 (catalogue merged / 目录已合并)** — [Release notes / 更新记录](CHANGELOG.md) · [Candidate reviews / 候选审核](CANDIDATE-REVIEW-2026-12-22.md). Two scoped additions merged through [PR #12](https://github.com/Epistely/awesome-ai-research-skills/pull/12) on 22 December 2026. Hold IRT/DIF and GRADE/SoF pending the documented corrections. / 两项限定用途于 2026 年 12 月 22 日经 PR #12 合并，IRT/DIF 与 GRADE/SoF 继续暂缓，待记录中的问题解决后复核。
 
 ## Verify sources and permissions · 复核来源与许可
 

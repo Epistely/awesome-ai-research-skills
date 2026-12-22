@@ -175,4 +175,4 @@ Before you run a skill, check its scripts, permissions, [costs, licence and data
 
 [Report a broken link or suggest a better check](CONTRIBUTING.md) in English or Chinese. For a broken link, the skill name and old URL are enough.
 
-[Proposed v1.7.0 changes](CHANGELOG.md) · The [MIT licence](LICENSE) covers original material in this repository. Linked projects have their own terms.
+[v1.7.0 changes](CHANGELOG.md) · The [MIT licence](LICENSE) covers original material in this repository. Linked projects have their own terms.

@@ -2,13 +2,13 @@
 
 [Release history / 发布记录](CHANGELOG.md) · [Priorities / 后续计划](ROADMAP.md) · [Editorial decisions / 编辑决策](DECISIONS.md)
 
-The [v1.6.3 release](https://github.com/Epistely/awesome-ai-research-skills/releases/tag/v1.6.3) lists 87 skills from 44 repositories. The proposed v1.7.0 catalogue has 89 skills from the same 44 repositories across eight tasks. The [ten exercises](WORKFLOWS.md) use synthetic examples. No third-party skill or combination has been tested for this catalogue.
+The [v1.7.0 catalogue](README.md) lists 89 skills from 44 repositories across eight tasks, up from 87 in [v1.6.3](https://github.com/Epistely/awesome-ai-research-skills/releases/tag/v1.6.3). The [ten exercises](WORKFLOWS.md) use synthetic examples. No third-party skill or combination has been tested for this catalogue.
 
-v1.6.3 已正式发布，共 87 项技能。[拟发布 v1.7.0 中文目录](README.zh-CN.md)涵盖 8 类研究任务，共 89 项技能，来源仍为 44 个仓库。[10 条练习](WORKFLOWS.zh-CN.md)均采用合成案例，尚未实测第三方技能或技能组合。
+[v1.7.0 中文目录](README.zh-CN.md)涵盖 8 类研究任务，共 89 项技能，来源仍为 44 个仓库，较 v1.6.3 增加两项。[10 条练习](WORKFLOWS.zh-CN.md)均采用合成案例，尚未实测第三方技能或技能组合。
 
 [PR #9](https://github.com/Epistely/awesome-ai-research-skills/pull/9) and [PR #11](https://github.com/Epistely/awesome-ai-research-skills/pull/11) are merged and v1.6.3 was released on 22 December 2026. / PR #9、#11 已合并，v1.6.3 已于 2026 年 12 月 22 日正式发布。
 
-[Four candidate reviews / 四项候选审核](CANDIDATE-REVIEW-2026-12-22.md) · [PR #10](https://github.com/Epistely/awesome-ai-research-skills/pull/10) merged. The maintainer approved k088 and k089 for scoped inclusion in the proposed v1.7.0 PR on 22 December. IRT/DIF and GRADE/SoF remain on hold. / PR #10 已合并，维护者已批准在拟发布 v1.7.0 的 PR 中限定收录 k088、k089。IRT/DIF 与 GRADE/SoF 仍暂缓。
+[Four candidate reviews / 四项候选审核](CANDIDATE-REVIEW-2026-12-22.md) · [PR #10](https://github.com/Epistely/awesome-ai-research-skills/pull/10) and [PR #12](https://github.com/Epistely/awesome-ai-research-skills/pull/12) merged on 22 December 2026. k088 and k089 are included in their approved scopes in v1.7.0. IRT/DIF and GRADE/SoF remain on hold, without IDs. / PR #10 与 #12 已于 2026 年 12 月 22 日合并，v1.7.0 按限定用途收录 k088、k089。IRT/DIF 与 GRADE/SoF 继续暂缓，不分配编号。
 
 ## Evidence and limitations · 核查范围
 
