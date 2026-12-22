@@ -2,6 +2,13 @@
 
 [English home](README.md) · [中文主页](README.zh-CN.md)
 
+## v1.7.0 · Unreleased / 未发布
+
+- Add [k088](README.md#k088) for design-based weighted estimates and variance checks, and [k089](README.md#k089) for CFA fit reporting and omega under standardized single-factor, independent-error assumptions. Both use pinned upstream instructions. 89 skills, 44 repositories and eight tasks.
+- 新增 [k088](README.zh-CN.md#k088)，限复杂抽样加权估计与方差核查；新增 [k089](README.zh-CN.md#k089)，限 CFA 拟合报告及标准化单因子、残差独立条件下的 omega 核算。两个来源均固定版本。共 89 项技能、44 个来源仓库和 8 类任务。
+- [Candidate review](CANDIDATE-REVIEW-2026-12-22.md) records two approved scoped additions and two holds (IRT/DIF and GRADE/SoF). Updated both field/method indexes, review and access tables. Retained ten exercises and all prior skill IDs. No skill execution or integration-test claims.
+- [候选审核](CANDIDATE-REVIEW-2026-12-22.md)记录两项限定收录和两项暂缓（IRT/DIF、GRADE/SoF）。同步双语学科及方法索引、审核与使用条件表，保留 10 条练习及原编号。未运行第三方技能或开展集成实测。
+
 ## v1.6.3 · 2026-12-22
 
 - 2026-12-21 · Corrected the [k078 repository licence](ACCESS.md#license-k078) from MIT to MITNC-1.0 and synchronised the catalogue version references.

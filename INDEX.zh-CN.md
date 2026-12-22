@@ -15,17 +15,17 @@
 
 ## 按学科与应用领域
 
-### 教育学 · 18
+### 教育学 · 20
 
-[experimental-design](README.zh-CN.md#k004) · [jedpsych-theory-and-hypotheses](README.zh-CN.md#k005) · [qualitative-inquiry](README.zh-CN.md#k006) · [survey-designer](README.zh-CN.md#k007) · [education-research](README.zh-CN.md#k008) · [alterlab-survey-design](README.zh-CN.md#k010) · [exploratory-data-analysis](README.zh-CN.md#k020) · [scikit-learn](README.zh-CN.md#k028) · [causal-did](README.zh-CN.md#k037) · [accessible-visualization](README.zh-CN.md#k041) · [panel-review](README.zh-CN.md#k044) · [edm-learning-analytics](README.zh-CN.md#k056) · [education-data-source-meps](README.zh-CN.md#k060) · [criterion-referenced-rubric-generator](README.zh-CN.md#k062) · [stata-regression](README.zh-CN.md#k068) · [science-communication](README.zh-CN.md#k073) · [lme4](README.zh-CN.md#k078) · [cross-national-design](README.zh-CN.md#k085)
+[experimental-design](README.zh-CN.md#k004) · [jedpsych-theory-and-hypotheses](README.zh-CN.md#k005) · [qualitative-inquiry](README.zh-CN.md#k006) · [survey-designer](README.zh-CN.md#k007) · [education-research](README.zh-CN.md#k008) · [alterlab-survey-design](README.zh-CN.md#k010) · [exploratory-data-analysis](README.zh-CN.md#k020) · [scikit-learn](README.zh-CN.md#k028) · [causal-did](README.zh-CN.md#k037) · [accessible-visualization](README.zh-CN.md#k041) · [panel-review](README.zh-CN.md#k044) · [edm-learning-analytics](README.zh-CN.md#k056) · [education-data-source-meps](README.zh-CN.md#k060) · [criterion-referenced-rubric-generator](README.zh-CN.md#k062) · [stata-regression](README.zh-CN.md#k068) · [science-communication](README.zh-CN.md#k073) · [lme4](README.zh-CN.md#k078) · [cross-national-design](README.zh-CN.md#k085) · [alterlab-survey-analysis](README.zh-CN.md#k088) · [alterlab-sem-psychometrics](README.zh-CN.md#k089)
 
-### 心理学 · 20
+### 心理学 · 22
 
-[hypothesis-generation](README.zh-CN.md#k002) · [experimental-design](README.zh-CN.md#k004) · [jedpsych-theory-and-hypotheses](README.zh-CN.md#k005) · [survey-designer](README.zh-CN.md#k007) · [alterlab-survey-design](README.zh-CN.md#k010) · [preregistration](README.zh-CN.md#k011) · [statistical-analysis](README.zh-CN.md#k025) · [pymc](README.zh-CN.md#k027) · [alterlab-qualitative-methods](README.zh-CN.md#k036) · [panel-review](README.zh-CN.md#k044) · [medical-stat-structural-eq](README.zh-CN.md#k057) · [joap-data-analysis](README.zh-CN.md#k058) · [psychopy-experiment](README.zh-CN.md#k061) · [qualitative-coding](README.zh-CN.md#k064) · [jamovi-analysis](README.zh-CN.md#k069) · [joap-submission](README.zh-CN.md#k070) · [thematic-analysis](README.zh-CN.md#k071) · [lme4](README.zh-CN.md#k078) · [lpa-agent](README.zh-CN.md#k079) · [cross-national-design](README.zh-CN.md#k085)
+[hypothesis-generation](README.zh-CN.md#k002) · [experimental-design](README.zh-CN.md#k004) · [jedpsych-theory-and-hypotheses](README.zh-CN.md#k005) · [survey-designer](README.zh-CN.md#k007) · [alterlab-survey-design](README.zh-CN.md#k010) · [preregistration](README.zh-CN.md#k011) · [statistical-analysis](README.zh-CN.md#k025) · [pymc](README.zh-CN.md#k027) · [alterlab-qualitative-methods](README.zh-CN.md#k036) · [panel-review](README.zh-CN.md#k044) · [medical-stat-structural-eq](README.zh-CN.md#k057) · [joap-data-analysis](README.zh-CN.md#k058) · [psychopy-experiment](README.zh-CN.md#k061) · [qualitative-coding](README.zh-CN.md#k064) · [jamovi-analysis](README.zh-CN.md#k069) · [joap-submission](README.zh-CN.md#k070) · [thematic-analysis](README.zh-CN.md#k071) · [lme4](README.zh-CN.md#k078) · [lpa-agent](README.zh-CN.md#k079) · [cross-national-design](README.zh-CN.md#k085) · [alterlab-survey-analysis](README.zh-CN.md#k088) · [alterlab-sem-psychometrics](README.zh-CN.md#k089)
 
-### 社会科学 · 24
+### 社会科学 · 26
 
-[qualitative-inquiry](README.zh-CN.md#k006) · [survey-designer](README.zh-CN.md#k007) · [alterlab-survey-design](README.zh-CN.md#k010) · [statsmodels](README.zh-CN.md#k026) · [networkx](README.zh-CN.md#k030) · [econometrics](README.zh-CN.md#k032) · [causal-sc](README.zh-CN.md#k033) · [qualigpt](README.zh-CN.md#k034) · [stata-code](README.zh-CN.md#k035) · [alterlab-qualitative-methods](README.zh-CN.md#k036) · [causal-did](README.zh-CN.md#k037) · [education-data-source-meps](README.zh-CN.md#k060) · [qualitative-research-coding-skill](README.zh-CN.md#k063) · [qualitative-coding](README.zh-CN.md#k064) · [build-qualitative-codebook](README.zh-CN.md#k065) · [grad-grounded-theory](README.zh-CN.md#k066) · [nbr-qualitative-case](README.zh-CN.md#k067) · [stata-regression](README.zh-CN.md#k068) · [charls-reproduce](README.zh-CN.md#k074) · [text-classification](README.zh-CN.md#k075) · [alterlab-social-science-methods](README.zh-CN.md#k076) · [causal-inference-guide](README.zh-CN.md#k077) · [aer-identification](README.zh-CN.md#k081) · [cross-national-design](README.zh-CN.md#k085)
+[qualitative-inquiry](README.zh-CN.md#k006) · [survey-designer](README.zh-CN.md#k007) · [alterlab-survey-design](README.zh-CN.md#k010) · [statsmodels](README.zh-CN.md#k026) · [networkx](README.zh-CN.md#k030) · [econometrics](README.zh-CN.md#k032) · [causal-sc](README.zh-CN.md#k033) · [qualigpt](README.zh-CN.md#k034) · [stata-code](README.zh-CN.md#k035) · [alterlab-qualitative-methods](README.zh-CN.md#k036) · [causal-did](README.zh-CN.md#k037) · [education-data-source-meps](README.zh-CN.md#k060) · [qualitative-research-coding-skill](README.zh-CN.md#k063) · [qualitative-coding](README.zh-CN.md#k064) · [build-qualitative-codebook](README.zh-CN.md#k065) · [grad-grounded-theory](README.zh-CN.md#k066) · [nbr-qualitative-case](README.zh-CN.md#k067) · [stata-regression](README.zh-CN.md#k068) · [charls-reproduce](README.zh-CN.md#k074) · [text-classification](README.zh-CN.md#k075) · [alterlab-social-science-methods](README.zh-CN.md#k076) · [causal-inference-guide](README.zh-CN.md#k077) · [aer-identification](README.zh-CN.md#k081) · [cross-national-design](README.zh-CN.md#k085) · [alterlab-survey-analysis](README.zh-CN.md#k088) · [alterlab-sem-psychometrics](README.zh-CN.md#k089)
 
 ### 证据综合 · 15
 
@@ -52,9 +52,9 @@
 
 [experimental-design](README.zh-CN.md#k004) · [education-research](README.zh-CN.md#k008) · [panel-review](README.zh-CN.md#k044) · [edm-learning-analytics](README.zh-CN.md#k056) · [psychopy-experiment](README.zh-CN.md#k061) · [criterion-referenced-rubric-generator](README.zh-CN.md#k062)
 
-### 问卷与心理测量 · 7
+### 问卷与心理测量 · 9
 
-[survey-designer](README.zh-CN.md#k007) · [alterlab-survey-design](README.zh-CN.md#k010) · [edm-learning-analytics](README.zh-CN.md#k056) · [medical-stat-structural-eq](README.zh-CN.md#k057) · [criterion-referenced-rubric-generator](README.zh-CN.md#k062) · [lpa-agent](README.zh-CN.md#k079) · [cross-national-design](README.zh-CN.md#k085)
+[survey-designer](README.zh-CN.md#k007) · [alterlab-survey-design](README.zh-CN.md#k010) · [edm-learning-analytics](README.zh-CN.md#k056) · [medical-stat-structural-eq](README.zh-CN.md#k057) · [criterion-referenced-rubric-generator](README.zh-CN.md#k062) · [lpa-agent](README.zh-CN.md#k079) · [cross-national-design](README.zh-CN.md#k085) · [alterlab-survey-analysis](README.zh-CN.md#k088) · [alterlab-sem-psychometrics](README.zh-CN.md#k089)
 
 ### 检索与筛选 · 9
 
@@ -104,7 +104,7 @@
 
 ## 覆盖边界
 
-- 本轮未核实到同时处理合理值及重复权重的 PISA、TIMSS 或 PIRLS 专用流程。仅使用聚类回归不能解决这两个问题。
-- 学习分析条目涉及 IRT。未核实独立的 Rasch 校准或完整测量不变性流程。lavaan 示例来自医学统计。
+- [k088](README.zh-CN.md#k088) 提供复杂抽样加权估计及方差方法核查。仍未核实同时处理合理值和提供方复制权重的 PISA、TIMSS 或 PIRLS 专用完整流程。
+- 学习分析条目涉及 IRT；[k089](README.zh-CN.md#k089) 限 CFA 拟合报告和单因子 omega。独立 Rasch 校准、DIF 及完整测量不变性流程仍未核实。lavaan 示例来自医学统计。
 - 一般数据清理无法替代多重插补方案。本轮未核实从插补到结果合并的专用流程。
 - AMSTAR 2 条目面向干预综述，须先判断适用性。本轮未核实 ROBIS 或稳健方差估计的专用流程。

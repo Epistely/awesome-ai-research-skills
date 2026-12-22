@@ -15,17 +15,17 @@ A skill may appear under several headings. Follow its name to see the task and a
 
 ## By field
 
-### Education · 18
+### Education · 20
 
-[experimental-design](README.md#k004) · [jedpsych-theory-and-hypotheses](README.md#k005) · [qualitative-inquiry](README.md#k006) · [survey-designer](README.md#k007) · [education-research](README.md#k008) · [alterlab-survey-design](README.md#k010) · [exploratory-data-analysis](README.md#k020) · [scikit-learn](README.md#k028) · [causal-did](README.md#k037) · [accessible-visualization](README.md#k041) · [panel-review](README.md#k044) · [edm-learning-analytics](README.md#k056) · [education-data-source-meps](README.md#k060) · [criterion-referenced-rubric-generator](README.md#k062) · [stata-regression](README.md#k068) · [science-communication](README.md#k073) · [lme4](README.md#k078) · [cross-national-design](README.md#k085)
+[experimental-design](README.md#k004) · [jedpsych-theory-and-hypotheses](README.md#k005) · [qualitative-inquiry](README.md#k006) · [survey-designer](README.md#k007) · [education-research](README.md#k008) · [alterlab-survey-design](README.md#k010) · [exploratory-data-analysis](README.md#k020) · [scikit-learn](README.md#k028) · [causal-did](README.md#k037) · [accessible-visualization](README.md#k041) · [panel-review](README.md#k044) · [edm-learning-analytics](README.md#k056) · [education-data-source-meps](README.md#k060) · [criterion-referenced-rubric-generator](README.md#k062) · [stata-regression](README.md#k068) · [science-communication](README.md#k073) · [lme4](README.md#k078) · [cross-national-design](README.md#k085) · [alterlab-survey-analysis](README.md#k088) · [alterlab-sem-psychometrics](README.md#k089)
 
-### Psychology · 20
+### Psychology · 22
 
-[hypothesis-generation](README.md#k002) · [experimental-design](README.md#k004) · [jedpsych-theory-and-hypotheses](README.md#k005) · [survey-designer](README.md#k007) · [alterlab-survey-design](README.md#k010) · [preregistration](README.md#k011) · [statistical-analysis](README.md#k025) · [pymc](README.md#k027) · [alterlab-qualitative-methods](README.md#k036) · [panel-review](README.md#k044) · [medical-stat-structural-eq](README.md#k057) · [joap-data-analysis](README.md#k058) · [psychopy-experiment](README.md#k061) · [qualitative-coding](README.md#k064) · [jamovi-analysis](README.md#k069) · [joap-submission](README.md#k070) · [thematic-analysis](README.md#k071) · [lme4](README.md#k078) · [lpa-agent](README.md#k079) · [cross-national-design](README.md#k085)
+[hypothesis-generation](README.md#k002) · [experimental-design](README.md#k004) · [jedpsych-theory-and-hypotheses](README.md#k005) · [survey-designer](README.md#k007) · [alterlab-survey-design](README.md#k010) · [preregistration](README.md#k011) · [statistical-analysis](README.md#k025) · [pymc](README.md#k027) · [alterlab-qualitative-methods](README.md#k036) · [panel-review](README.md#k044) · [medical-stat-structural-eq](README.md#k057) · [joap-data-analysis](README.md#k058) · [psychopy-experiment](README.md#k061) · [qualitative-coding](README.md#k064) · [jamovi-analysis](README.md#k069) · [joap-submission](README.md#k070) · [thematic-analysis](README.md#k071) · [lme4](README.md#k078) · [lpa-agent](README.md#k079) · [cross-national-design](README.md#k085) · [alterlab-survey-analysis](README.md#k088) · [alterlab-sem-psychometrics](README.md#k089)
 
-### Social sciences · 24
+### Social sciences · 26
 
-[qualitative-inquiry](README.md#k006) · [survey-designer](README.md#k007) · [alterlab-survey-design](README.md#k010) · [statsmodels](README.md#k026) · [networkx](README.md#k030) · [econometrics](README.md#k032) · [causal-sc](README.md#k033) · [qualigpt](README.md#k034) · [stata-code](README.md#k035) · [alterlab-qualitative-methods](README.md#k036) · [causal-did](README.md#k037) · [education-data-source-meps](README.md#k060) · [qualitative-research-coding-skill](README.md#k063) · [qualitative-coding](README.md#k064) · [build-qualitative-codebook](README.md#k065) · [grad-grounded-theory](README.md#k066) · [nbr-qualitative-case](README.md#k067) · [stata-regression](README.md#k068) · [charls-reproduce](README.md#k074) · [text-classification](README.md#k075) · [alterlab-social-science-methods](README.md#k076) · [causal-inference-guide](README.md#k077) · [aer-identification](README.md#k081) · [cross-national-design](README.md#k085)
+[qualitative-inquiry](README.md#k006) · [survey-designer](README.md#k007) · [alterlab-survey-design](README.md#k010) · [statsmodels](README.md#k026) · [networkx](README.md#k030) · [econometrics](README.md#k032) · [causal-sc](README.md#k033) · [qualigpt](README.md#k034) · [stata-code](README.md#k035) · [alterlab-qualitative-methods](README.md#k036) · [causal-did](README.md#k037) · [education-data-source-meps](README.md#k060) · [qualitative-research-coding-skill](README.md#k063) · [qualitative-coding](README.md#k064) · [build-qualitative-codebook](README.md#k065) · [grad-grounded-theory](README.md#k066) · [nbr-qualitative-case](README.md#k067) · [stata-regression](README.md#k068) · [charls-reproduce](README.md#k074) · [text-classification](README.md#k075) · [alterlab-social-science-methods](README.md#k076) · [causal-inference-guide](README.md#k077) · [aer-identification](README.md#k081) · [cross-national-design](README.md#k085) · [alterlab-survey-analysis](README.md#k088) · [alterlab-sem-psychometrics](README.md#k089)
 
 ### Evidence synthesis · 15
 
@@ -52,9 +52,9 @@ A skill may appear under several headings. Follow its name to see the task and a
 
 [experimental-design](README.md#k004) · [education-research](README.md#k008) · [panel-review](README.md#k044) · [edm-learning-analytics](README.md#k056) · [psychopy-experiment](README.md#k061) · [criterion-referenced-rubric-generator](README.md#k062)
 
-### Surveys and measurement · 7
+### Surveys and measurement · 9
 
-[survey-designer](README.md#k007) · [alterlab-survey-design](README.md#k010) · [edm-learning-analytics](README.md#k056) · [medical-stat-structural-eq](README.md#k057) · [criterion-referenced-rubric-generator](README.md#k062) · [lpa-agent](README.md#k079) · [cross-national-design](README.md#k085)
+[survey-designer](README.md#k007) · [alterlab-survey-design](README.md#k010) · [edm-learning-analytics](README.md#k056) · [medical-stat-structural-eq](README.md#k057) · [criterion-referenced-rubric-generator](README.md#k062) · [lpa-agent](README.md#k079) · [cross-national-design](README.md#k085) · [alterlab-survey-analysis](README.md#k088) · [alterlab-sem-psychometrics](README.md#k089)
 
 ### Search and screening · 9
 
@@ -104,7 +104,7 @@ A skill may appear under several headings. Follow its name to see the task and a
 
 ## Coverage limits
 
-- No dedicated PISA, TIMSS or PIRLS workflow combining plausible values and replication weights was verified. A clustered regression alone does not address both.
-- The learning analytics entry covers IRT among other tasks. No dedicated Rasch calibration or full measurement invariance protocol was verified. The lavaan example comes from medical statistics.
+- [k088](README.md#k088) covers complex-survey weighted estimates and variance-method checks. No dedicated end-to-end PISA, TIMSS or PIRLS workflow combining plausible values and provider replication weights was verified.
+- The learning analytics entry covers IRT. [k089](README.md#k089) is limited to CFA fit reporting and single-factor omega. Dedicated Rasch calibration, DIF and full measurement invariance workflows remain unverified. The lavaan example comes from medical statistics.
 - General cleaning cannot replace a multiple-imputation protocol. No dedicated end-to-end imputation and pooling workflow was verified.
 - The AMSTAR 2 entry concerns intervention reviews. Check its suitability for the specific review. No specialist ROBIS or robust variance estimation workflow was verified.

@@ -32,6 +32,12 @@ Propose changes through a branch and PR by default. Publishing a release or sche
 
 2026 年 12 月 20 日 · 为与[组织主页](https://github.com/Epistely/.github/pull/2)保持一致，中英文文档统一使用 **Epistely**。第三方技能和项目保留原名。
 
+## D007 · Scoped additions / 限定收录
+
+22 December 2026 · Following [the candidate assessment](CANDIDATE-REVIEW-2026-12-22.md) approved after [PR #10](https://github.com/Epistely/awesome-ai-research-skills/pull/10), assign k088 to complex-survey weighted estimates/variance checks and k089 to CFA fit reporting and omega under stated single-factor assumptions. Retain source pins and evidence limits. The IRT/DIF and GRADE/SoF candidates remain held and receive no ID.
+
+2026 年 12 月 22 日 · 按候选审核及维护者决定，k088 限复杂抽样加权估计与方差核查，k089 限 CFA 拟合报告及符合单因子假设的 omega。保留上游固定版本和证据边界。IRT/DIF 与 GRADE/SoF 继续暂缓，不分配编号。
+
 ## Revisions · 决策变更
 
 Record the date, rationale, consequences and source for each new decision. Keep superseded decisions and cross-reference their replacements. / 新决策按序编号，注明日期、理由、影响和依据。保留已替代的决定，并与新决定双向关联。

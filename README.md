@@ -4,7 +4,7 @@
 
 [简体中文](README.zh-CN.md) · [Browse by field](INDEX.md#fields) · [Browse by method](INDEX.md#methods) · [Suggest a skill](CONTRIBUTING.md)
 
-Epistely’s catalogue brings together **87 skills from 44 repositories** across eight research tasks. Each entry links to the original instructions and gives you a way to check the result.
+Epistely’s catalogue brings together **89 skills from 44 repositories** across eight research tasks. Each entry links to the original instructions and gives you a way to check the result.
 
 If you’re new to agent skills, try one of the [10 worked examples](WORKFLOWS.md). You can [check a meta-analysis](WORKFLOWS.md#wf03), [evaluate a school outreach activity](WORKFLOWS.md#wf06) or [prepare a PISA analysis](WORKFLOWS.md#wf08) without installing a skill.
 
@@ -19,7 +19,7 @@ If you’re new to agent skills, try one of the [10 worked examples](WORKFLOWS.m
 
 [Source and licence review](SOURCE-REVIEW.md) · 20 December 2026 · 10 entries.
 
-We reviewed the instructions for k001–k085 on 19 December 2026 and k086–k087 on 20 December. We haven’t run these skills. See the [proposed checks](REVIEW.md) and [coverage gaps](INDEX.md#gaps).
+We reviewed the instructions for k001–k085 on 19 December 2026 and k086–k087 on 20 December, with k088–k089 reviewed on 22 December. We haven’t run these skills. See the [proposed checks](REVIEW.md) and [coverage gaps](INDEX.md#gaps).
 
 Before you run a skill, check its scripts, permissions, [costs, licence and data handling](ACCESS.md). Start with synthetic data. Confirm you have permission before sharing research records or confidential manuscripts.
 
@@ -113,6 +113,8 @@ Before you run a skill, check its scripts, permissions, [costs, licence and data
 | <a id="k079"></a>Compare latent profile solutions | [lpa-agent](https://github.com/chelsea-homann/siop_2026_llm_master_tutorial/blob/main/boundaries/lpa-boundaries/SKILL.md) · chelsea-homann · [Licence unconfirmed](SOURCE-REVIEW.md#unknown) | If the lowest BIC solution has a tiny class, inspect stability before choosing it. |
 | <a id="k080"></a>Cross-check inverse-variance pooling | [meta-analysis](https://github.com/radarist/structured-analytic-skills/blob/main/skills/meta-analysis/SKILL.md) · radarist | Two independent estimates .2 and .6 with equal variances should pool to .4 under fixed effects. |
 | <a id="k087"></a>Recheck derived variables using synthetic lab values only | [lab-result-interpreter](https://github.com/healthvietnam/healthvietnam.com/blob/main/skills/lab-result-interpreter/SKILL.md) · Health Vietnam | Do units and rounded values match the [reference calculations](ISSUE-2-REVIEW.md)? Exclude clinical interpretation. |
+| <a id="k088"></a>Check complex-survey weighted estimates and variance methods | [alterlab-survey-analysis](https://github.com/AlterLab-IEU/AlterLab-Academic-Skills/blob/ef837de0630953922228d16e20f41ca160a8c187/skills/social-science-workflow/alterlab-survey-analysis/SKILL.md) · AlterLab-IEU · [Scope](CANDIDATE-REVIEW-2026-12-22.md#survey) | Outcomes 0, 1, 1, 0 with weights 1, 3, 4, 2 give 0.70. Check the provider’s replicate-weight method separately. No complete PISA pipeline. |
+| <a id="k089"></a>Check CFA fit reports and single-factor omega | [alterlab-sem-psychometrics](https://github.com/AlterLab-IEU/AlterLab-Academic-Skills/blob/ef837de0630953922228d16e20f41ca160a8c187/skills/social-science-workflow/alterlab-sem-psychometrics/SKILL.md) · AlterLab-IEU · [Scope](CANDIDATE-REVIEW-2026-12-22.md#sem) | Standardized loadings 0.8, 0.8, 0.8 with independent residuals give omega ≈ 0.842105. Separate group fits cannot establish invariance. |
 
 <a id="s05"></a>
 
@@ -173,4 +175,4 @@ Before you run a skill, check its scripts, permissions, [costs, licence and data
 
 [Report a broken link or suggest a better check](CONTRIBUTING.md) in English or Chinese. For a broken link, the skill name and old URL are enough.
 
-[v1.6.3 changes](CHANGELOG.md) · The [MIT licence](LICENSE) covers original material in this repository. Linked projects have their own terms.
+[Proposed v1.7.0 changes](CHANGELOG.md) · The [MIT licence](LICENSE) covers original material in this repository. Linked projects have their own terms.

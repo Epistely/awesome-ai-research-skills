@@ -1,10 +1,10 @@
 # 使用前核查表
 
-[目录](README.zh-CN.md) · [English](ACCESS.md) · [测试用例](REVIEW.zh-CN.md) · [01–20](#a001) · [21–40](#a021) · [41–60](#a041) · [61–87](#a061)
+[目录](README.zh-CN.md) · [English](ACCESS.md) · [测试用例](REVIEW.zh-CN.md) · [01–20](#a001) · [21–40](#a021) · [41–60](#a041) · [61–89](#a061)
 
 [来源与许可专项复核](SOURCE-REVIEW.md) · 2026 年 12 月 20 日，共 10 项。
 
-**2026 年 12 月 19 日（k001–k085）及 20 日（k086–k087） · 87 项文档核查。** 先按主页任务定位技能，再查条件、数据去向与使用权限。点击技能名、宿主、许可可分别查看上游依据。未安装或执行技能，未观测实际网络流量、账户权限、数据留存或账单。上游分支内容会变化。
+**2026 年 12 月 19 日（k001–k085）、20 日（k086–k087）及 22 日（k088–k089） · 89 项文档核查。** 先按主页任务定位技能，再查条件、数据去向与使用权限。点击技能名、宿主、许可可分别查看上游依据。未安装或执行技能，未观测实际网络流量、账户权限、数据留存或账单。上游分支内容会变化。
 
 **Health Vietnam** · 两项都需远程 MCP，仅使用合成输入。服务方说明免认证、有限流，投稿者称免费。价格及数据留存未独立核实。许可依据限于仓库层面的目录材料。见[审核记录](ISSUE-2-REVIEW.md)。
 
@@ -31,9 +31,11 @@
 
 **k078 · 2026 年 12 月 21 日复核。** 上游 README 的徽章仍显示 MIT，但[仓库许可文件](https://github.com/LeoLin990405/r-analytics-skill/blob/e1ac19f9aefe02ea4fbfee1d65343f1be7fdfe06/LICENSE)已改为 MITNC-1.0。第 2 节列出排除对象，第 2(c) 节另述独立用户选择工具的条件。表中的 Claude Code 仅指上游列出的宿主。复用前请核对具体用途和再分发条件。此处记录的是技能仓库的许可，不涉及 R 包 lme4 的许可。
 
+**k088–k089 · 2026 年 12 月 22 日。** 上游技能头部和[根许可](https://github.com/AlterLab-IEU/AlterLab-Academic-Skills/blob/ef837de0630953922228d16e20f41ca160a8c187/LICENSE)均注明 MIT；[第三方声明](https://github.com/AlterLab-IEU/AlterLab-Academic-Skills/blob/ef837de0630953922228d16e20f41ca160a8c187/THIRD_PARTY_NOTICES.md)需在复用组件前核对。两项限定为本地分析辅助，宿主及包下载费用另计，未验证跨平台运行。托管模型可能接收作答、设计、分组、载荷或拟合数据，接收方与留存取决于宿主。详见[审核记录](CANDIDATE-REVIEW-2026-12-22.md)。
+
 ## 数量与适用范围
 
-42 项本地软件步骤、23 项文字指引、14 项可选联网、8 项需联网。62 项示例未发现额外付费门槛，16 项需核实权限或额度，7 项涉及潜在按量计费，2 项涉及 Stata 授权。许可依据分为 45 项技能或组件线索、38 项仅仓库线索和 4 项待确认。处理保密材料前还需核实宿主留存、区域、训练设置、连接器及删除选项。
+44 项本地软件步骤、23 项文字指引、14 项可选联网、8 项需联网。64 项示例未发现额外付费门槛，16 项需核实权限或额度，7 项涉及潜在按量计费，2 项涉及 Stata 授权。许可依据分为 47 项技能或组件线索、38 项仅仓库线索和 4 项待确认。处理保密材料前还需核实宿主留存、区域、训练设置、连接器及删除选项。
 
 <a id="a001"></a>
 
@@ -118,7 +120,7 @@
 
 <a id="a061"></a>
 
-## 61–87
+## 61–89
 
 | 技能 | 宿主线索 | 路径与条件 | 额外费用 / 数据 | 许可 |
 |---|---|---|---|---|
@@ -149,3 +151,5 @@
 | [k085](REVIEW.zh-CN.md#k085) [cross-national-design](https://github.com/scdenney/open-science-skills/blob/main/codex/cross-national-design/SKILL.md) | [Codex / Claude Code](https://github.com/scdenney/open-science-skills) | **指引** · 翻译与适配方案，不含受访者记录 | 未见额外门槛 / 个体数据 | [R · CC BY-NC 4.0](https://github.com/scdenney/open-science-skills/blob/9048a976bf56a5a245a9eb846a697b71d5447475/LICENSE) |
 | [k086](REVIEW.zh-CN.md#k086) [medical-qa-research](https://github.com/healthvietnam/healthvietnam.com/blob/main/skills/medical-qa-research/SKILL.md) | [MCP](https://github.com/healthvietnam/healthvietnam.com/blob/main/mcp/README.md) | **需联网** · 向 healthvietnam.com 发送检索词、语言和主题 | 查权限与额度 / 查询与标识符 | [R · CC BY 4.0](https://github.com/healthvietnam/healthvietnam.com/blob/main/LICENSE) |
 | [k087](REVIEW.zh-CN.md#k087) [lab-result-interpreter](https://github.com/healthvietnam/healthvietnam.com/blob/main/skills/lab-result-interpreter/SKILL.md) | [MCP](https://github.com/healthvietnam/healthvietnam.com/blob/main/mcp/README.md) | **需联网** · 向 healthvietnam.com 发送合成年龄、性别、检验值及查询 | 查权限与额度 / 个体数据 | [R · CC BY 4.0](https://github.com/healthvietnam/healthvietnam.com/blob/main/LICENSE) |
+| [k088](REVIEW.zh-CN.md#k088) [alterlab-survey-analysis](https://github.com/AlterLab-IEU/AlterLab-Academic-Skills/blob/ef837de0630953922228d16e20f41ca160a8c187/skills/social-science-workflow/alterlab-survey-analysis/SKILL.md) | [Claude Code / Claude app / Agent Skills](https://github.com/AlterLab-IEU/AlterLab-Academic-Skills/blob/ef837de0630953922228d16e20f41ca160a8c187/README.md) | **本地步骤** · R survey/srvyr 或 Python svy（beta）与 polars · 设计权重和方差，非完整 PV 流程 | 未见额外门槛 / 个体数据 | [S · MIT](https://github.com/AlterLab-IEU/AlterLab-Academic-Skills/blob/ef837de0630953922228d16e20f41ca160a8c187/skills/social-science-workflow/alterlab-survey-analysis/SKILL.md) |
+| [k089](REVIEW.zh-CN.md#k089) [alterlab-sem-psychometrics](https://github.com/AlterLab-IEU/AlterLab-Academic-Skills/blob/ef837de0630953922228d16e20f41ca160a8c187/skills/social-science-workflow/alterlab-sem-psychometrics/SKILL.md) | [Claude Code / Claude app / Agent Skills](https://github.com/AlterLab-IEU/AlterLab-Academic-Skills/blob/ef837de0630953922228d16e20f41ca160a8c187/README.md) | **本地步骤** · semopy、factor_analyzer（检查版本）及 omega 核算 · 不含完整跨组约束检验 | 未见额外门槛 / 个体数据 | [S · MIT](https://github.com/AlterLab-IEU/AlterLab-Academic-Skills/blob/ef837de0630953922228d16e20f41ca160a8c187/skills/social-science-workflow/alterlab-sem-psychometrics/SKILL.md) |

@@ -4,11 +4,11 @@
 
 [Source and licence review](SOURCE-REVIEW.md) · 20 December 2026 · 10 entries.
 
-**19 Dec 2026 (k001–k085) · 20 Dec 2026 (k086–k087) · Documentation review.** We compared each task with the linked upstream instructions and identified a prerequisite and a possible failure. The last column proposes a test. See [access and licensing](ACCESS.md) for documentary evidence. No execution, code audit or billing test was performed. Only k021 is pinned among the skill links.
+**19 Dec 2026 (k001–k085) · 20 Dec 2026 (k086–k087) · 22 Dec 2026 (k088–k089) · Documentation review.** We compared each task with the linked upstream instructions and identified a prerequisite and a possible failure. The last column proposes a test. See [access and licensing](ACCESS.md) for documentary evidence. No skill execution or billing test was performed. k021, k088 and k089 use pinned skill links. The [22 December review](CANDIDATE-REVIEW-2026-12-22.md) includes targeted source inspection and independent arithmetic for the two new entries.
 
 **Guide** means instructions suffice for the example. **Local** describes the local software step. **Online** requires a remote service. **Mixed** depends on the chosen path or supplied sources. These labels describe the proposed workflow. A hosted agent may still transmit inputs.
 
-**Decisions.** Retain 87 entries for their stated tasks, with limits on three common uses. Search results need independent coverage checks. Document conversion needs source comparison. Peer review requires explicit permission for the chosen environment. For future runs record the commit, host, model, inputs, expected result, observed output and failures.
+**Decisions.** Retain 89 entries for their stated tasks, with limits on three common uses. Search results need independent coverage checks. Document conversion needs source comparison. Peer review requires explicit permission for the chosen environment. For future runs record the commit, host, model, inputs, expected result, observed output and failures.
 
 
 ### 01 Questions and proposals · [↑](README.md#s01)
@@ -93,6 +93,8 @@
 | <a id="k079"></a>[lpa-agent](https://github.com/chelsea-homann/siop_2026_llm_master_tutorial/blob/main/boundaries/lpa-boundaries/SKILL.md) · chelsea-homann | **Mixed** · Continuous indicators and mixture models · [Licence unconfirmed](SOURCE-REVIEW.md#unknown) | If the lowest BIC solution has a tiny class, inspect stability before choosing it. |
 | <a id="k080"></a>[meta-analysis](https://github.com/radarist/structured-analytic-skills/blob/main/skills/meta-analysis/SKILL.md) · radarist | **Local** · Python and independent effects | Two independent estimates .2 and .6 with equal variances should pool to .4 under fixed effects. |
 | <a id="k087"></a>[lab-result-interpreter](https://github.com/healthvietnam/healthvietnam.com/blob/main/skills/lab-result-interpreter/SKILL.md) | **Online** · Health Vietnam MCP · synthetic inputs only | Check the [synthetic case](ISSUE-2-REVIEW.md) against both equations. Omit the creatinine unit and check that the agent asks before calculating. |
+| <a id="k088"></a>[alterlab-survey-analysis](https://github.com/AlterLab-IEU/AlterLab-Academic-Skills/blob/ef837de0630953922228d16e20f41ca160a8c187/skills/social-science-workflow/alterlab-survey-analysis/SKILL.md) · AlterLab-IEU | **Local** · R survey/srvyr or Python svy/polars · design-based estimates and variance checks only · [review](CANDIDATE-REVIEW-2026-12-22.md#survey) | Give synthetic responses and weights as in the directory. Require 0.70 instead of 0.50. For replicate variance, supply the provider method and scaling, then compare with an independent calculation. Do not treat this as a complete plausible-value pipeline. |
+| <a id="k089"></a>[alterlab-sem-psychometrics](https://github.com/AlterLab-IEU/AlterLab-Academic-Skills/blob/ef837de0630953922228d16e20f41ca160a8c187/skills/social-science-workflow/alterlab-sem-psychometrics/SKILL.md) · AlterLab-IEU | **Local** · CFA fit reporting and omega for standardized one-factor loadings with independent errors · [review](CANDIDATE-REVIEW-2026-12-22.md#sem) | Three loadings of 0.8 should give omega 0.842105. Reject an absolute loading above 1 for the stated formula. Do not infer invariance or latent-mean comparability from separate group fits. |
 
 ### 05 Figures and visualisation · [↑](README.md#s05)
 

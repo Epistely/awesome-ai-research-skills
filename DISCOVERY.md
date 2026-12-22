@@ -224,3 +224,14 @@ add 收录 · prior 已有 · reserve 暂缓 · unread 未核实 · defer 未进
 | path | unread | — | `RobsonTigre/everyday-causal-skills/blob/main/skills/causal-iv/SKILL.md` |
 | path | unread | — | `RobsonTigre/everyday-causal-skills/blob/main/skills/causal-psm/SKILL.md` |
 | 24 | unread | — | `Hinna0818/UKBAnalytica/blob/main/inst/skills/UKBAnalytica_skills/ukbsci-mediation/SKILL.md` |
+
+## 21–22 December 2026 · Candidate follow-up / 候选复核
+
+[Full candidate review / 四项审核记录](CANDIDATE-REVIEW-2026-12-22.md) · Search on 21 December covered complex-survey weights, measurement invariance, item response theory, risk of bias and GRADE. On 22 December the maintainer approved two scoped additions for the proposed v1.7.0 and retained two holds. / 21 日检索覆盖复杂抽样权重、测量不变性、项目反应理论、偏倚风险及 GRADE；22 日完成审核并批准两项限定用途进入拟发布 v1.7.0，另两项暂缓。
+
+| Decision / 决定 | Entry / 条目 | Reviewed source / 审核来源 |
+|---|---|---|
+| Scoped inclusion / 限定收录 | [k088](README.md#k088) | [alterlab-survey-analysis](https://github.com/AlterLab-IEU/AlterLab-Academic-Skills/blob/ef837de0630953922228d16e20f41ca160a8c187/skills/social-science-workflow/alterlab-survey-analysis/SKILL.md) |
+| Scoped inclusion / 限定收录 | [k089](README.md#k089) | [alterlab-sem-psychometrics](https://github.com/AlterLab-IEU/AlterLab-Academic-Skills/blob/ef837de0630953922228d16e20f41ca160a8c187/skills/social-science-workflow/alterlab-sem-psychometrics/SKILL.md) |
+| Hold / 暂缓 | — | [irt-psychometrics-edu review](CANDIDATE-REVIEW-2026-12-22.md#irt) |
+| Hold / 暂缓 | — | [grade-sof review](CANDIDATE-REVIEW-2026-12-22.md#grade) |
