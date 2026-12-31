@@ -8,6 +8,21 @@ Epistely’s catalogue brings together **89 skills from 44 repositories** across
 
 If you’re new to agent skills, try one of the [10 worked examples](WORKFLOWS.md). You can [check a meta-analysis](WORKFLOWS.md#wf03), [evaluate a school outreach activity](WORKFLOWS.md#wf06) or [prepare a PISA analysis](WORKFLOWS.md#wf08) without installing a skill.
 
+### Try it in one minute · Can your AI spot a reversed effect?
+
+Copy this prompt into your assistant. The data are fictional. No installation or upload is needed.
+
+> Two independent studies use the same test at the same follow-up. A reports intervention minus control = +4 points (SE 1). B reports control minus intervention = +2 points (SE 2). An analyst gets +3.6 points. Audit the estimate using common-effect inverse-variance weighting. Show both effects as intervention minus control, then give the weights and pooled difference.
+
+<details>
+<summary>Check the answer</summary>
+
+B becomes **−2**. Its SE stays at 2. The weights are 1 and 0.25, so the pooled difference is **(4 − 0.5) / 1.25 = +2.8 points**. The analyst got +3.6 by keeping B’s original sign. Check the group order in each source before pooling.
+
+[Try a confidence interval next](WORKFLOWS.md#wf03) · [Find a statistics skill](#s04)
+
+</details>
+
 ## Browse by task
 
 | Plan and analyse | Interpret and communicate |
