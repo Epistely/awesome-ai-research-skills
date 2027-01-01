@@ -8,6 +8,8 @@ Epistely 收录了 **89 项技能**，涉及 44 个来源仓库，按 8 类研�
 
 第一次接触智能体技能，可以先试试 [10 个实操案例](WORKFLOWS.zh-CN.md)。例如，[复核元分析结果](WORKFLOWS.zh-CN.md#wf03)、[评估学校科学外展活动](WORKFLOWS.zh-CN.md#wf06)或[检查 PISA 数据](WORKFLOWS.zh-CN.md#wf08)。这些练习都无需安装技能。
 
+**试着复核一句 AI 写的结果。** 假设参与率从 40% 升至 45%，AI 写成“提高了 5%”。请它解释分母，再用 [Epistely 百分比计算器](https://epistely.com/zh-percentage-change.html)核对。两者相差 **5 个百分点**，相对原值的增幅为 **12.5%**。[查看五个科研工具](https://epistely.com/zh-research-tools.html)。
+
 ### 一分钟试一试，你的 AI 能发现效应方向反了吗？
 
 复制下面的提示词即可。数据为虚构示例，无需安装或上传文件。
