@@ -8,6 +8,8 @@ Epistely’s catalogue brings together **89 skills from 44 repositories** across
 
 If you’re new to agent skills, try one of the [10 worked examples](WORKFLOWS.md). You can [check a meta-analysis](WORKFLOWS.md#wf03), [evaluate a school outreach activity](WORKFLOWS.md#wf06) or [prepare a PISA analysis](WORKFLOWS.md#wf08) without installing a skill.
 
+**Check an AI-generated results sentence.** A fictional study reports that participation rose from 40% to 45%. Ask your assistant to explain “a 5% increase”, then [check the two measures in Epistely](https://epistely.com/percentage-change.html). The difference is **5 percentage points**. Relative to the original 40%, the increase is **12.5%**. [Try five research tools](https://epistely.com/research-tools.html).
+
 ### Try it in one minute · Can your AI spot a reversed effect?
 
 Copy this prompt into your assistant. The data are fictional. No installation or upload is needed.
